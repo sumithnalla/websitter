@@ -1,8 +1,8 @@
 import { PageData, PageSection } from '../../../types/page';
 
-type PackageSpec = { path: string; title: string; keyword: string; seoTitle: string; description: string; sub: string; answer: string; fit: string; scope: string; costs: string; handoff: string; related: string[] };
+export type PackageSpec = { path: string; title: string; keyword: string; seoTitle: string; description: string; sub: string; answer: string; fit: string; scope: string; costs: string; handoff: string; related: string[] };
 
-function packagePage(spec: PackageSpec): PageData {
+export function packagePage(spec: PackageSpec): PageData {
   const sections: PageSection[] = [
     { type: 'featureGrid', heading: `${spec.keyword}: confirm the work before comparing`, intro: spec.fit, paragraphs: [
       'A package is a starting scope that makes a common set of tasks easier to discuss. It is not a substitute for understanding the business, the audience and the condition of existing material. Read each deliverable and ask how it connects to the need. If an item is not clear, request a written explanation before deciding.',

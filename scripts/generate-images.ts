@@ -55,6 +55,13 @@ const keysByPath: Record<string, MockupKey> = {
   '/graphic-design-services-in-hyderabad/': 'instagram-grid',
   '/ad-creative-design-services-in-hyderabad/': 'meta-carousel',
   '/ai-content-creation-services/': 'ai-answer',
+  '/domain-registration-services-in-india/': 'website-business',
+  '/ai-chatbot-development-company-in-hyderabad/': 'whatsapp-chat',
+  '/tax-filing-services-in-hyderabad/': 'gst-dashboard',
+  '/gst-registration-and-filing-services-in-hyderabad/': 'gst-dashboard',
+  '/income-tax-return-filing-services-in-hyderabad/': 'gst-dashboard',
+  '/packages/social-media-management-packages/': 'social-calendar',
+  '/packages/custom-growth-partnership/': 'analytics',
 };
 const esc = (value: string) => value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[char]!);
 const linesFor = (value: string) => {

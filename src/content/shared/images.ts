@@ -479,5 +479,61 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/ai-content-creation-services-og.webp"
+  },
+  "/domain-registration-services-in-india/": {
+    "src": "/images/generated/domain-registration-services-in-india-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/domain-registration-services-in-india-website-business-mockup-640.webp 640w, /images/generated/domain-registration-services-in-india-website-business-mockup-1024.webp 1024w, /images/generated/domain-registration-services-in-india-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Domain Registration Services in India; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/domain-registration-services-in-india-og.webp"
+  },
+  "/ai-chatbot-development-company-in-hyderabad/": {
+    "src": "/images/generated/ai-chatbot-development-company-in-hyderabad-whatsapp-chat-mockup-1024.webp",
+    "srcSet": "/images/generated/ai-chatbot-development-company-in-hyderabad-whatsapp-chat-mockup-640.webp 640w, /images/generated/ai-chatbot-development-company-in-hyderabad-whatsapp-chat-mockup-1024.webp 1024w, /images/generated/ai-chatbot-development-company-in-hyderabad-whatsapp-chat-mockup-1600.webp 1600w",
+    "alt": "Illustrative whatsapp chat interface for AI Chatbot Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/ai-chatbot-development-company-in-hyderabad-og.webp"
+  },
+  "/tax-filing-services-in-hyderabad/": {
+    "src": "/images/generated/tax-filing-services-in-hyderabad-gst-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/tax-filing-services-in-hyderabad-gst-dashboard-mockup-640.webp 640w, /images/generated/tax-filing-services-in-hyderabad-gst-dashboard-mockup-1024.webp 1024w, /images/generated/tax-filing-services-in-hyderabad-gst-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative gst dashboard interface for Tax Filing Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/tax-filing-services-in-hyderabad-og.webp"
+  },
+  "/gst-registration-and-filing-services-in-hyderabad/": {
+    "src": "/images/generated/gst-registration-and-filing-services-in-hyderabad-gst-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/gst-registration-and-filing-services-in-hyderabad-gst-dashboard-mockup-640.webp 640w, /images/generated/gst-registration-and-filing-services-in-hyderabad-gst-dashboard-mockup-1024.webp 1024w, /images/generated/gst-registration-and-filing-services-in-hyderabad-gst-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative gst dashboard interface for GST Registration and Filing Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/gst-registration-and-filing-services-in-hyderabad-og.webp"
+  },
+  "/income-tax-return-filing-services-in-hyderabad/": {
+    "src": "/images/generated/income-tax-return-filing-services-in-hyderabad-gst-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/income-tax-return-filing-services-in-hyderabad-gst-dashboard-mockup-640.webp 640w, /images/generated/income-tax-return-filing-services-in-hyderabad-gst-dashboard-mockup-1024.webp 1024w, /images/generated/income-tax-return-filing-services-in-hyderabad-gst-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative gst dashboard interface for Income Tax Return Filing Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/income-tax-return-filing-services-in-hyderabad-og.webp"
+  },
+  "/packages/social-media-management-packages/": {
+    "src": "/images/generated/packages-social-media-management-packages-social-calendar-mockup-1024.webp",
+    "srcSet": "/images/generated/packages-social-media-management-packages-social-calendar-mockup-640.webp 640w, /images/generated/packages-social-media-management-packages-social-calendar-mockup-1024.webp 1024w, /images/generated/packages-social-media-management-packages-social-calendar-mockup-1600.webp 1600w",
+    "alt": "Illustrative social calendar interface for Social Media Management Packages; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/packages-social-media-management-packages-og.webp"
+  },
+  "/packages/custom-growth-partnership/": {
+    "src": "/images/generated/packages-custom-growth-partnership-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/packages-custom-growth-partnership-analytics-mockup-640.webp 640w, /images/generated/packages-custom-growth-partnership-analytics-mockup-1024.webp 1024w, /images/generated/packages-custom-growth-partnership-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Custom Growth Partnership Plans; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/packages-custom-growth-partnership-og.webp"
   }
 } as const;
