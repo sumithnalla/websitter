@@ -583,5 +583,45 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/industries-og.webp"
+  },
+  "/digital-marketing-agency-in-gachibowli/": {
+    "src": "/images/generated/digital-marketing-agency-in-gachibowli-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-gachibowli-local-pack-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-gachibowli-local-pack-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-gachibowli-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for digital marketing in Gachibowli; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-gachibowli-og.webp"
+  },
+  "/digital-marketing-agency-in-madhapur/": {
+    "src": "/images/generated/digital-marketing-agency-in-madhapur-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-madhapur-local-pack-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-madhapur-local-pack-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-madhapur-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for digital marketing in Madhapur; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-madhapur-og.webp"
+  },
+  "/digital-marketing-agency-in-kukatpally/": {
+    "src": "/images/generated/digital-marketing-agency-in-kukatpally-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-kukatpally-local-pack-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-kukatpally-local-pack-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-kukatpally-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for digital marketing in Kukatpally; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-kukatpally-og.webp"
+  },
+  "/digital-marketing-agency-in-secunderabad/": {
+    "src": "/images/generated/digital-marketing-agency-in-secunderabad-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-secunderabad-local-pack-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-secunderabad-local-pack-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-secunderabad-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for digital marketing in Secunderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-secunderabad-og.webp"
+  },
+  "/areas-we-serve/": {
+    "src": "/images/generated/areas-we-serve-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/areas-we-serve-local-pack-mockup-640.webp 640w, /images/generated/areas-we-serve-local-pack-mockup-1024.webp 1024w, /images/generated/areas-we-serve-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for Areas We Serve in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/areas-we-serve-og.webp"
   }
 } as const;

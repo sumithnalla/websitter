@@ -32,6 +32,27 @@ for (const page of allPages) {
   if (page.template === 'LegalPage' && !page.legalReview) errors.push(`${page.path}: legal drafts must show the owner review notice`);
 }
 
+const locationPages = allPages.filter((page) => page.template === 'LocationPage');
+const shingles = (page: (typeof locationPages)[number]) => {
+  const text = [page.hero.h1, page.hero.sub, page.answer, ...page.sections.flatMap((section) => [section.heading, section.intro ?? '', ...(section.paragraphs ?? []), ...(section.items ?? []).flatMap((item) => [item.title, item.body]), ...(section.steps ?? []).flatMap((step) => [step.title, step.body])]), ...page.faqs.flatMap((faq) => [faq.q, faq.a])]
+    .join(' ').toLowerCase().replace(/https?:\/\/\S+/g, '').replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(Boolean);
+  const result = new Set<string>();
+  for (let i = 0; i <= text.length - 5; i++) result.add(text.slice(i, i + 5).join(' '));
+  return result;
+};
+const locationShingles = locationPages.map((page) => ({ page, text: shingles(page) }));
+let maxLocationSimilarity = 0;
+for (let i = 0; i < locationShingles.length; i++) for (let j = i + 1; j < locationShingles.length; j++) {
+  const left = locationShingles[i];
+  const right = locationShingles[j];
+  let intersection = 0;
+  for (const phrase of left.text) if (right.text.has(phrase)) intersection++;
+  const union = left.text.size + right.text.size - intersection;
+  const similarity = union ? intersection / union : 0;
+  maxLocationSimilarity = Math.max(maxLocationSimilarity, similarity);
+  if (similarity > 0.4) errors.push(`${left.page.path} and ${right.page.path}: location-page five-word shingle Jaccard similarity is ${(similarity * 100).toFixed(1)}%; maximum is 40%`);
+}
+
 const templates = new Set(samplePages.map((page) => page.template));
 if (templates.size !== 7) errors.push(`Expected one sample page for seven templates; found ${templates.size}`);
 
@@ -39,4 +60,4 @@ if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`Content check passed for ${allPages.length} content pages.`);
+console.log(`Content check passed for ${allPages.length} content pages. Highest location-page five-word shingle Jaccard similarity: ${(maxLocationSimilarity * 100).toFixed(1)}%.`);
