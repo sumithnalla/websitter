@@ -11,4 +11,5 @@
 - Confirm the business/legal entity name and whether any tax filing work is delivered in-house or through a qualified partner.
 - Review Privacy, Terms and Refund drafts with a qualified legal professional in India and confirm the actual form processor, tracking tags, retention practice and grievance contact.
 - Confirm Cloudflare Pages production domain settings: `websitter.in` as canonical host and any `www` redirect. The repository redirect file handles route slashes; Cloudflare Pages `_redirects` cannot enforce a domain-level redirect.
+- Provide Cloudflare Pages deploy access or the connected branch-preview URL so the owner can review the preview before production.
 - Review the Cloudflare Pages preview deployment and approve the final production release and sitemap submission after the remaining launch checks pass.

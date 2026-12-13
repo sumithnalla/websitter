@@ -83,6 +83,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [ ] Review Safari and the site on physical devices before launch.
 - [ ] Complete a real delivery test to confirm the owner-configured form endpoint delivers mail.
 - [ ] Meet the targets in the build plan and obtain owner sign-off.
+- [ ] Deploy to a Cloudflare Pages preview and record its URL for owner review; local preview returns HTTP 200, but this environment has no Cloudflare token/account ID or Wrangler login.
 - [ ] Deploy to production and submit the sitemap after approval.
 
 ## Page batches
