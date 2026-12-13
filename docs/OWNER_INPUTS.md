@@ -12,4 +12,3 @@
 - Review Privacy, Terms and Refund drafts with a qualified legal professional in India and confirm the actual form processor, tracking tags, retention practice and grievance contact.
 - Confirm Cloudflare Pages production domain settings: `websitter.in` as canonical host and any `www` redirect. The repository redirect file handles route slashes; Cloudflare Pages `_redirects` cannot enforce a domain-level redirect.
 - Review the Cloudflare Pages preview deployment and approve the final production release and sitemap submission after the remaining launch checks pass.
-- Approve the seven Phase 2 sample pages before additional page batches are produced.

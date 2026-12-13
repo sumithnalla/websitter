@@ -17,4 +17,4 @@ Audited with Lighthouse 13.8.0 and Chrome mobile emulation against the local pro
 
 All ten routes meet the plan's mobile targets: Performance 90+, Accessibility 95+, Best Practices 95+, SEO 100, LCP below 2.5 s and CLS below 0.1. The LCP image on content pages had been marked `loading="lazy"`; giving that above-the-fold image eager, high-priority loading brought the slowest flagged page below 1.81 s.
 
-These results are from local Chrome mobile emulation. Safari, Firefox and physical-device checks remain part of preview review.
+These Lighthouse results are from local Chrome mobile emulation. Firefox and WebKit responsive/keyboard checks pass separately; real Safari and physical-device review remain part of preview review.
