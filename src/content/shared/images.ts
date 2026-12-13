@@ -727,5 +727,85 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/business-automation-services-in-hyderabad-og.webp"
+  },
+  "/product-photography-services-in-hyderabad/": {
+    "src": "/images/generated/product-photography-services-in-hyderabad-website-commerce-mockup-1024.webp",
+    "srcSet": "/images/generated/product-photography-services-in-hyderabad-website-commerce-mockup-640.webp 640w, /images/generated/product-photography-services-in-hyderabad-website-commerce-mockup-1024.webp 1024w, /images/generated/product-photography-services-in-hyderabad-website-commerce-mockup-1600.webp 1600w",
+    "alt": "Illustrative website commerce interface for Product Photography Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/product-photography-services-in-hyderabad-og.webp"
+  },
+  "/digital-marketing-for-restaurants-in-hyderabad/": {
+    "src": "/images/generated/digital-marketing-for-restaurants-in-hyderabad-instagram-grid-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-restaurants-in-hyderabad-instagram-grid-mockup-640.webp 640w, /images/generated/digital-marketing-for-restaurants-in-hyderabad-instagram-grid-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-restaurants-in-hyderabad-instagram-grid-mockup-1600.webp 1600w",
+    "alt": "Illustrative instagram grid interface for Digital marketing for restaurants in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-restaurants-in-hyderabad-og.webp"
+  },
+  "/digital-marketing-for-startups-in-hyderabad/": {
+    "src": "/images/generated/digital-marketing-for-startups-in-hyderabad-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-startups-in-hyderabad-analytics-mockup-640.webp 640w, /images/generated/digital-marketing-for-startups-in-hyderabad-analytics-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-startups-in-hyderabad-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Digital marketing for startups in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-startups-in-hyderabad-og.webp"
+  },
+  "/digital-marketing-for-interior-designers-in-hyderabad/": {
+    "src": "/images/generated/digital-marketing-for-interior-designers-in-hyderabad-website-real-estate-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-interior-designers-in-hyderabad-website-real-estate-mockup-640.webp 640w, /images/generated/digital-marketing-for-interior-designers-in-hyderabad-website-real-estate-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-interior-designers-in-hyderabad-website-real-estate-mockup-1600.webp 1600w",
+    "alt": "Illustrative website real estate interface for Digital marketing for interior designers in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-interior-designers-in-hyderabad-og.webp"
+  },
+  "/careers/": {
+    "src": "/images/generated/careers-lead-table-mockup-1024.webp",
+    "srcSet": "/images/generated/careers-lead-table-mockup-640.webp 640w, /images/generated/careers-lead-table-mockup-1024.webp 1024w, /images/generated/careers-lead-table-mockup-1600.webp 1600w",
+    "alt": "Illustrative lead table interface for Careers at Websitter; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/careers-og.webp"
+  },
+  "/digital-marketing-agency-in-kondapur/": {
+    "src": "/images/generated/digital-marketing-agency-in-kondapur-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-kondapur-local-pack-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-kondapur-local-pack-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-kondapur-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for digital marketing in Kondapur; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-kondapur-og.webp"
+  },
+  "/digital-marketing-agency-in-banjara-hills/": {
+    "src": "/images/generated/digital-marketing-agency-in-banjara-hills-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-banjara-hills-local-pack-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-banjara-hills-local-pack-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-banjara-hills-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for digital marketing in Banjara Hills; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-banjara-hills-og.webp"
+  },
+  "/digital-marketing-agency-in-jubilee-hills/": {
+    "src": "/images/generated/digital-marketing-agency-in-jubilee-hills-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-jubilee-hills-local-pack-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-jubilee-hills-local-pack-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-jubilee-hills-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for digital marketing in Jubilee Hills; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-jubilee-hills-og.webp"
+  },
+  "/digital-marketing-agency-in-ameerpet/": {
+    "src": "/images/generated/digital-marketing-agency-in-ameerpet-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-ameerpet-local-pack-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-ameerpet-local-pack-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-ameerpet-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for digital marketing in Ameerpet; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-ameerpet-og.webp"
+  },
+  "/digital-marketing-agency-in-telangana/": {
+    "src": "/images/generated/digital-marketing-agency-in-telangana-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-agency-in-telangana-analytics-mockup-640.webp 640w, /images/generated/digital-marketing-agency-in-telangana-analytics-mockup-1024.webp 1024w, /images/generated/digital-marketing-agency-in-telangana-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for digital marketing across Telangana; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-agency-in-telangana-og.webp"
   }
 } as const;

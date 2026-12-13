@@ -15,6 +15,11 @@ for (const page of allPages) {
     if (!routes.has(target)) errors.push(`${page.path}: related route does not exist: ${target}`);
     inbound.add(target);
   }
+  for (const link of page.sections.flatMap((section) => section.links ?? [])) {
+    if (!link.href.startsWith('/')) continue;
+    if (!routes.has(link.href)) errors.push(`${page.path}: section link does not exist: ${link.href}`);
+    inbound.add(link.href);
+  }
   if (!['LegalPage', 'BlogPostPage'].includes(page.template) && page.related.length < 4) errors.push(`${page.path}: add a hub, three useful related links and a package link`);
   if (page.template === 'HubPage') {
     const children = routeManifest.filter((entry) => entry.parent === page.path);

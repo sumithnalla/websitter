@@ -100,3 +100,18 @@ export const websiteBusinessP3: PageData[] = [
     related: ['/custom-crm-development-company-in-hyderabad/', '/web-application-development-company-in-hyderabad/', '/website-development-company-in-hyderabad/', '/contact-us/'], kind: 'crm',
   }),
 ];
+
+export const creativeP3: PageData[] = [
+  makeDeliveryPage({
+    path: '/product-photography-services-in-hyderabad/', title: 'Product Photography Services in Hyderabad', keyword: 'product photography services in Hyderabad', seoTitle: 'Product Photography Services in Hyderabad',
+    description: 'Plan product photography around accurate product details, usage rights, formats and channel needs. Discuss a clear creative brief with Websitter.',
+    sub: 'Create a practical image brief that shows the product accurately and prepares assets for the places customers will use them.',
+    answer: 'Product photography services in Hyderabad can help a business prepare clear images for a catalogue, website or campaign. Define the product, intended use, image formats, styling and approval process before production. Confirm product accuracy, photographer and model rights, retouching limits and delivery formats in a written scope.',
+    purpose: 'A photography brief should explain what the customer needs to understand from each image and where the asset will appear. A product catalogue, marketplace listing, packaging detail and social campaign may require different framing and file formats. Identify the product variations, features and limitations that must be represented accurately.',
+    planning: 'Confirm product samples, background, props, styling, shot list, labels and brand guidance in advance. Decide whether images are captured in a studio, on location or supplied from existing material. Establish who approves visual accuracy and how changes to the product or brief affect the production plan.',
+    delivery: 'The agreed scope may specify image count, formats, dimensions, colour treatment, retouching, revisions and delivery method. Test representative images in their intended placement before completing a large batch. Keep original files and final exports organised, and identify which items are included in the handoff.',
+    review: 'Review images for accurate colours, product details, readable labels, unwanted reflections and visual consistency. Retouching should not misrepresent a product or remove information customers need. Check image sizes, crops, compression and accessibility text when assets are placed on a website.',
+    ownership: 'Clarify who owns the photographs, how they may be used, whether a photographer credit is required and what channels or territories are covered by the agreement. Obtain permissions for models, locations, props and trademarks as needed. Ask which files are delivered and whether future usage or edits have separate terms.',
+    related: ['/graphic-design-services-in-hyderabad/', '/ad-creative-design-services-in-hyderabad/', '/website-development-company-in-hyderabad/', '/contact-us/'], kind: 'brand',
+  }),
+];
