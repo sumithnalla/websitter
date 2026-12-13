@@ -111,9 +111,10 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Navigation follow-up
 
-- [x] Replace the limited section-scroll nav with a desktop mega menu grouped from the route manifest, covering all 108 routes.
-- [x] Add menu search, route links, key hub shortcuts and a full sitemap shortcut.
-- [x] Add grouped mobile navigation with search; use the accessible dialog primitive for focus handling, Escape, and scroll locking.
+- [x] Refine the desktop Services menu into four concise columns: Digital Marketing, Websites & Apps, Video & Creative, and Business Solutions.
+- [x] Keep only featured service links in the dropdown; link the category headings to their service pages and keep Industries and Packages in the main nav.
+- [x] Remove menu search and the sitemap shortcut; keep one Free Audit call to action.
+- [x] Mirror the four concise categories in the mobile accordion and retain accessible dialog focus and Escape handling.
 - [ ] Review the menu in a browser at desktop and mobile widths.
 
 ## Notes
