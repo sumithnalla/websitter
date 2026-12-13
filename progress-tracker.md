@@ -84,7 +84,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [ ] Review Safari and the site on physical devices before launch.
 - [ ] Confirm the three QA submissions reached the owner inbox and carried the right `source_page`; the configured Apps Script endpoint returned `success` for all three routes, but inbox receipt is not accessible from this environment.
 - [ ] Obtain owner sign-off before production release (final release gate).
-- [ ] Hosting/preview review is deferred to the owner for later hosting setup; it is not blocking the code build handoff. The local preview returns HTTP 200. Draft PR #1 is open; GitHub reports no checks/statuses and `feat-site-expansion.websitter.pages.dev` returns 404. The public `websitter.in` and `websitter.pages.dev` hosts serve the same asset filenames, which differ from this branch's generated `dist` assets.
+- [ ] Hosting and preview review are deferred to the owner, who will choose/configure hosting later. The local preview returns HTTP 200. Draft PR #1 is open; production deployment and sitemap submission remain deferred.
 - [ ] Deploy to production and submit the sitemap after owner hosting setup and approval (deferred).
 
 ## Page batches
@@ -109,6 +109,13 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Phase 6.2: five area pages, three industry pages, product photography and careers (ten routes; all 18 P3 pages complete).
 - [x] Phase 6.3: five additional starter blog posts; the six-article starter set is complete.
 
+## Navigation follow-up
+
+- [x] Replace the limited section-scroll nav with a desktop mega menu grouped from the route manifest, covering all 108 routes.
+- [x] Add menu search, route links, key hub shortcuts and a full sitemap shortcut.
+- [x] Add grouped mobile navigation with search; use the accessible dialog primitive for focus handling, Escape, and scroll locking.
+- [ ] Review the menu in a browser at desktop and mobile widths.
+
 ## Notes
 
 - Initial snapshot `3f06632` is pushed to `main`; active work is on `feat/site-expansion`.
@@ -116,7 +123,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - Do not invent business facts, testimonials, results, prices, addresses or statistics.
 - The plan's image audit mentions 16 unused assets; 22 files in this workspace had no code references and were removed, including the three source PNGs replaced by WebP.
 - The current route manifest remains the single routing source at `md files/routes.manifest.json`; `src/content/routes.ts` loads and types it.
-- Cloudflare Pages is the confirmed production host. `scripts/generate-cloudflare-redirects.ts` keeps the explicit trailing-slash redirects in sync with the route manifest; `public/_headers` gives prerendered HTML revalidation and Vite fingerprinted assets a one-year immutable cache.
+- Hosting is deferred to the owner, who will configure it later. Cloudflare-specific redirect and header files remain in the repo as implementation artifacts, but production hosting and domain configuration are not launch tasks until the owner is ready.
 - Cloudflare Pages `_redirects` does not support domain-level redirects; apex/no-www enforcement must be configured in the Cloudflare dashboard if it is not already active.
 - Phase 2 has seven complete samples and a starter blog index/article route. `npm run check:all`, lint, build and 33 Playwright checks passed. The sample-page visual baselines live under `tests/visual/__screenshots__/`; owner approved proceeding with additional page batches on 2026-12-13.
 - Phase 3 image generation is reproducible with `npm run images`. Seven sample mockups export WebP at 640/1024/1600 widths; page-specific 1200×630 OG WebP cards are generated from source SVG. `npm run check:all`, lint, production build and 33 viewport visual checks passed. Google Ads sample Lighthouse mobile: Performance 99, LCP 1.575 s, CLS 0. Build still reports an advisory 557.75 KB JavaScript chunk.
