@@ -1,0 +1,820 @@
+[
+  {
+    "path": "/",
+    "name": "Home",
+    "priority": "P1",
+    "group": "core",
+    "template": "HomePage (EXISTING - do not rebuild)",
+    "parent": null
+  },
+  {
+    "path": "/about-us/",
+    "name": "About Websitter",
+    "priority": "P1",
+    "group": "core",
+    "template": "AboutPage",
+    "parent": "/"
+  },
+  {
+    "path": "/contact-us/",
+    "name": "Contact Us",
+    "priority": "P1",
+    "group": "core",
+    "template": "ContactPage",
+    "parent": "/"
+  },
+  {
+    "path": "/services/",
+    "name": "All Services",
+    "priority": "P1",
+    "group": "core",
+    "template": "HubPage",
+    "parent": "/"
+  },
+  {
+    "path": "/packages/",
+    "name": "Pricing & Packages",
+    "priority": "P1",
+    "group": "core",
+    "template": "HubPage",
+    "parent": "/"
+  },
+  {
+    "path": "/free-digital-audit/",
+    "name": "Free Digital Audit (lead magnet)",
+    "priority": "P1",
+    "group": "core",
+    "template": "AuditLandingPage",
+    "parent": "/"
+  },
+  {
+    "path": "/portfolio/",
+    "name": "Portfolio",
+    "priority": "P1",
+    "group": "core",
+    "template": "PortfolioPage",
+    "parent": "/"
+  },
+  {
+    "path": "/case-studies/",
+    "name": "Case Studies",
+    "priority": "P2",
+    "group": "core",
+    "template": "CaseStudyIndexPage",
+    "parent": "/"
+  },
+  {
+    "path": "/testimonials/",
+    "name": "Client Testimonials",
+    "priority": "P2",
+    "group": "core",
+    "template": "CoreInfoPage",
+    "parent": "/"
+  },
+  {
+    "path": "/faqs/",
+    "name": "FAQs",
+    "priority": "P2",
+    "group": "core",
+    "template": "FaqIndexPage",
+    "parent": "/"
+  },
+  {
+    "path": "/blog/",
+    "name": "Blog",
+    "priority": "P1",
+    "group": "core",
+    "template": "BlogIndexPage",
+    "parent": "/"
+  },
+  {
+    "path": "/careers/",
+    "name": "Careers",
+    "priority": "P3",
+    "group": "core",
+    "template": "CoreInfoPage",
+    "parent": "/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-hyderabad/",
+    "name": "Digital Marketing Agency (hub)",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "HubPage",
+    "parent": "/"
+  },
+  {
+    "path": "/google-ads-agency-in-hyderabad/",
+    "name": "Google Ads Agency",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/ppc-management-company-in-hyderabad/",
+    "name": "PPC Management Company",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/meta-ads-agency-in-hyderabad/",
+    "name": "Meta Ads (Facebook & Instagram) Agency",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/best-lead-generation-company-in-hyderabad/",
+    "name": "Best Lead Generation Company",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/performance-marketing-agency-in-hyderabad/",
+    "name": "Performance Marketing Agency",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/social-media-marketing-agency-in-hyderabad/",
+    "name": "Social Media Marketing Agency",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/social-media-management-company-in-hyderabad/",
+    "name": "Social Media Management Company",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/best-seo-agency-in-hyderabad/",
+    "name": "Best SEO Agency",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/best-local-seo-services-in-hyderabad/",
+    "name": "Best Local SEO Services",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/google-business-profile-optimization-in-hyderabad/",
+    "name": "Google Business Profile Optimization",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/technical-seo-services-in-hyderabad/",
+    "name": "Technical SEO Services",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/ecommerce-seo-services-in-hyderabad/",
+    "name": "E-commerce SEO Services",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/ai-seo-agency-in-hyderabad/",
+    "name": "AI SEO Agency",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/answer-engine-optimization-aeo-services/",
+    "name": "AEO - Answer Engine Optimization",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/generative-engine-optimization-geo-services/",
+    "name": "GEO - Generative Engine Optimization",
+    "priority": "P1",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/content-marketing-agency-in-hyderabad/",
+    "name": "Content Marketing Agency",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/email-marketing-services-in-hyderabad/",
+    "name": "Email Marketing Services",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/whatsapp-marketing-services-in-hyderabad/",
+    "name": "WhatsApp Marketing Services",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/influencer-marketing-agency-in-hyderabad/",
+    "name": "Influencer Marketing Agency",
+    "priority": "P3",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/youtube-ads-agency-in-hyderabad/",
+    "name": "YouTube Ads Agency",
+    "priority": "P3",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/linkedin-ads-agency-in-hyderabad/",
+    "name": "LinkedIn Ads Agency",
+    "priority": "P3",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/conversion-rate-optimization-services-in-hyderabad/",
+    "name": "Conversion Rate Optimization",
+    "priority": "P2",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/online-reputation-management-in-hyderabad/",
+    "name": "Online Reputation Management",
+    "priority": "P3",
+    "group": "digital-marketing",
+    "template": "ServicePage",
+    "parent": "/digital-marketing-agency-in-hyderabad/"
+  },
+  {
+    "path": "/website-development-company-in-hyderabad/",
+    "name": "Website Development (hub)",
+    "priority": "P1",
+    "group": "website-services",
+    "template": "HubPage",
+    "parent": "/"
+  },
+  {
+    "path": "/website-designing-company-in-hyderabad/",
+    "name": "Website Designing Company",
+    "priority": "P1",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/web-development-company-in-hyderabad/",
+    "name": "Web Development Company",
+    "priority": "P1",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/e-commerce-website-development-company-in-hyderabad/",
+    "name": "E-commerce Website Development",
+    "priority": "P1",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/custom-web-development-company-in-hyderabad/",
+    "name": "Custom Web Development",
+    "priority": "P1",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/landing-page-design-company-in-hyderabad/",
+    "name": "Landing Page Design",
+    "priority": "P1",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/wordpress-development-company-in-hyderabad/",
+    "name": "WordPress Development",
+    "priority": "P2",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/shopify-development-company-in-hyderabad/",
+    "name": "Shopify Development",
+    "priority": "P2",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/web-application-development-company-in-hyderabad/",
+    "name": "Web Application Development",
+    "priority": "P2",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/ui-ux-design-company-in-hyderabad/",
+    "name": "UI/UX Design Company",
+    "priority": "P2",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/website-redesign-services-in-hyderabad/",
+    "name": "Website Redesign Services",
+    "priority": "P2",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/website-maintenance-services-in-hyderabad/",
+    "name": "Website Maintenance & Support",
+    "priority": "P2",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/real-estate-website-development-in-hyderabad/",
+    "name": "Real Estate Website Development",
+    "priority": "P2",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/mobile-app-development-company-in-hyderabad/",
+    "name": "Mobile App Development",
+    "priority": "P3",
+    "group": "website-services",
+    "template": "ServicePage",
+    "parent": "/website-development-company-in-hyderabad/"
+  },
+  {
+    "path": "/video-production-company-in-hyderabad/",
+    "name": "Video Production Company",
+    "priority": "P1",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/ai-video-production-company-in-hyderabad/",
+    "name": "AI Video Production",
+    "priority": "P1",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/corporate-video-production-in-hyderabad/",
+    "name": "Corporate Video Production",
+    "priority": "P2",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/reels-and-short-video-production-in-hyderabad/",
+    "name": "Reels & Short Video Production",
+    "priority": "P2",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/motion-graphics-and-animation-company-in-hyderabad/",
+    "name": "Motion Graphics & Animation",
+    "priority": "P2",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/logo-design-and-branding-company-in-hyderabad/",
+    "name": "Logo Design & Branding",
+    "priority": "P1",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/graphic-design-services-in-hyderabad/",
+    "name": "Graphic Design Services",
+    "priority": "P2",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/ad-creative-design-services-in-hyderabad/",
+    "name": "Ad Creative Design",
+    "priority": "P2",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/product-photography-services-in-hyderabad/",
+    "name": "Product Photography",
+    "priority": "P3",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/ai-content-creation-services/",
+    "name": "AI Content Creation",
+    "priority": "P2",
+    "group": "video-creative",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/custom-crm-development-company-in-hyderabad/",
+    "name": "Custom CRM Development",
+    "priority": "P1",
+    "group": "business-solutions",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/domain-registration-services-in-india/",
+    "name": "Domain Registration",
+    "priority": "P2",
+    "group": "business-solutions",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/web-hosting-services-in-hyderabad/",
+    "name": "Web Hosting & Setup",
+    "priority": "P3",
+    "group": "business-solutions",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/tax-filing-services-in-hyderabad/",
+    "name": "Tax Filing Services (hub)",
+    "priority": "P2",
+    "group": "business-solutions",
+    "template": "HubPage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/gst-registration-and-filing-services-in-hyderabad/",
+    "name": "GST Registration & Filing",
+    "priority": "P2",
+    "group": "business-solutions",
+    "template": "ServicePage",
+    "parent": "/tax-filing-services-in-hyderabad/"
+  },
+  {
+    "path": "/income-tax-return-filing-services-in-hyderabad/",
+    "name": "Income Tax Return (ITR) Filing",
+    "priority": "P2",
+    "group": "business-solutions",
+    "template": "ServicePage",
+    "parent": "/tax-filing-services-in-hyderabad/"
+  },
+  {
+    "path": "/company-registration-services-in-hyderabad/",
+    "name": "Company Registration",
+    "priority": "P3",
+    "group": "business-solutions",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/ai-chatbot-development-company-in-hyderabad/",
+    "name": "AI Chatbot Development",
+    "priority": "P2",
+    "group": "business-solutions",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/business-automation-services-in-hyderabad/",
+    "name": "Business Automation Services",
+    "priority": "P3",
+    "group": "business-solutions",
+    "template": "ServicePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/digital-growth-partnership/",
+    "name": "Digital Growth Partnership (custom)",
+    "priority": "P1",
+    "group": "business-solutions",
+    "template": "PackagePage",
+    "parent": "/services/"
+  },
+  {
+    "path": "/packages/google-ads-packages/",
+    "name": "Google Ads Packages",
+    "priority": "P1",
+    "group": "packages",
+    "template": "PackagePage",
+    "parent": "/packages/"
+  },
+  {
+    "path": "/packages/meta-ads-packages/",
+    "name": "Meta Ads Packages",
+    "priority": "P1",
+    "group": "packages",
+    "template": "PackagePage",
+    "parent": "/packages/"
+  },
+  {
+    "path": "/packages/social-media-management-packages/",
+    "name": "Social Media Management Packages",
+    "priority": "P2",
+    "group": "packages",
+    "template": "PackagePage",
+    "parent": "/packages/"
+  },
+  {
+    "path": "/packages/website-development-packages/",
+    "name": "Website Development Packages",
+    "priority": "P1",
+    "group": "packages",
+    "template": "PackagePage",
+    "parent": "/packages/"
+  },
+  {
+    "path": "/packages/website-and-ads-packages/",
+    "name": "Website + Advertising Packages",
+    "priority": "P1",
+    "group": "packages",
+    "template": "PackagePage",
+    "parent": "/packages/"
+  },
+  {
+    "path": "/packages/custom-growth-partnership/",
+    "name": "Custom Growth Partnership Plans",
+    "priority": "P2",
+    "group": "packages",
+    "template": "PackagePage",
+    "parent": "/packages/"
+  },
+  {
+    "path": "/digital-marketing-for-real-estate-in-hyderabad/",
+    "name": "Real Estate Marketing",
+    "priority": "P1",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-it-training-institutes-in-hyderabad/",
+    "name": "IT & SAP Training Institutes",
+    "priority": "P1",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-exim-businesses-in-india/",
+    "name": "EXIM / Export-Import Businesses",
+    "priority": "P2",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-event-and-av-rental-companies-in-hyderabad/",
+    "name": "AV Equipment & Event Rental",
+    "priority": "P2",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-event-planners-in-hyderabad/",
+    "name": "Event Planners & Wedding Planners",
+    "priority": "P2",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-healthcare-in-hyderabad/",
+    "name": "Healthcare & Clinics",
+    "priority": "P2",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-education-in-hyderabad/",
+    "name": "Education & Coaching Institutes",
+    "priority": "P2",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-restaurants-in-hyderabad/",
+    "name": "Restaurants & Cafes",
+    "priority": "P3",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-startups-in-hyderabad/",
+    "name": "Startups & SaaS",
+    "priority": "P3",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-for-interior-designers-in-hyderabad/",
+    "name": "Interior Designers & Builders",
+    "priority": "P3",
+    "group": "industries",
+    "template": "IndustryPage",
+    "parent": "/industries/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-hitech-city/",
+    "name": "Hitech City",
+    "priority": "P2",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-gachibowli/",
+    "name": "Gachibowli",
+    "priority": "P2",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-madhapur/",
+    "name": "Madhapur",
+    "priority": "P2",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-kondapur/",
+    "name": "Kondapur",
+    "priority": "P3",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-kukatpally/",
+    "name": "Kukatpally",
+    "priority": "P2",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-secunderabad/",
+    "name": "Secunderabad",
+    "priority": "P2",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-banjara-hills/",
+    "name": "Banjara Hills",
+    "priority": "P3",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-jubilee-hills/",
+    "name": "Jubilee Hills",
+    "priority": "P3",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-ameerpet/",
+    "name": "Ameerpet",
+    "priority": "P3",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/digital-marketing-agency-in-telangana/",
+    "name": "Telangana & India (state-level)",
+    "priority": "P3",
+    "group": "locations",
+    "template": "LocationPage",
+    "parent": "/areas-we-serve/"
+  },
+  {
+    "path": "/privacy-policy/",
+    "name": "Privacy Policy",
+    "priority": "P1",
+    "group": "legal",
+    "template": "LegalPage",
+    "parent": "/"
+  },
+  {
+    "path": "/terms-and-conditions/",
+    "name": "Terms & Conditions",
+    "priority": "P1",
+    "group": "legal",
+    "template": "LegalPage",
+    "parent": "/"
+  },
+  {
+    "path": "/refund-policy/",
+    "name": "Refund Policy",
+    "priority": "P2",
+    "group": "legal",
+    "template": "LegalPage",
+    "parent": "/"
+  },
+  {
+    "path": "/sitemap/",
+    "name": "HTML Sitemap",
+    "priority": "P2",
+    "group": "legal",
+    "template": "HtmlSitemapPage",
+    "parent": "/"
+  },
+  {
+    "path": "/industries/",
+    "name": "Industries We Serve (index)",
+    "priority": "P2",
+    "group": "industries",
+    "template": "HubPage",
+    "parent": "/services/",
+    "note": "added after the PDF"
+  },
+  {
+    "path": "/areas-we-serve/",
+    "name": "Areas We Serve in Hyderabad (index)",
+    "priority": "P2",
+    "group": "locations",
+    "template": "HubPage",
+    "parent": "/",
+    "note": "added after the PDF"
+  }
+]

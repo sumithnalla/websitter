@@ -1,0 +1,80 @@
+# Websitter build progress
+
+Source of truth: `md files/Websitter_Codex_Build_Plan.md` and `md files/routes.manifest.json`.
+The homepage visual design is locked. Complete each phase gate before starting the next phase.
+Commit and push after each completed phase. Phase 2 requires owner review before page production;
+Phase 8 requires owner sign-off before production deployment and sitemap submission.
+
+## Phase 0: Safety net and cleanup
+
+- [ ] Capture homepage visual baselines at 375, 768 and 1440 px.
+- [ ] Fix encoding issues and unsafe logo conversion / image-save middleware.
+- [ ] Optimize existing images and add dimensions and lazy loading where appropriate.
+- [ ] Improve contact form verification, source tracking and Apps Script email escaping.
+- [ ] Pass the visual, lint, build and encoding gate.
+
+## Phase 1: Foundation (routing, prerender, shell)
+
+- [ ] Add route manifest-driven routing and static prerendering.
+- [ ] Add page head metadata and verify prerendered title, canonical and JSON-LD.
+- [ ] Add the shared page shell, navigation entry and footer link columns.
+- [ ] Generate a real 404 page and confirm hosting behavior.
+- [ ] Pass prerender, hydration and homepage visual gates.
+
+## Phase 2: Templates and section library
+
+- [ ] Build reusable page templates and the section library using the locked design system.
+- [ ] Create the seven sample pages specified in the plan.
+- [ ] Pass `check:all` and review samples at 375, 768 and 1440 px.
+- [ ] Obtain owner approval before mass-producing pages.
+
+## Phase 3: Image and mockup system
+
+- [ ] Build the repeatable mockup/image generation workflow.
+- [ ] Add alt text and explicit dimensions to every generated image.
+- [ ] Verify sample pages and the image performance gate.
+
+## Phase 4: P1 pages (38 pages)
+
+- [ ] Create P1 page content from approved source material; record missing facts for the owner.
+- [ ] Prerender every P1 route and verify internal links and metadata.
+- [ ] Add P1 pages to sitemap and relevant navigation, footer and hubs.
+- [ ] Pass the P1 `check:all` gate.
+
+## Phase 5: P2 pages (46 pages)
+
+- [ ] Create P2 page content from approved source material; record missing facts for the owner.
+- [ ] Prerender every P2 route and verify internal links and metadata.
+- [ ] Check unique location content and similarity below 40%.
+- [ ] Pass the P2 `check:all` gate.
+
+## Phase 6: P3 pages (18 pages) and blog starter
+
+- [ ] Create P3 page content from approved source material.
+- [ ] Create the six starter blog posts specified by the plan.
+- [ ] Verify all manifest routes exist and there are no orphan pages.
+
+## Phase 7: SEO / AEO / GEO layer
+
+- [ ] Add robots.txt, llms.txt, sitemap generation and structured data.
+- [ ] Verify canonical URLs, metadata, FAQ/schema and internal linking.
+- [ ] Pass `check:all` with zero warnings and include all indexable pages in sitemap.
+
+## Phase 8: QA, performance, accessibility, launch
+
+- [ ] Complete responsive visual, performance, accessibility and content QA.
+- [ ] Meet the targets in the build plan and obtain owner sign-off.
+- [ ] Deploy to production and submit the sitemap after approval.
+
+## Page batches
+
+- [ ] Phase 2 sample batch: seven representative pages.
+- [ ] Phase 4 batch: all P1 routes from `routes.manifest.json`.
+- [ ] Phase 5 batch: all P2 routes from `routes.manifest.json`.
+- [ ] Phase 6 batch: all P3 routes plus six starter blog posts.
+
+## Notes
+
+- Initial GitHub push is pending network access; the workspace arrived without Git metadata or a remote.
+- `.env` is local-only and must never be committed; `.env.example` is safe to track.
+- Do not invent business facts, testimonials, results, prices, addresses or statistics.
