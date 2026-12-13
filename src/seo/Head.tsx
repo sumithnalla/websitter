@@ -3,6 +3,7 @@ import { RouteManifestEntry } from '../content/routes';
 import { canonicalUrl, site } from '../content/site';
 import { PageData } from '../types/page';
 import { routeManifest } from '../content/routes';
+import { pageImages } from '../content/shared/images';
 
 export type PageMeta = {
   title: string;
@@ -115,7 +116,7 @@ export function createPageMeta(route: RouteManifestEntry | undefined, pathname: 
     canonical: canonicalUrl(pathname),
     robots: route && !page?.seo.noindex ? 'index, follow' : 'noindex, follow',
     schemas,
-    ogImage: page?.seo.ogImage ?? site.defaultOgImage,
+    ogImage: (page && pageImages[page.path]?.og) || page?.seo.ogImage || site.defaultOgImage,
   };
 }
 
@@ -145,9 +146,9 @@ export function renderHeadMarkup(meta: PageMeta) {
     `<meta property="og:title" content="${title}" />`,
     `<meta property="og:description" content="${description}" />`,
     `<meta property="og:image" content="${image}" />`,
-    `<meta property="og:image:type" content="image/webp" />`,
-    `<meta property="og:image:width" content="1521" />`,
-    `<meta property="og:image:height" content="832" />`,
+    `<meta property="og:image:type" content="${meta.ogImage.endsWith('.svg') ? 'image/svg+xml' : 'image/webp'}" />`,
+    `<meta property="og:image:width" content="${meta.ogImage.includes('-og.') ? '1200' : '1521'}" />`,
+    `<meta property="og:image:height" content="${meta.ogImage.includes('-og.') ? '630' : '832'}" />`,
     `<meta property="og:site_name" content="${site.name}" />`,
     `<meta property="og:locale" content="en_IN" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,

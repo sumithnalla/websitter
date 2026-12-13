@@ -31,13 +31,16 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Build typed page data, the seven sample templates, BlogIndexPage and the reusable section library using the locked design system.
 - [x] Create the seven sample pages specified in the plan, including a manifest route for the starter article.
 - [x] Pass `check:all` and review sample screenshots at 375, 768 and 1440 px.
-- [ ] Obtain owner approval before mass-producing pages.
+- [x] Obtain owner approval before mass-producing pages (approved in chat on 2026-12-13).
 
 ## Phase 3: Image and mockup system
 
-- [ ] Build the repeatable mockup/image generation workflow.
-- [ ] Add alt text and explicit dimensions to every generated image.
-- [ ] Verify sample pages and the image performance gate.
+- [x] Build reusable React mockup art for ad, analytics, local search, AI answer, CRM, website, social, email, messaging, video and GST concepts.
+- [x] Add monochrome responsive line-art React SVG illustrations.
+- [x] Build the repeatable Playwright/WebP and page-specific Open Graph generation workflow.
+- [x] Generate and wire the 7 page mockups and 1200×630 OG cards; validate page image metadata and performance.
+- [x] Add alt text, explicit dimensions and 640/1024/1600 srcset variants to every generated mockup.
+- [x] Verify sample pages and the image performance gate (mobile Lighthouse Performance 99, LCP 1.575 s, CLS 0).
 
 ## Phase 4: P1 pages (38 pages)
 
@@ -74,7 +77,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 ## Page batches
 
 - [x] Phase 2 sample batch: seven representative pages.
-- [ ] Phase 4 batch: all P1 routes from `routes.manifest.json`.
+- [ ] Phase 4 batches: all P1 routes from `routes.manifest.json`.
 - [ ] Phase 5 batch: all P2 routes from `routes.manifest.json`.
 - [ ] Phase 6 batch: all P3 routes plus six starter blog posts.
 
@@ -87,5 +90,6 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - The current route manifest remains the single routing source at `md files/routes.manifest.json`; `src/content/routes.ts` loads and types it.
 - Cloudflare Pages is the confirmed production host. `scripts/generate-cloudflare-redirects.ts` keeps the explicit trailing-slash redirects in sync with the route manifest; `public/_headers` gives prerendered HTML revalidation and Vite fingerprinted assets a one-year immutable cache.
 - Cloudflare Pages `_redirects` does not support domain-level redirects; apex/no-www enforcement must be configured in the Cloudflare dashboard if it is not already active.
-- Phase 2 has seven complete samples and a starter blog index/article route. `npm run check:all`, lint, build and 33 Playwright checks passed. The sample-page visual baselines live under `tests/visual/__screenshots__/`; owner approval is still required before any additional page batches.
+- Phase 2 has seven complete samples and a starter blog index/article route. `npm run check:all`, lint, build and 33 Playwright checks passed. The sample-page visual baselines live under `tests/visual/__screenshots__/`; owner approved proceeding with additional page batches on 2026-12-13.
+- Phase 3 image generation is reproducible with `npm run images`. Seven sample mockups export WebP at 640/1024/1600 widths; page-specific 1200×630 OG WebP cards are generated from source SVG. `npm run check:all`, lint, production build and 33 viewport visual checks passed. Google Ads sample Lighthouse mobile: Performance 99, LCP 1.575 s, CLS 0. Build still reports an advisory 557.75 KB JavaScript chunk.
 - Privacy copy is a clearly marked review draft. Hitech City context links to official Invest Telangana and Hyderabad Metro Rail sources; no Websitter street address or location-specific service claim is asserted.

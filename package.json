@@ -7,6 +7,7 @@
     "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && tsx scripts/prerender.ts && tsx scripts/generate-cloudflare-redirects.ts && tsx scripts/generate-sitemap.ts",
     "lint": "eslint --quiet ./src",
     "check:all": "tsx scripts/check-seo.ts && tsx scripts/check-links.ts && tsx scripts/check-content.ts",
+    "images": "tsx scripts/generate-images.ts",
     "preview": "vite preview",
     "test:visual": "npm run build && playwright test"
   },

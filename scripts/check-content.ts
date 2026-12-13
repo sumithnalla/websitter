@@ -1,4 +1,7 @@
 import { samplePages } from '../src/content/pageData';
+import { pageImages } from '../src/content/shared/images';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 
 const minimumWords: Record<string, number> = { ServicePage: 900, HubPage: 500, PackagePage: 600, IndustryPage: 800, LocationPage: 700, LegalPage: 250, BlogPostPage: 1200 };
 const errors: string[] = [];
@@ -17,6 +20,15 @@ for (const page of samplePages) {
   }
   for (const text of values) for (const pattern of banned) if (pattern.test(text)) errors.push(`${page.path}: prohibited placeholder or claim: ${pattern}`);
   for (const image of page.images) if (!image.src || !image.alt || image.width <= 0 || image.height <= 0) errors.push(`${page.path}: every image needs a source, descriptive alt text, width and height`);
+  const generated = pageImages[page.path];
+  if (!generated) errors.push(`${page.path}: generated mockup and OG card are missing`);
+  else {
+    if (!generated.alt.trim() || generated.width <= 0 || generated.height <= 0) errors.push(`${page.path}: generated mockup needs alt text and dimensions`);
+    const candidates = generated.srcSet.split(',').map((item) => item.trim().split(/\s+/));
+    if (candidates.length !== 3 || candidates.map((item) => item[1]).join(',') !== '640w,1024w,1600w') errors.push(`${page.path}: generated mockup needs 640/1024/1600 srcset variants`);
+    for (const [src] of candidates) if (!existsSync(path.resolve('public', `.${src}`))) errors.push(`${page.path}: generated image file is missing: ${src}`);
+    if (!existsSync(path.resolve('public', `.${generated.og}`))) errors.push(`${page.path}: generated OG card is missing: ${generated.og}`);
+  }
   if (page.template === 'LegalPage' && !page.legalReview) errors.push(`${page.path}: legal drafts must show the owner review notice`);
 }
 
