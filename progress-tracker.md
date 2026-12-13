@@ -73,9 +73,14 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Phase 8: QA, performance, accessibility, launch
 
-- [ ] Complete responsive visual, performance, accessibility, cross-browser and content QA.
-- [ ] Code-split the 1,052.53 KB client entry bundle and meet the plan's Lighthouse targets on ten representative pages.
-- [ ] Verify forms end to end and perform final homepage visual regression.
+- [x] Split homepage, content template and page-content modules; largest client entry is 252.99 KB (81.61 KB gzip), with no Vite large-chunk warning.
+- [x] Refresh and pass all 33 homepage/sample visual regression checks at 375, 768 and 1440 px; hydration checks pass.
+- [x] Pass representative-route horizontal overflow checks at 360, 375, 768, 1024 and 1440 px; keyboard navigation reaches a visible control.
+- [x] Improve contrast of small grey mono labels on light backgrounds.
+- [x] Intercept and validate enquiry submissions from three routes; all carry the correct `source_page` and no real email is sent by automated checks.
+- [x] Run mobile Lighthouse on ten representative pages; all meet Performance 90+, Accessibility 95+, SEO 100 and Best Practices 95+. The lowest scores are 95/98/100/100; maximum audited LCP is 1.807 s and CLS is 0.044.
+- [ ] Run Safari and Firefox checks and review on physical devices; only Chrome is available in this environment.
+- [ ] Complete a real delivery test to confirm the owner-configured form endpoint delivers mail.
 - [ ] Meet the targets in the build plan and obtain owner sign-off.
 - [ ] Deploy to production and submit the sitemap after approval.
 
@@ -124,5 +129,6 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - Phase 6.2 completes the remaining ten P3 routes: five area pages, three industry pages, product photography and careers. All 101 authored pages pass `check:all`, lint and the 103-route build. Location-page shingle Jaccard similarity peaks at 27.1%. The client bundle is 1,005.00 KB; code-splitting remains a Phase 8 requirement. Six starter blog articles and five new blog routes remain.
 - Phase 6.3 adds the five missing starter articles (SEO vs Ads, AEO/GEO, Meta lead tracking, website cost planning and GST registration preparation). Together with the existing Google Ads budget guide, all six are complete. All 106 content pages pass `check:all`; all 108 manifest routes have page data or are the two static routes (`/` and `/blog/`); there are no orphan routes. Lint and the 108-route production build pass. The main client bundle is 1,052.53 KB and needs code-splitting in Phase 8.
 - Phase 7 adds a canonical sitemap directive, a manifest-driven `llms.txt`, sitemap `lastmod`, a web app manifest, branded SVG/PNG icons, schema checks and a Search Console/Google Business Profile owner checklist. `check:all`, lint and the build pass; all 108 routes appear in the sitemap and `llms.txt`, and FAQ/location/article JSON-LD checks pass. The client bundle remains 1,052.62 KB; code-splitting is tracked for Phase 8. Search Console verification and sitemap submission remain owner actions after production approval.
+- Phase 8 QA implementation splits the homepage, templates and content groups into separate JS chunks. The main entry is 252.99 KB (81.61 KB gzip), down from 1,052.53 KB; no chunk warning remains. Content/link/SEO checks, lint, the 108-route build and structured-data audits pass. All 33 visual checks pass at three viewport widths; the 10-route overflow sweep passes at five widths; keyboard and reduced-motion checks pass; three intercepted form tests confirm `source_page`. Light-background mono labels and icon links were fixed from Lighthouse findings. Ten mobile Lighthouse runs meet the category targets; the lowest scores are Performance 95, Accessibility 98, Best Practices 100 and SEO 100, with max LCP 1.807 s and max CLS 0.044. Full scores are in `docs/LIGHTHOUSE_RESULTS.md`. Safari/Firefox, physical-device and real email delivery checks remain; production preview review/deploy and sitemap submission are still launch gates.
 - Phases 4.1–4.5 were pushed as `b1f2d05`, `188221b`, `c3cf154`, `0695bd4` and `aa54439`; Phase 4.6 was pushed as `945bf8e`. Phase 5.1 is adding nine remaining digital marketing services; checks and push are pending.
 - Privacy copy is a clearly marked review draft. Hitech City context links to official Invest Telangana and Hyderabad Metro Rail sources; no Websitter street address or location-specific service claim is asserted.

@@ -36,7 +36,7 @@ const AboutSection = () => {
 
             <div className={`grid grid-cols-2 md:grid-cols-3 gap-8 mt-16 border-t border-gray-100 pt-16 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-20'} transition-all duration-1000 delay-400`}>
               <div>
-                <h4 className="font-mono text-xs uppercase text-gray-400 mb-4">Frontend</h4>
+                <h4 className="font-mono text-xs uppercase text-gray-600 mb-4">Frontend</h4>
                 <ul className="space-y-2 font-bold text-lg">
                   <li>React / Next.js</li>
                   <li>TypeScript</li>
@@ -45,7 +45,7 @@ const AboutSection = () => {
                 </ul>
               </div>
               <div>
-                <h4 className="font-mono text-xs uppercase text-gray-400 mb-4">Design</h4>
+                <h4 className="font-mono text-xs uppercase text-gray-600 mb-4">Design</h4>
                 <ul className="space-y-2 font-bold text-lg">
                   <li>Figma</li>
                   <li>Motion Design</li>
@@ -54,7 +54,7 @@ const AboutSection = () => {
                 </ul>
               </div>
               <div>
-                <h4 className="font-mono text-xs uppercase text-gray-400 mb-4">Backend</h4>
+                <h4 className="font-mono text-xs uppercase text-gray-600 mb-4">Backend</h4>
                 <ul className="space-y-2 font-bold text-lg">
                   <li>Node.js</li>
                   <li>PostgreSQL</li>

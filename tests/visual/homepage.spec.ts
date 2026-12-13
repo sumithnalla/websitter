@@ -39,7 +39,7 @@ test('static homepage hydrates without mismatch warnings', async ({ page }) => {
 
 test('manifest route includes its own prerendered metadata', async ({ page }) => {
   await page.goto('/services/');
-  await expect(page).toHaveTitle('All Services | Websitter');
+  await expect(page).toHaveTitle('Digital Services for Growing Businesses');
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://websitter.in/services/');
-  await expect(page.locator('h1')).toContainText('All Services');
+  await expect(page.locator('h1')).toContainText('Digital Services');
 });

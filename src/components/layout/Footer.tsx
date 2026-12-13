@@ -69,11 +69,11 @@ export default function Footer() {
               style={{ height: '1.5rem', width: 'auto', objectFit: 'contain' }}
             />
           </a>
-          <div className="flex flex-col md:flex-row items-center gap-6 font-mono text-xs text-gray-500">
+          <div className="flex flex-col md:flex-row items-center gap-6 font-mono text-xs text-gray-400">
             <a href={`mailto:${site.email}`} className="hover:text-[#ccff00] transition-colors">{site.email}</a>
             <a href={`tel:${site.phoneInternational}`} className="hover:text-[#ccff00] transition-colors">{site.phoneDisplay}</a>
           </div>
-          <p className="font-mono text-xs text-gray-500">© 2024 ALL RIGHTS RESERVED.</p>
+          <p className="font-mono text-xs text-gray-400">© 2024 ALL RIGHTS RESERVED.</p>
         </div>
       </div>
     </footer>

@@ -15,8 +15,10 @@ Run `npm run check:all`, `npm run lint`, `npm run build` and `npm run test:visua
 ## Design and accessibility
 
 - [ ] Review the page at 375, 768 and 1440 px.
+- [ ] Check representative routes for horizontal overflow at 360, 375, 768, 1024 and 1440 px.
 - [ ] Check for horizontal overflow, clipped headings, broken tables and awkward mobile wrapping.
 - [ ] Verify keyboard focus, link purpose, accordion operation and reduced-motion behaviour.
+- [ ] Check small grey mono label contrast on light backgrounds; aim for at least 4.5:1.
 - [ ] Check image alt text and dimensions; do not use decorative images to carry required copy.
 - [ ] Confirm the shared navigation, footer, contact action and grid background remain consistent.
 
@@ -25,6 +27,8 @@ Run `npm run check:all`, `npm run lint`, `npm run build` and `npm run test:visua
 - [ ] `npm run check:all` passes without warnings.
 - [ ] `npm run lint` and `npm run build` pass.
 - [ ] Visual screenshots pass at all three viewport widths.
+- [ ] Run Lighthouse for ten representative templates and confirm the Phase 8 mobile targets.
+- [ ] Check Chrome, Safari and Firefox plus physical-device widths before launch.
 - [ ] Static output contains the route, metadata, sitemap entry and Cloudflare Pages files.
 - [ ] `npm run check:schema` passes for all prerendered routes; FAQ, location and article structured data matches visible page data.
 - [ ] `npm run check:seo-assets` confirms sitemap and `llms.txt` coverage, `lastmod`, robots sitemap URL, manifest icons and favicon.

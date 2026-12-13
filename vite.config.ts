@@ -21,4 +21,23 @@ export default defineConfig(({ mode }) => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          const normalizedId = id.replace(/\\/g, '/');
+          const contentRoot = '/src/content/pages/';
+          const contentIndex = normalizedId.indexOf(contentRoot);
+          if (contentIndex !== -1) {
+            const section = normalizedId.slice(contentIndex + contentRoot.length).split('/')[0];
+            return `content-${section}`;
+          }
+          if (normalizedId.includes('/src/content/blog/')) return 'content-blog';
+          if (normalizedId.includes('/src/pages/home/')) return 'home-page';
+          if (normalizedId.includes('/src/templates/')) return 'content-templates';
+          if (normalizedId.includes('/src/components/sections/')) return 'content-sections';
+        },
+      },
+    },
+  },
 }));

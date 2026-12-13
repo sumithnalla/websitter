@@ -112,6 +112,7 @@ const ProjectCard = ({ project, width }: { project: Project; width: number }) =>
           {project.href ? (
             <a
               href={project.href}
+              aria-label={`Open project: ${project.title}`}
               target="_blank"
               rel="noopener noreferrer"
               onClick={(e) => e.stopPropagation()}

@@ -4,7 +4,7 @@ export default function ManifestPage({ route }: { route: RouteManifestEntry }) {
   return (
     <main className="min-h-[75vh] px-[2.5%] pt-36 pb-24">
       <div className="max-w-5xl mx-auto">
-        <p className="font-mono text-xs uppercase tracking-widest text-gray-500 mb-8">
+        <p className="font-mono text-xs uppercase tracking-widest text-gray-600 mb-8">
           <a href="/" className="hover:text-black">Home</a> / {route.name}
         </p>
         <h1 className="text-5xl md:text-7xl font-bold tracking-tighter uppercase leading-[0.9] max-w-4xl">

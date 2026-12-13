@@ -1,4 +1,3 @@
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { Toaster } from '@/components/ui/sonner';
@@ -12,8 +11,6 @@ import NotFoundPage from '../pages/NotFound';
 import ContentPage from '../templates/ContentPage';
 import { getPageData } from '../content/pageData';
 import BlogIndexPage from '../templates/BlogIndexPage';
-
-const queryClient = new QueryClient();
 
 function RouteContent() {
   const location = useLocation();
@@ -37,12 +34,10 @@ function RouteContent() {
 
 export default function App() {
   return (
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Toaster />
-        <Analytics />
-        <RouteContent />
-      </TooltipProvider>
-    </QueryClientProvider>
+    <TooltipProvider>
+      <Toaster />
+      <Analytics />
+      <RouteContent />
+    </TooltipProvider>
   );
 }
