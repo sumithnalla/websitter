@@ -183,5 +183,53 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/generative-engine-optimization-geo-services-og.webp"
+  },
+  "/website-development-company-in-hyderabad/": {
+    "src": "/images/generated/website-development-company-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/website-development-company-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/website-development-company-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/website-development-company-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Website Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/website-development-company-in-hyderabad-og.webp"
+  },
+  "/website-designing-company-in-hyderabad/": {
+    "src": "/images/generated/website-designing-company-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/website-designing-company-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/website-designing-company-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/website-designing-company-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Website Designing Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/website-designing-company-in-hyderabad-og.webp"
+  },
+  "/web-development-company-in-hyderabad/": {
+    "src": "/images/generated/web-development-company-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/web-development-company-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/web-development-company-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/web-development-company-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Web Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/web-development-company-in-hyderabad-og.webp"
+  },
+  "/e-commerce-website-development-company-in-hyderabad/": {
+    "src": "/images/generated/e-commerce-website-development-company-in-hyderabad-website-commerce-mockup-1024.webp",
+    "srcSet": "/images/generated/e-commerce-website-development-company-in-hyderabad-website-commerce-mockup-640.webp 640w, /images/generated/e-commerce-website-development-company-in-hyderabad-website-commerce-mockup-1024.webp 1024w, /images/generated/e-commerce-website-development-company-in-hyderabad-website-commerce-mockup-1600.webp 1600w",
+    "alt": "Illustrative website commerce interface for E-commerce Website Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/e-commerce-website-development-company-in-hyderabad-og.webp"
+  },
+  "/custom-web-development-company-in-hyderabad/": {
+    "src": "/images/generated/custom-web-development-company-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/custom-web-development-company-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/custom-web-development-company-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/custom-web-development-company-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Custom Web Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/custom-web-development-company-in-hyderabad-og.webp"
+  },
+  "/landing-page-design-company-in-hyderabad/": {
+    "src": "/images/generated/landing-page-design-company-in-hyderabad-website-landing-mockup-1024.webp",
+    "srcSet": "/images/generated/landing-page-design-company-in-hyderabad-website-landing-mockup-640.webp 640w, /images/generated/landing-page-design-company-in-hyderabad-website-landing-mockup-1024.webp 1024w, /images/generated/landing-page-design-company-in-hyderabad-website-landing-mockup-1600.webp 1600w",
+    "alt": "Illustrative website landing interface for Landing Page Design Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/landing-page-design-company-in-hyderabad-og.webp"
   }
 } as const;

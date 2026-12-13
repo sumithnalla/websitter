@@ -17,6 +17,14 @@ const keysByTemplate: Record<string, MockupKey> = {
   IndustryPage: 'website-real-estate', LocationPage: 'local-pack', LegalPage: 'website-business', BlogPostPage: 'google-search',
   CorePage: 'website-business', AuditLandingPage: 'analytics', PortfolioPage: 'website-real-estate',
 };
+const keysByPath: Record<string, MockupKey> = {
+  '/website-development-company-in-hyderabad/': 'website-business',
+  '/website-designing-company-in-hyderabad/': 'website-business',
+  '/web-development-company-in-hyderabad/': 'website-business',
+  '/e-commerce-website-development-company-in-hyderabad/': 'website-commerce',
+  '/custom-web-development-company-in-hyderabad/': 'website-business',
+  '/landing-page-design-company-in-hyderabad/': 'website-landing',
+};
 const esc = (value: string) => value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[char]!);
 const linesFor = (value: string) => {
   const words = value.split(/\s+/);
@@ -60,7 +68,7 @@ try {
   const page = await browser.newPage({ viewport: { width: 1600, height: 1000 }, deviceScaleFactor: 1 });
   const records: Record<string, { src: string; srcSet: string; alt: string; width: number; height: number; og: string }> = {};
   for (const data of allPages) {
-    const key = keysByTemplate[data.template];
+    const key = keysByPath[data.path] ?? keysByTemplate[data.template];
     if (!mockupKeys.includes(key)) throw new Error(`Missing mockup key for ${data.path}`);
     const slug = data.path.split('/').filter(Boolean).join('-') || 'home';
     await page.goto(`http://127.0.0.1:${port}/scripts/mockup-gallery.html?mockup=${key}`);
