@@ -111,5 +111,37 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/packages-og.webp"
+  },
+  "/meta-ads-agency-in-hyderabad/": {
+    "src": "/images/generated/meta-ads-agency-in-hyderabad-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/meta-ads-agency-in-hyderabad-google-dashboard-mockup-640.webp 640w, /images/generated/meta-ads-agency-in-hyderabad-google-dashboard-mockup-1024.webp 1024w, /images/generated/meta-ads-agency-in-hyderabad-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for Meta Ads Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/meta-ads-agency-in-hyderabad-og.webp"
+  },
+  "/best-lead-generation-company-in-hyderabad/": {
+    "src": "/images/generated/best-lead-generation-company-in-hyderabad-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/best-lead-generation-company-in-hyderabad-google-dashboard-mockup-640.webp 640w, /images/generated/best-lead-generation-company-in-hyderabad-google-dashboard-mockup-1024.webp 1024w, /images/generated/best-lead-generation-company-in-hyderabad-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for Lead Generation Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/best-lead-generation-company-in-hyderabad-og.webp"
+  },
+  "/social-media-marketing-agency-in-hyderabad/": {
+    "src": "/images/generated/social-media-marketing-agency-in-hyderabad-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/social-media-marketing-agency-in-hyderabad-google-dashboard-mockup-640.webp 640w, /images/generated/social-media-marketing-agency-in-hyderabad-google-dashboard-mockup-1024.webp 1024w, /images/generated/social-media-marketing-agency-in-hyderabad-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for Social Media Marketing Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/social-media-marketing-agency-in-hyderabad-og.webp"
+  },
+  "/social-media-management-company-in-hyderabad/": {
+    "src": "/images/generated/social-media-management-company-in-hyderabad-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/social-media-management-company-in-hyderabad-google-dashboard-mockup-640.webp 640w, /images/generated/social-media-management-company-in-hyderabad-google-dashboard-mockup-1024.webp 1024w, /images/generated/social-media-management-company-in-hyderabad-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for Social Media Management Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/social-media-management-company-in-hyderabad-og.webp"
   }
 } as const;

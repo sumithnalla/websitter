@@ -21,7 +21,7 @@ for (const page of allPages) {
   for (const text of values) for (const pattern of banned) if (pattern.test(text)) errors.push(`${page.path}: prohibited placeholder or claim: ${pattern}`);
   for (const image of page.images) if (!image.src || !image.alt || image.width <= 0 || image.height <= 0) errors.push(`${page.path}: every image needs a source, descriptive alt text, width and height`);
   const generated = pageImages[page.path];
-  if (!generated && samplePages.some((sample) => sample.path === page.path)) errors.push(`${page.path}: generated mockup and OG card are missing`);
+  if (!generated) errors.push(`${page.path}: generated mockup and OG card are missing`);
   else if (generated) {
     if (!generated.alt.trim() || generated.width <= 0 || generated.height <= 0) errors.push(`${page.path}: generated mockup needs alt text and dimensions`);
     const candidates = generated.srcSet.split(',').map((item) => item.trim().split(/\s+/));

@@ -7,7 +7,7 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 - Phase 2 samples were approved by the owner on 2026-12-13.
 - Phase 3 complete: mockup and line-art components plus the one-command Playwright/WebP and OG card workflow are implemented; seven sample pages use responsive images with metadata.
 - Phase 3 gates passed: SEO/content/link checks, lint, production build, 33 visual checks, and mobile Lighthouse Performance 99 (LCP 1.575 s, CLS 0) for the Google Ads sample.
-- Phase 4.1 core batch complete locally; batches 4.2–4.6 remain. Phases 5–8 have not started. Commit each content batch after its required checks.
+- Phase 4.1 core batch complete and pushed. Phase 4.2’s four digital marketing service pages are complete locally; batches 4.3–4.6 remain. Phases 5–8 have not started. Commit each content batch after its required checks.
 
 ## Checkpoint log
 
@@ -17,4 +17,5 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 | Phase 1 | Complete | See git history | Routing, prerender and Cloudflare settings |
 | Phase 2 | Complete | See git history | Seven reviewed sample pages; owner approved next batches |
 | Phase 3 | Complete | `e9734ad` (pushed) | Image workflow and generated assets |
-| Phase 4.1 | Complete | Pending push | Core pages, hubs, audit landing page, portfolio, terms draft; `check:all`, lint and 103-route build passed |
+| Phase 4.1 | Complete | `b1f2d05` (pushed) | Core pages, hubs, audit landing page, portfolio, terms draft; `check:all`, lint and 103-route build passed |
+| Phase 4.2 | Complete | Pending push | Four marketing service pages and responsive image sets; `check:all`, lint and 103-route build passed |
