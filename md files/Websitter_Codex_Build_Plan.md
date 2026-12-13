@@ -36,7 +36,7 @@ Companion file: `routes.manifest.json` has the same route list as section 11, in
 
 | Item | Count |
 |------|-------|
-| Total routes (incl. home, 2 added index hubs) | 102 |
+| Total routes (incl. home, 2 added index hubs and six starter blog posts) | 108 |
 | P1: build before launch | 38 |
 | P2: first 30-60 days | 46 |
 | P3: fill in as site grows | 18 |
@@ -369,13 +369,13 @@ Remaining P3 pages. Then 6 starter blog posts (1,200+ words each), each linking 
 
 ### Phase 7: SEO / AEO / GEO layer
 **Tasks**
-1. Generate `sitemap.xml`, finalise `robots.txt` and `llms.txt`.
-2. Validate all JSON-LD (no errors in a schema validator) and confirm FAQ schema matches visible text.
+1. Generate `sitemap.xml` with page update dates, finalise `robots.txt` and generate `llms.txt` from the route manifest.
+2. Validate all prerendered JSON-LD and confirm FAQ, location and article schema matches page data.
 3. Internal-link audit: hub to children, child to hub, related links, footer coverage. Fix thin spots.
 4. Add `site.webmanifest`, use the existing SVG favicon properly with a PNG fallback.
 5. Prepare a Search Console submission checklist for the owner (verify domain, submit sitemap, request indexing for P1 pages) and a Google Business Profile checklist.
 
-**Gate:** `check:all` passes with zero warnings; sitemap contains every indexable page.
+**Gate:** content, SEO, link, schema and SEO asset checks pass; sitemap and `llms.txt` contain every indexable route.
 
 ### Phase 8: QA, performance, accessibility, launch
 **Tasks**
@@ -390,7 +390,7 @@ Remaining P3 pages. Then 6 starter blog posts (1,200+ words each), each linking 
 
 ---
 
-## 11. Route manifest (102 routes)
+## 11. Route manifest (108 routes after adding the starter articles and index hubs)
 
 Priority: P1 build before launch, P2 first 30-60 days, P3 later. The `/` route already exists and is only wired into the new system, not rebuilt.
 

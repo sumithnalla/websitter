@@ -1,0 +1,10 @@
+# Vite fingerprints production assets, so these URLs can be cached for a year.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Keep prerendered HTML fresh after deployments.
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*/
+  Cache-Control: public, max-age=0, must-revalidate

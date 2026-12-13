@@ -1,12 +1,18 @@
 {
-  "name": "shadcnui",
+  "name": "websitter",
   "type": "module",
   "packageManager": "pnpm@8.10.0",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && tsx scripts/prerender.ts && tsx scripts/generate-cloudflare-redirects.ts && tsx scripts/generate-sitemap.ts && tsx scripts/generate-llms.ts && tsx scripts/check-schema.ts && tsx scripts/check-seo-assets.ts",
     "lint": "eslint --quiet ./src",
-    "preview": "vite preview"
+    "check:all": "tsx scripts/check-seo.ts && tsx scripts/check-links.ts && tsx scripts/check-content.ts",
+    "check:schema": "tsx scripts/check-schema.ts",
+    "check:seo-assets": "tsx scripts/check-seo-assets.ts",
+    "images": "tsx scripts/generate-images.ts",
+    "preview": "vite preview",
+    "test:cross-browser": "playwright test --config=playwright.cross-browser.config.ts",
+    "test:visual": "npm run build && playwright test"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",
@@ -38,7 +44,6 @@
     "@radix-ui/react-toggle-group": "^1.1.0",
     "@radix-ui/react-tooltip": "^1.1.4",
     "@supabase/supabase-js": "^2.50.3",
-    "@tanstack/react-query": "^5.83.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.0.0",
@@ -70,6 +75,7 @@
   "devDependencies": {
     "@eslint/js": "^9.9.0",
     "@metagptx/vite-plugin-source-locator": "latest",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/aspect-ratio": "^0.4.2",
     "@tailwindcss/typography": "^0.5.15",
     "@types/node": "^22.5.5",
@@ -84,6 +90,7 @@
     "lovable-tagger": "^1.1.7",
     "postcss": "^8.4.47",
     "tailwindcss": "^3.4.11",
+    "tsx": "^4.23.16",
     "typescript": "^5.5.3",
     "typescript-eslint": "^8.0.1",
     "vite": "^5.4.1"

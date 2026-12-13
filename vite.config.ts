@@ -1,7 +1,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
-import fs from "fs";
 import { viteSourceLocator } from "@metagptx/vite-plugin-source-locator";
 
 // https://vitejs.dev/config/
@@ -11,36 +10,6 @@ export default defineConfig(({ mode }) => ({
       prefix: "mgx",
     }),
     react(),
-    {
-      name: 'save-transparent-image',
-      configureServer(server) {
-        server.middlewares.use((req, res, next) => {
-          if (req.url === '/api/save-image' && req.method === 'POST') {
-            let body = '';
-            req.on('data', chunk => {
-              body += chunk;
-            });
-            req.on('end', () => {
-              try {
-                const { base64Data, filename } = JSON.parse(body);
-                const data = base64Data.replace(/^data:image\/png;base64,/, "");
-                const targetPath = path.resolve(__dirname, 'public/images', filename);
-                fs.writeFileSync(targetPath, data, 'base64');
-                console.log(`Successfully generated and saved transparent image: ${filename}`);
-                res.writeHead(200, { 'Content-Type': 'application/json' });
-                res.end(JSON.stringify({ status: 'success' }));
-              } catch (e) {
-                console.error("Failed to save image:", e);
-                res.writeHead(500);
-                res.end('Error saving image');
-              }
-            });
-          } else {
-            next();
-          }
-        });
-      }
-    }
   ],
   server: {
     headers: {
@@ -50,6 +19,25 @@ export default defineConfig(({ mode }) => ({
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
+    },
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          const normalizedId = id.replace(/\\/g, '/');
+          const contentRoot = '/src/content/pages/';
+          const contentIndex = normalizedId.indexOf(contentRoot);
+          if (contentIndex !== -1) {
+            const section = normalizedId.slice(contentIndex + contentRoot.length).split('/')[0];
+            return `content-${section}`;
+          }
+          if (normalizedId.includes('/src/content/blog/')) return 'content-blog';
+          if (normalizedId.includes('/src/pages/home/')) return 'home-page';
+          if (normalizedId.includes('/src/templates/')) return 'content-templates';
+          if (normalizedId.includes('/src/components/sections/')) return 'content-sections';
+        },
+      },
     },
   },
 }));
