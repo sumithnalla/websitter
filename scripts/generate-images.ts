@@ -24,6 +24,11 @@ const keysByPath: Record<string, MockupKey> = {
   '/e-commerce-website-development-company-in-hyderabad/': 'website-commerce',
   '/custom-web-development-company-in-hyderabad/': 'website-business',
   '/landing-page-design-company-in-hyderabad/': 'website-landing',
+  '/video-production-company-in-hyderabad/': 'video-storyboard',
+  '/ai-video-production-company-in-hyderabad/': 'video-storyboard',
+  '/logo-design-and-branding-company-in-hyderabad/': 'instagram-grid',
+  '/custom-crm-development-company-in-hyderabad/': 'crm-pipeline',
+  '/digital-growth-partnership/': 'analytics',
 };
 const esc = (value: string) => value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[char]!);
 const linesFor = (value: string) => {

@@ -10,9 +10,10 @@ import { corePages } from './pages/core/core-pages';
 import serviceHubs from './pages/core/service-hubs';
 import digitalMarketingP1, { seoP1 } from './pages/digital-marketing/p1-services';
 import { websiteP1 } from './pages/websites/p1-services';
+import { creativeBusinessP1 } from './pages/services/p1-services';
 
 export const samplePages: PageData[] = [googleAds, digitalMarketingHub, googleAdsPackages, realEstateMarketing, hitechCity, privacyPolicy, budgetGuide];
-export const additionalPages: PageData[] = [...corePages, ...serviceHubs, ...digitalMarketingP1, ...seoP1, ...websiteP1];
+export const additionalPages: PageData[] = [...corePages, ...serviceHubs, ...digitalMarketingP1, ...seoP1, ...websiteP1, ...creativeBusinessP1];
 export const allPages: PageData[] = [...samplePages, ...additionalPages];
 const pagesByPath = new Map(allPages.map((page) => [page.path, page]));
 

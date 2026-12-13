@@ -231,5 +231,45 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/landing-page-design-company-in-hyderabad-og.webp"
+  },
+  "/video-production-company-in-hyderabad/": {
+    "src": "/images/generated/video-production-company-in-hyderabad-video-storyboard-mockup-1024.webp",
+    "srcSet": "/images/generated/video-production-company-in-hyderabad-video-storyboard-mockup-640.webp 640w, /images/generated/video-production-company-in-hyderabad-video-storyboard-mockup-1024.webp 1024w, /images/generated/video-production-company-in-hyderabad-video-storyboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative video storyboard interface for Video Production Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/video-production-company-in-hyderabad-og.webp"
+  },
+  "/ai-video-production-company-in-hyderabad/": {
+    "src": "/images/generated/ai-video-production-company-in-hyderabad-video-storyboard-mockup-1024.webp",
+    "srcSet": "/images/generated/ai-video-production-company-in-hyderabad-video-storyboard-mockup-640.webp 640w, /images/generated/ai-video-production-company-in-hyderabad-video-storyboard-mockup-1024.webp 1024w, /images/generated/ai-video-production-company-in-hyderabad-video-storyboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative video storyboard interface for AI Video Production Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/ai-video-production-company-in-hyderabad-og.webp"
+  },
+  "/logo-design-and-branding-company-in-hyderabad/": {
+    "src": "/images/generated/logo-design-and-branding-company-in-hyderabad-instagram-grid-mockup-1024.webp",
+    "srcSet": "/images/generated/logo-design-and-branding-company-in-hyderabad-instagram-grid-mockup-640.webp 640w, /images/generated/logo-design-and-branding-company-in-hyderabad-instagram-grid-mockup-1024.webp 1024w, /images/generated/logo-design-and-branding-company-in-hyderabad-instagram-grid-mockup-1600.webp 1600w",
+    "alt": "Illustrative instagram grid interface for Logo Design and Branding Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/logo-design-and-branding-company-in-hyderabad-og.webp"
+  },
+  "/custom-crm-development-company-in-hyderabad/": {
+    "src": "/images/generated/custom-crm-development-company-in-hyderabad-crm-pipeline-mockup-1024.webp",
+    "srcSet": "/images/generated/custom-crm-development-company-in-hyderabad-crm-pipeline-mockup-640.webp 640w, /images/generated/custom-crm-development-company-in-hyderabad-crm-pipeline-mockup-1024.webp 1024w, /images/generated/custom-crm-development-company-in-hyderabad-crm-pipeline-mockup-1600.webp 1600w",
+    "alt": "Illustrative crm pipeline interface for Custom CRM Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/custom-crm-development-company-in-hyderabad-og.webp"
+  },
+  "/digital-growth-partnership/": {
+    "src": "/images/generated/digital-growth-partnership-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-growth-partnership-analytics-mockup-640.webp 640w, /images/generated/digital-growth-partnership-analytics-mockup-1024.webp 1024w, /images/generated/digital-growth-partnership-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Digital Growth Partnership; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-growth-partnership-og.webp"
   }
 } as const;

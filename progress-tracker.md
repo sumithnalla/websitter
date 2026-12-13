@@ -81,7 +81,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Phase 4.2 digital marketing hub and service pages (digital marketing hub and Google Ads were completed in Phase 2; Meta Ads, lead generation, social marketing and social management added).
 - [x] Phase 4.3 SEO, local SEO, AI SEO, AEO and GEO service pages.
 - [x] Phase 4.4 website development hub plus design, development, e-commerce, custom development and landing page services.
-- [ ] Phase 4.5 video, creative and business systems pages.
+- [x] Phase 4.5 video production, AI video, logo/branding, custom CRM and Digital Growth Partnership package.
 - [ ] Phase 4.6 remaining P1 packages and industries.
 - [ ] Phase 5 batch: all P2 routes from `routes.manifest.json`.
 - [ ] Phase 6 batch: all P3 routes plus six starter blog posts.
@@ -98,5 +98,5 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - Phase 2 has seven complete samples and a starter blog index/article route. `npm run check:all`, lint, build and 33 Playwright checks passed. The sample-page visual baselines live under `tests/visual/__screenshots__/`; owner approved proceeding with additional page batches on 2026-12-13.
 - Phase 3 image generation is reproducible with `npm run images`. Seven sample mockups export WebP at 640/1024/1600 widths; page-specific 1200×630 OG WebP cards are generated from source SVG. `npm run check:all`, lint, production build and 33 viewport visual checks passed. Google Ads sample Lighthouse mobile: Performance 99, LCP 1.575 s, CLS 0. Build still reports an advisory 557.75 KB JavaScript chunk.
 - Phase 4.1 added six new content pages plus service and package hubs. All 14 authored pages pass SEO, link, content and generated-image checks; lint and the 103-route production prerender pass. Legal Terms and Portfolio content remain owner review drafts where business-specific approvals are required.
-- Phase 4.1, 4.2 and 4.3 were pushed as `b1f2d05`, `188221b` and `c3cf154`. Phase 4.4 adds the website hub and five service pages with generated images; `check:all`, lint and the 103-route build passed. Push this checkpoint before batch 4.5.
+- Phases 4.1–4.4 were pushed as `b1f2d05`, `188221b`, `c3cf154` and `0695bd4`. Phase 4.5 adds five video, brand, CRM and partnership pages with responsive visuals; `check:all`, lint and the 103-route build passed. Push before batch 4.6.
 - Privacy copy is a clearly marked review draft. Hitech City context links to official Invest Telangana and Hyderabad Metro Rail sources; no Websitter street address or location-specific service claim is asserted.
