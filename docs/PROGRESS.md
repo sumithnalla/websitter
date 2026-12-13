@@ -11,7 +11,7 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 
 ## Checkpoint log
 
-Phase 8 QA implementation now has a 252.99 KB client entry chunk (81.61 KB gzip), passing responsive and visual QA, keyboard/reduced-motion checks and intercepted source-page form tests. Ten mobile Lighthouse runs meet the score, LCP and CLS targets; detailed results are in `docs/LIGHTHOUSE_RESULTS.md`. Safari/Firefox, physical-device, live email-delivery and final launch checks remain.
+Phase 8 QA implementation now has a 252.99 KB client entry chunk (81.61 KB gzip), passing responsive and visual QA, keyboard/reduced-motion checks and intercepted source-page form tests. Ten mobile Lighthouse runs meet the score, LCP and CLS targets; detailed results are in `docs/LIGHTHOUSE_RESULTS.md`. Firefox and WebKit responsive/keyboard checks also pass. Physical-device/Safari review, live email-delivery and final launch checks remain.
 
 | Phase / batch | Status | Commit | Notes |
 | --- | --- | --- | --- |
@@ -35,4 +35,4 @@ Phase 8 QA implementation now has a 252.99 KB client entry chunk (81.61 KB gzip)
 | Phase 6.1 | Complete | `90a5bf2` (pushed) | Eight P3 marketing, website and business pages with visuals; `check:all`, lint and 103-route build passed |
 | Phase 6.2 | Complete | `47d4d1d` (pushed) | Remaining ten P3 pages with visuals; all 18 P3 routes done, location similarity 27.1%; checks, lint and build passed |
 | Phase 6.3 | Complete | `fdf834e` (pushed) | Five additional starter articles; six total blog posts, 108 manifest routes covered, no orphan pages; checks, lint and 108-route build passed |
-| Phase 8 QA implementation | In progress | See git history | Ten mobile Lighthouse audits meet targets and 48 Chrome/Playwright checks pass. Safari/Firefox, physical-device review, actual email delivery, owner preview approval and production release remain. |
+| Phase 8 QA implementation | In progress | See git history | Ten mobile Lighthouse audits meet targets, 48 Chrome/Playwright checks pass, and Firefox/WebKit responsive and keyboard checks pass. Physical-device/Safari review, actual email delivery, owner preview approval and production release remain. |

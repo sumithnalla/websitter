@@ -11,6 +11,7 @@
     "check:seo-assets": "tsx scripts/check-seo-assets.ts",
     "images": "tsx scripts/generate-images.ts",
     "preview": "vite preview",
+    "test:cross-browser": "playwright test --config=playwright.cross-browser.config.ts",
     "test:visual": "npm run build && playwright test"
   },
   "dependencies": {

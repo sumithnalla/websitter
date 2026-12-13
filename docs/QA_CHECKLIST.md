@@ -29,6 +29,7 @@ Run `npm run check:all`, `npm run lint`, `npm run build` and `npm run test:visua
 - [ ] Visual screenshots pass at all three viewport widths.
 - [ ] Run Lighthouse for ten representative templates and confirm the Phase 8 mobile targets.
 - [ ] Check Chrome, Safari and Firefox plus physical-device widths before launch.
+- [ ] Run `npm run test:cross-browser` for Firefox and WebKit keyboard/responsive checks.
 - [ ] Static output contains the route, metadata, sitemap entry and Cloudflare Pages files.
 - [ ] `npm run check:schema` passes for all prerendered routes; FAQ, location and article structured data matches visible page data.
 - [ ] `npm run check:seo-assets` confirms sitemap and `llms.txt` coverage, `lastmod`, robots sitemap URL, manifest icons and favicon.
