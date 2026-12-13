@@ -8,7 +8,7 @@ const row1Projects = [
     title: "E-COMMERCE EVOLUTION",
     category: "Demo",
     year: "2026",
-    image: "/images/gg.png",
+    image: "/images/gg.webp",
     href: "https://aoakh.pages.dev",
   },
   {
@@ -43,7 +43,7 @@ const row2Projects = [
     title: "LUXURY REAL ESTATE",
     category: "Web Design",
     year: "2024",
-    image: "/images/LuxuryRealEstate.png",
+    image: "/images/LuxuryRealEstate.webp",
   },
   {
     title: "BUSINESS WEBSITE",
@@ -81,18 +81,23 @@ interface Project {
 
 // ── Single Card ──────────────────────────────────────────────
 const ProjectCard = ({ project, width }: { project: Project; width: number }) => {
+  const height = Math.round(width * (width < 420 ? 0.63 : 320 / 420));
+
   return (
     <div
       className="group relative rounded-[24px] overflow-hidden bg-white shadow-sm hover:shadow-xl transition-all duration-500 ease-out flex-shrink-0"
       style={{
         width,
-        height: Math.round(width * (width < 420 ? 0.63 : 320 / 420)),
+        height,
       }}
     >
       <div className="absolute inset-0 overflow-hidden">
         <img
           src={project.image}
           alt={project.title}
+          width={width}
+          height={height}
+          loading="lazy"
           className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
           draggable={false}
         />
@@ -148,6 +153,9 @@ const ScrollingRow = ({
   const getCardWidth = () => Math.min(420, Math.max(280, window.innerWidth - 40));
   const [cardWidth, setCardWidth] = useState(getCardWidth);
   const [isMobile, setIsMobile] = useState(() => window.innerWidth < 640);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  );
   const GAP = cardWidth < 420 ? 16 : 32;
   const CARD_STEP = cardWidth + GAP;
   const SET_WIDTH = projects.length * CARD_STEP;
@@ -184,6 +192,14 @@ const ScrollingRow = ({
     return () => window.removeEventListener('resize', updateCardWidth);
   }, []);
 
+  useEffect(() => {
+    const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const updatePreference = () => setPrefersReducedMotion(mediaQuery.matches);
+    updatePreference();
+    mediaQuery.addEventListener('change', updatePreference);
+    return () => mediaQuery.removeEventListener('change', updatePreference);
+  }, []);
+
   // Wrap position to keep it within [0, SET_WIDTH) for seamless looping
   const wrapPos = useCallback(
     (p: number) => ((p % SET_WIDTH) + SET_WIDTH) % SET_WIDTH,
@@ -194,6 +210,7 @@ const ScrollingRow = ({
   const animate = useCallback(() => {
     const st = animState.current;
     const track = trackRef.current;
+    if (prefersReducedMotion) return;
     if (!track) {
       st.rafId = requestAnimationFrame(animate);
       return;
@@ -241,7 +258,7 @@ const ScrollingRow = ({
     const centeredOffset = isMobile ? Math.max(0, (containerWidth - cardWidth) / 2) : 0;
     track.style.transform = `translateX(${centeredOffset - st.pos}px)`;
     st.rafId = requestAnimationFrame(animate);
-  }, [CARD_STEP, cardWidth, direction, isMobile, wrapPos]);
+  }, [CARD_STEP, cardWidth, direction, isMobile, prefersReducedMotion, wrapPos]);
 
   // ── Drag handlers ───────────────────────────────────────────
   const onPointerDown = useCallback(
@@ -319,8 +336,9 @@ const ScrollingRow = ({
   const onWheel = useCallback(
     (e: WheelEvent) => {
       if (isMobile) return;
-      // Only respond to horizontal-ish scrolls or if shift is held
-      const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+      // Let ordinary vertical wheel movement continue scrolling the page.
+      if (Math.abs(e.deltaY) >= Math.abs(e.deltaX) && !e.shiftKey) return;
+      const delta = e.shiftKey ? e.deltaY : e.deltaX;
       if (delta === 0) return;
 
       e.preventDefault();

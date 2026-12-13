@@ -14,7 +14,7 @@ const ServicesSection = () => {
       </div>
 
       <div className="relative flex overflow-x-hidden py-12 border-y border-white/10 bg-black/50">
-        <div className="animate-marquee whitespace-nowrap flex items-center">
+        <div className="animate-marquee websitter-marquee whitespace-nowrap flex items-center">
           {/* First Loop */}
           {services.map((service, index) => (
             <span key={index} className="mx-8 text-6xl md:text-8xl font-bold tracking-tighter hover:text-transparent hover:stroke-white hover:bg-clip-text hover:bg-gradient-to-r hover:from-[#ccff00] hover:to-white transition-all cursor-default select-none">

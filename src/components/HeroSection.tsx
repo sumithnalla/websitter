@@ -47,12 +47,17 @@ const HeroSection = () => {
             </div>
           </div>
           
-          <div className="animate-bounce self-end md:self-auto">
-            <ArrowDown className="w-12 h-12 text-black cursor-pointer" onClick={() => {
+          <button
+            type="button"
+            aria-label="Scroll to selected works"
+            className="animate-bounce websitter-bounce inline-flex items-center justify-center self-end md:self-auto border-0 bg-transparent p-0"
+            onClick={() => {
               const portfolio = document.getElementById('portfolio');
               if (portfolio) portfolio.scrollIntoView({ behavior: 'smooth' });
-            }} />
-          </div>
+            }}
+          >
+            <ArrowDown className="w-12 h-12 text-black cursor-pointer" />
+          </button>
         </div>
       </div>
       <ContactModal open={isContactOpen} onOpenChange={setIsContactOpen} />

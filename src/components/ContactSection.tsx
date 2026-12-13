@@ -13,7 +13,7 @@ const ContactSection = () => {
             <p>websitter.in@gmail.com</p>
             <p>+91 6301251516</p>
             <div className="flex flex-wrap gap-4 md:gap-6 pt-5 md:pt-8">
-              {[{ label: 'TWITTER', href: '#' }, { label: 'LINKEDIN', href: '#' }, { label: 'FACEBOOK', href: 'https://www.facebook.com/websitter.in/' }, { label: 'INSTAGRAM', href: 'https://www.instagram.com/websitter.in?igsh=dzVhYWlya2c0Y2Nu' }].map((social) => (
+              {[{ label: 'FACEBOOK', href: 'https://www.facebook.com/websitter.in/' }, { label: 'INSTAGRAM', href: 'https://www.instagram.com/websitter.in?igsh=dzVhYWlya2c0Y2Nu' }].map((social) => (
                 <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] hover:underline decoration-[#ccff00] underline-offset-4 transition-all">{social.label}</a>
               ))}
             </div>

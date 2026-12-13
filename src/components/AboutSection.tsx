@@ -15,7 +15,10 @@ const AboutSection = () => {
             <div className={`aspect-[3/4] rounded-2xl overflow-hidden bg-gray-100 ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'} transition-all duration-1000`}>
               <img
                 src="/images/profileimage.jpg"
-                alt="Profile"
+                alt="Websitter team discussing a project"
+                width={1200}
+                height={1200}
+                loading="lazy"
                 className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
               />
             </div>

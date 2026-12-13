@@ -7,11 +7,13 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Phase 0: Safety net and cleanup
 
-- [ ] Capture homepage visual baselines at 375, 768 and 1440 px.
-- [ ] Fix encoding issues and unsafe logo conversion / image-save middleware.
-- [ ] Optimize existing images and add dimensions and lazy loading where appropriate.
-- [ ] Improve contact form verification, source tracking and Apps Script email escaping.
-- [ ] Pass the visual, lint, build and encoding gate.
+- [x] Capture homepage visual baselines at 375, 768 and 1440 px.
+- [x] Confirm UTF-8 copy is clean and remove unsafe logo conversion / image-save middleware.
+- [x] Optimize existing images; add dimensions and lazy loading to portfolio/about images.
+- [x] Add source-page tracking, escape submitted email content and fix `.env.example`.
+- [x] Add the accessible arrow button, reduced-motion support and non-blocking vertical scrolling.
+- [x] Remove placeholder social links and rename the package to `websitter`.
+- [x] Pass the screenshot, lint, build and encoding gate.
 
 ## Phase 1: Foundation (routing, prerender, shell)
 
@@ -75,6 +77,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Notes
 
-- Initial GitHub push is pending network access; the workspace arrived without Git metadata or a remote.
+- Initial snapshot `3f06632` is pushed to `main`; active work is on `feat/site-expansion`.
 - `.env` is local-only and must never be committed; `.env.example` is safe to track.
 - Do not invent business facts, testimonials, results, prices, addresses or statistics.
+- The plan's image audit mentions 16 unused assets; 22 files in this workspace had no code references and were removed, including the three source PNGs replaced by WebP.

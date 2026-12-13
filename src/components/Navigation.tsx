@@ -1,25 +1,15 @@
 import { useState, useEffect, useCallback } from 'react';
 import { Button } from '@/components/ui/button';
-import { makeImageTransparent } from '@/lib/imageUtils';
 
 const navItems = ['Home', 'Work', 'About', 'Contact'];
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [logoSrc, setLogoSrc] = useState('/images/transp.png');
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handleScroll);
-    makeImageTransparent('/images/transp.jpeg', 45).then((processedSrc) => {
-      setLogoSrc(processedSrc);
-      if (processedSrc.startsWith('data:')) {
-        fetch('/api/save-image', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ base64Data: processedSrc, filename: 'transp.png' }) })
-          .then(() => setLogoSrc('/images/transp.png'))
-          .catch((error) => console.log('Failed to auto-save transp.png:', error));
-      }
-    });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -56,7 +46,7 @@ const Navigation = () => {
     setIsMobileMenuOpen(false);
   };
 
-  const logoImage = (className = '') => <img src={logoSrc} alt="Websitter Logo" className={`align-middle ${className}`} style={{ height: '1.5rem', width: 'auto', objectFit: 'contain' }} onError={(event) => { event.currentTarget.src = '/images/transp.jpeg'; }} />;
+  const logoImage = (className = '') => <img src="/images/transp.png" width={1024} height={1024} alt="Websitter Logo" className={`align-middle ${className}`} style={{ height: '1.5rem', width: 'auto', objectFit: 'contain' }} />;
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'py-4 mix-blend-difference text-white' : 'py-6 text-black'}`}>
