@@ -1,12 +1,12 @@
 import { PageData, PageSection } from '../../../types/page';
 
-type DeliverySpec = {
+export type DeliverySpec = {
   path: string; title: string; keyword: string; seoTitle: string; description: string;
   sub: string; answer: string; purpose: string; planning: string; delivery: string;
   review: string; ownership: string; related: string[]; kind: 'video' | 'ai-video' | 'brand' | 'crm' | 'partnership';
 };
 
-function makeDeliveryPage(spec: DeliverySpec): PageData {
+export function makeDeliveryPage(spec: DeliverySpec): PageData {
   const sections: PageSection[] = [
     { type: 'featureGrid', heading: `${spec.keyword}: define the job first`, intro: spec.purpose, paragraphs: [
       `Before selecting a format, tool or production method, describe what the ${spec.title.toLowerCase()} work should help someone understand or do. Identify the intended audience, the setting where the work will be used and the information that must remain accurate. A written purpose helps a team evaluate creative or technical choices without relying on personal preference alone.`,

@@ -431,5 +431,53 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/real-estate-website-development-in-hyderabad-og.webp"
+  },
+  "/corporate-video-production-in-hyderabad/": {
+    "src": "/images/generated/corporate-video-production-in-hyderabad-video-storyboard-mockup-1024.webp",
+    "srcSet": "/images/generated/corporate-video-production-in-hyderabad-video-storyboard-mockup-640.webp 640w, /images/generated/corporate-video-production-in-hyderabad-video-storyboard-mockup-1024.webp 1024w, /images/generated/corporate-video-production-in-hyderabad-video-storyboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative video storyboard interface for Corporate Video Production in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/corporate-video-production-in-hyderabad-og.webp"
+  },
+  "/reels-and-short-video-production-in-hyderabad/": {
+    "src": "/images/generated/reels-and-short-video-production-in-hyderabad-video-storyboard-mockup-1024.webp",
+    "srcSet": "/images/generated/reels-and-short-video-production-in-hyderabad-video-storyboard-mockup-640.webp 640w, /images/generated/reels-and-short-video-production-in-hyderabad-video-storyboard-mockup-1024.webp 1024w, /images/generated/reels-and-short-video-production-in-hyderabad-video-storyboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative video storyboard interface for Reels and Short Video Production in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/reels-and-short-video-production-in-hyderabad-og.webp"
+  },
+  "/motion-graphics-and-animation-company-in-hyderabad/": {
+    "src": "/images/generated/motion-graphics-and-animation-company-in-hyderabad-video-storyboard-mockup-1024.webp",
+    "srcSet": "/images/generated/motion-graphics-and-animation-company-in-hyderabad-video-storyboard-mockup-640.webp 640w, /images/generated/motion-graphics-and-animation-company-in-hyderabad-video-storyboard-mockup-1024.webp 1024w, /images/generated/motion-graphics-and-animation-company-in-hyderabad-video-storyboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative video storyboard interface for Motion Graphics and Animation Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/motion-graphics-and-animation-company-in-hyderabad-og.webp"
+  },
+  "/graphic-design-services-in-hyderabad/": {
+    "src": "/images/generated/graphic-design-services-in-hyderabad-instagram-grid-mockup-1024.webp",
+    "srcSet": "/images/generated/graphic-design-services-in-hyderabad-instagram-grid-mockup-640.webp 640w, /images/generated/graphic-design-services-in-hyderabad-instagram-grid-mockup-1024.webp 1024w, /images/generated/graphic-design-services-in-hyderabad-instagram-grid-mockup-1600.webp 1600w",
+    "alt": "Illustrative instagram grid interface for Graphic Design Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/graphic-design-services-in-hyderabad-og.webp"
+  },
+  "/ad-creative-design-services-in-hyderabad/": {
+    "src": "/images/generated/ad-creative-design-services-in-hyderabad-meta-carousel-mockup-1024.webp",
+    "srcSet": "/images/generated/ad-creative-design-services-in-hyderabad-meta-carousel-mockup-640.webp 640w, /images/generated/ad-creative-design-services-in-hyderabad-meta-carousel-mockup-1024.webp 1024w, /images/generated/ad-creative-design-services-in-hyderabad-meta-carousel-mockup-1600.webp 1600w",
+    "alt": "Illustrative meta carousel interface for Ad Creative Design Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/ad-creative-design-services-in-hyderabad-og.webp"
+  },
+  "/ai-content-creation-services/": {
+    "src": "/images/generated/ai-content-creation-services-ai-answer-mockup-1024.webp",
+    "srcSet": "/images/generated/ai-content-creation-services-ai-answer-mockup-640.webp 640w, /images/generated/ai-content-creation-services-ai-answer-mockup-1024.webp 1024w, /images/generated/ai-content-creation-services-ai-answer-mockup-1600.webp 1600w",
+    "alt": "Illustrative ai answer interface for AI Content Creation Services; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/ai-content-creation-services-og.webp"
   }
 } as const;

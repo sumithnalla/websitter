@@ -15,9 +15,10 @@ import { packageP1 } from './pages/packages/p1-packages';
 import itSapTraining from './pages/industries/it-sap-training';
 import { digitalMarketingP2 } from './pages/digital-marketing/p2-services';
 import { websiteP2 } from './pages/websites/p2-services';
+import { creativeP2 } from './pages/services/p2-creative';
 
 export const samplePages: PageData[] = [googleAds, digitalMarketingHub, googleAdsPackages, realEstateMarketing, hitechCity, privacyPolicy, budgetGuide];
-export const additionalPages: PageData[] = [...corePages, ...serviceHubs, ...digitalMarketingP1, ...seoP1, ...websiteP1, ...creativeBusinessP1, ...packageP1, itSapTraining, ...digitalMarketingP2, ...websiteP2];
+export const additionalPages: PageData[] = [...corePages, ...serviceHubs, ...digitalMarketingP1, ...seoP1, ...websiteP1, ...creativeBusinessP1, ...packageP1, itSapTraining, ...digitalMarketingP2, ...websiteP2, ...creativeP2];
 export const allPages: PageData[] = [...samplePages, ...additionalPages];
 const pagesByPath = new Map(allPages.map((page) => [page.path, page]));
 
