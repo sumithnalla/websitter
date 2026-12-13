@@ -143,5 +143,45 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/social-media-management-company-in-hyderabad-og.webp"
+  },
+  "/best-seo-agency-in-hyderabad/": {
+    "src": "/images/generated/best-seo-agency-in-hyderabad-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/best-seo-agency-in-hyderabad-google-dashboard-mockup-640.webp 640w, /images/generated/best-seo-agency-in-hyderabad-google-dashboard-mockup-1024.webp 1024w, /images/generated/best-seo-agency-in-hyderabad-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for Best SEO Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/best-seo-agency-in-hyderabad-og.webp"
+  },
+  "/best-local-seo-services-in-hyderabad/": {
+    "src": "/images/generated/best-local-seo-services-in-hyderabad-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/best-local-seo-services-in-hyderabad-google-dashboard-mockup-640.webp 640w, /images/generated/best-local-seo-services-in-hyderabad-google-dashboard-mockup-1024.webp 1024w, /images/generated/best-local-seo-services-in-hyderabad-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for Best Local SEO Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/best-local-seo-services-in-hyderabad-og.webp"
+  },
+  "/ai-seo-agency-in-hyderabad/": {
+    "src": "/images/generated/ai-seo-agency-in-hyderabad-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/ai-seo-agency-in-hyderabad-google-dashboard-mockup-640.webp 640w, /images/generated/ai-seo-agency-in-hyderabad-google-dashboard-mockup-1024.webp 1024w, /images/generated/ai-seo-agency-in-hyderabad-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for AI SEO Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/ai-seo-agency-in-hyderabad-og.webp"
+  },
+  "/answer-engine-optimization-aeo-services/": {
+    "src": "/images/generated/answer-engine-optimization-aeo-services-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/answer-engine-optimization-aeo-services-google-dashboard-mockup-640.webp 640w, /images/generated/answer-engine-optimization-aeo-services-google-dashboard-mockup-1024.webp 1024w, /images/generated/answer-engine-optimization-aeo-services-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for Answer Engine Optimization Services (AEO); all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/answer-engine-optimization-aeo-services-og.webp"
+  },
+  "/generative-engine-optimization-geo-services/": {
+    "src": "/images/generated/generative-engine-optimization-geo-services-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/generative-engine-optimization-geo-services-google-dashboard-mockup-640.webp 640w, /images/generated/generative-engine-optimization-geo-services-google-dashboard-mockup-1024.webp 1024w, /images/generated/generative-engine-optimization-geo-services-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for Generative Engine Optimization Services (GEO); all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/generative-engine-optimization-geo-services-og.webp"
   }
 } as const;

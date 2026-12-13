@@ -8,10 +8,10 @@ import privacyPolicy from './pages/legal/privacy-policy';
 import budgetGuide from './blog/google-ads-budget-planning-guide';
 import { corePages } from './pages/core/core-pages';
 import serviceHubs from './pages/core/service-hubs';
-import digitalMarketingP1 from './pages/digital-marketing/p1-services';
+import digitalMarketingP1, { seoP1 } from './pages/digital-marketing/p1-services';
 
 export const samplePages: PageData[] = [googleAds, digitalMarketingHub, googleAdsPackages, realEstateMarketing, hitechCity, privacyPolicy, budgetGuide];
-export const additionalPages: PageData[] = [...corePages, ...serviceHubs, ...digitalMarketingP1];
+export const additionalPages: PageData[] = [...corePages, ...serviceHubs, ...digitalMarketingP1, ...seoP1];
 export const allPages: PageData[] = [...samplePages, ...additionalPages];
 const pagesByPath = new Map(allPages.map((page) => [page.path, page]));
 
