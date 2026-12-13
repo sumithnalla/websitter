@@ -4,7 +4,7 @@
   "packageManager": "pnpm@8.10.0",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && tsx scripts/prerender.ts && tsx scripts/generate-sitemap.ts",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && tsx scripts/prerender.ts && tsx scripts/generate-cloudflare-redirects.ts && tsx scripts/generate-sitemap.ts",
     "lint": "eslint --quiet ./src",
     "preview": "vite preview",
     "test:visual": "npm run build && playwright test"

@@ -24,7 +24,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Add centralized brand facts, environment driven GTM and all four conversion events.
 - [x] Pass root content, temporary route metadata, hydration, and homepage visual gates.
 - [x] Pass the Phase 1 gate: prerendered homepage text, temporary `/test/` title/canonical, no hydration mismatch warnings, and visual screenshots at all three widths.
-- [ ] Confirm host-specific 404/rewrite behavior after the owner identifies the production host.
+- [x] Add Cloudflare Pages trailing-slash redirects for manifest routes and cache headers for HTML and fingerprinted assets.
 
 ## Phase 2: Templates and section library
 
@@ -85,4 +85,5 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - Do not invent business facts, testimonials, results, prices, addresses or statistics.
 - The plan's image audit mentions 16 unused assets; 22 files in this workspace had no code references and were removed, including the three source PNGs replaced by WebP.
 - The current route manifest remains the single routing source at `md files/routes.manifest.json`; `src/content/routes.ts` loads and types it.
-- Host-specific `_redirects` and `_headers` are pending confirmation of the production host.
+- Cloudflare Pages is the confirmed production host. `scripts/generate-cloudflare-redirects.ts` keeps the explicit trailing-slash redirects in sync with the route manifest; `public/_headers` gives prerendered HTML revalidation and Vite fingerprinted assets a one-year immutable cache.
+- Cloudflare Pages `_redirects` does not support domain-level redirects; apex/no-www enforcement must be configured in the Cloudflare dashboard if it is not already active.
