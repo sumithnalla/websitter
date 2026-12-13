@@ -18,6 +18,12 @@ const keysByTemplate: Record<string, MockupKey> = {
   CorePage: 'website-business', AuditLandingPage: 'analytics', PortfolioPage: 'website-real-estate',
 };
 const keysByPath: Record<string, MockupKey> = {
+  '/industries/': 'analytics',
+  '/digital-marketing-for-exim-businesses-in-india/': 'website-business',
+  '/digital-marketing-for-event-and-av-rental-companies-in-hyderabad/': 'video-storyboard',
+  '/digital-marketing-for-event-planners-in-hyderabad/': 'instagram-grid',
+  '/digital-marketing-for-healthcare-in-hyderabad/': 'analytics',
+  '/digital-marketing-for-education-in-hyderabad/': 'lead-table',
   '/website-development-company-in-hyderabad/': 'website-business',
   '/website-designing-company-in-hyderabad/': 'website-business',
   '/web-development-company-in-hyderabad/': 'website-business',

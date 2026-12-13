@@ -535,5 +535,53 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/packages-custom-growth-partnership-og.webp"
+  },
+  "/digital-marketing-for-exim-businesses-in-india/": {
+    "src": "/images/generated/digital-marketing-for-exim-businesses-in-india-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-exim-businesses-in-india-website-business-mockup-640.webp 640w, /images/generated/digital-marketing-for-exim-businesses-in-india-website-business-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-exim-businesses-in-india-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Digital marketing for EXIM businesses in India; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-exim-businesses-in-india-og.webp"
+  },
+  "/digital-marketing-for-event-and-av-rental-companies-in-hyderabad/": {
+    "src": "/images/generated/digital-marketing-for-event-and-av-rental-companies-in-hyderabad-video-storyboard-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-event-and-av-rental-companies-in-hyderabad-video-storyboard-mockup-640.webp 640w, /images/generated/digital-marketing-for-event-and-av-rental-companies-in-hyderabad-video-storyboard-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-event-and-av-rental-companies-in-hyderabad-video-storyboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative video storyboard interface for Digital marketing for AV rental companies in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-event-and-av-rental-companies-in-hyderabad-og.webp"
+  },
+  "/digital-marketing-for-event-planners-in-hyderabad/": {
+    "src": "/images/generated/digital-marketing-for-event-planners-in-hyderabad-instagram-grid-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-event-planners-in-hyderabad-instagram-grid-mockup-640.webp 640w, /images/generated/digital-marketing-for-event-planners-in-hyderabad-instagram-grid-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-event-planners-in-hyderabad-instagram-grid-mockup-1600.webp 1600w",
+    "alt": "Illustrative instagram grid interface for Digital marketing for event planners in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-event-planners-in-hyderabad-og.webp"
+  },
+  "/digital-marketing-for-healthcare-in-hyderabad/": {
+    "src": "/images/generated/digital-marketing-for-healthcare-in-hyderabad-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-healthcare-in-hyderabad-analytics-mockup-640.webp 640w, /images/generated/digital-marketing-for-healthcare-in-hyderabad-analytics-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-healthcare-in-hyderabad-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Digital marketing for healthcare in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-healthcare-in-hyderabad-og.webp"
+  },
+  "/digital-marketing-for-education-in-hyderabad/": {
+    "src": "/images/generated/digital-marketing-for-education-in-hyderabad-lead-table-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-education-in-hyderabad-lead-table-mockup-640.webp 640w, /images/generated/digital-marketing-for-education-in-hyderabad-lead-table-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-education-in-hyderabad-lead-table-mockup-1600.webp 1600w",
+    "alt": "Illustrative lead table interface for Digital marketing for education institutes in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-education-in-hyderabad-og.webp"
+  },
+  "/industries/": {
+    "src": "/images/generated/industries-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/industries-analytics-mockup-640.webp 640w, /images/generated/industries-analytics-mockup-1024.webp 1024w, /images/generated/industries-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Industries We Serve; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/industries-og.webp"
   }
 } as const;
