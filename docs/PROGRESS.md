@@ -7,7 +7,7 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 - Phase 2 samples were approved by the owner on 2026-12-13.
 - Phase 3 complete: mockup and line-art components plus the one-command Playwright/WebP and OG card workflow are implemented; seven sample pages use responsive images with metadata.
 - Phase 3 gates passed: SEO/content/link checks, lint, production build, 33 visual checks, and mobile Lighthouse Performance 99 (LCP 1.575 s, CLS 0) for the Google Ads sample.
-- Phases 4–6 are complete: all 46 P2 pages, 18 P3 pages and six starter blog articles are authored. All 108 manifest routes are covered, internal links have no orphans, and the 108-route production build passes. Phase 7 SEO review and Phase 8 QA/performance work remain.
+- Phases 4–7 are complete: all 46 P2 pages, 18 P3 pages and six starter blog articles are authored. All 108 manifest routes are covered, internal links have no orphans, and the 108-route production build passes. Phase 7 adds generated sitemap and `llms.txt`, canonical robots metadata, install icons, and structured-data checks. Phase 8 QA/performance work remains.
 
 ## Checkpoint log
 

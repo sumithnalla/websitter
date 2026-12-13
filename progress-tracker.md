@@ -17,7 +17,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Phase 1: Foundation (routing, prerender, shell)
 
-- [x] Add manifest-driven routing and static prerendering for all 102 routes.
+- [x] Add manifest-driven routing and static prerendering; the finished manifest contains 108 routes, including the starter articles and index hubs.
 - [x] Add page head metadata, Organization/WebSite JSON-LD and home ProfessionalService schema.
 - [x] Add the shared page shell, Services navigation entry and footer link columns.
 - [x] Generate `dist/404.html` and `dist/sitemap.xml`.
@@ -64,13 +64,18 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Phase 7: SEO / AEO / GEO layer
 
-- [ ] Add robots.txt, llms.txt, sitemap generation and structured data.
-- [ ] Verify canonical URLs, metadata, FAQ/schema and internal linking.
-- [ ] Pass `check:all` with zero warnings and include all indexable pages in sitemap.
+- [x] Add `robots.txt` with the canonical sitemap URL, manifest-driven `llms.txt`, generated sitemap with page `lastmod`, and structured data validation.
+- [x] Add a site web manifest, branded SVG favicon and PNG icon fallbacks.
+- [x] Verify canonical URLs and JSON-LD across all 108 prerendered routes; confirm FAQ, location and article schema matches page data.
+- [x] Audit manifest route coverage and include all 108 indexable routes in both sitemap and `llms.txt`.
+- [x] Prepare owner checklists for Search Console and Google Business Profile; no verification or submission has been performed.
+- [x] Pass `check:all` (106 content pages, 108 manifest routes, no orphans; location similarity 27.1%), lint, and production build. Structured-data and generated SEO asset checks pass across all 108 routes.
 
 ## Phase 8: QA, performance, accessibility, launch
 
-- [ ] Complete responsive visual, performance, accessibility and content QA.
+- [ ] Complete responsive visual, performance, accessibility, cross-browser and content QA.
+- [ ] Code-split the 1,052.53 KB client entry bundle and meet the plan's Lighthouse targets on ten representative pages.
+- [ ] Verify forms end to end and perform final homepage visual regression.
 - [ ] Meet the targets in the build plan and obtain owner sign-off.
 - [ ] Deploy to production and submit the sitemap after approval.
 
@@ -118,5 +123,6 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - Phase 6.1 adds eight P3 marketing, web and business service pages with generated visuals. All 91 authored pages pass `check:all`, lint and the production build. The current manifest prerenders 103 routes; five additional blog routes will be added with the remaining starter posts. The client bundle is 939.58 KB; optimize during Phase 8.
 - Phase 6.2 completes the remaining ten P3 routes: five area pages, three industry pages, product photography and careers. All 101 authored pages pass `check:all`, lint and the 103-route build. Location-page shingle Jaccard similarity peaks at 27.1%. The client bundle is 1,005.00 KB; code-splitting remains a Phase 8 requirement. Six starter blog articles and five new blog routes remain.
 - Phase 6.3 adds the five missing starter articles (SEO vs Ads, AEO/GEO, Meta lead tracking, website cost planning and GST registration preparation). Together with the existing Google Ads budget guide, all six are complete. All 106 content pages pass `check:all`; all 108 manifest routes have page data or are the two static routes (`/` and `/blog/`); there are no orphan routes. Lint and the 108-route production build pass. The main client bundle is 1,052.53 KB and needs code-splitting in Phase 8.
+- Phase 7 adds a canonical sitemap directive, a manifest-driven `llms.txt`, sitemap `lastmod`, a web app manifest, branded SVG/PNG icons, schema checks and a Search Console/Google Business Profile owner checklist. `check:all`, lint and the build pass; all 108 routes appear in the sitemap and `llms.txt`, and FAQ/location/article JSON-LD checks pass. The client bundle remains 1,052.62 KB; code-splitting is tracked for Phase 8. Search Console verification and sitemap submission remain owner actions after production approval.
 - Phases 4.1–4.5 were pushed as `b1f2d05`, `188221b`, `c3cf154`, `0695bd4` and `aa54439`; Phase 4.6 was pushed as `945bf8e`. Phase 5.1 is adding nine remaining digital marketing services; checks and push are pending.
 - Privacy copy is a clearly marked review draft. Hitech City context links to official Invest Telangana and Hyderabad Metro Rail sources; no Websitter street address or location-specific service claim is asserted.

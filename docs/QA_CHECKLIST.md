@@ -26,4 +26,7 @@ Run `npm run check:all`, `npm run lint`, `npm run build` and `npm run test:visua
 - [ ] `npm run lint` and `npm run build` pass.
 - [ ] Visual screenshots pass at all three viewport widths.
 - [ ] Static output contains the route, metadata, sitemap entry and Cloudflare Pages files.
+- [ ] `npm run check:schema` passes for all prerendered routes; FAQ, location and article structured data matches visible page data.
+- [ ] `npm run check:seo-assets` confirms sitemap and `llms.txt` coverage, `lastmod`, robots sitemap URL, manifest icons and favicon.
+- [ ] Review the generated `dist/sitemap.xml`, `dist/llms.txt`, `dist/robots.txt` and `dist/site.webmanifest` before release.
 - [ ] Update `progress-tracker.md`, then commit and push the completed phase batch.

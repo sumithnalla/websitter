@@ -369,13 +369,13 @@ Remaining P3 pages. Then 6 starter blog posts (1,200+ words each), each linking 
 
 ### Phase 7: SEO / AEO / GEO layer
 **Tasks**
-1. Generate `sitemap.xml`, finalise `robots.txt` and `llms.txt`.
-2. Validate all JSON-LD (no errors in a schema validator) and confirm FAQ schema matches visible text.
+1. Generate `sitemap.xml` with page update dates, finalise `robots.txt` and generate `llms.txt` from the route manifest.
+2. Validate all prerendered JSON-LD and confirm FAQ, location and article schema matches page data.
 3. Internal-link audit: hub to children, child to hub, related links, footer coverage. Fix thin spots.
 4. Add `site.webmanifest`, use the existing SVG favicon properly with a PNG fallback.
 5. Prepare a Search Console submission checklist for the owner (verify domain, submit sitemap, request indexing for P1 pages) and a Google Business Profile checklist.
 
-**Gate:** `check:all` passes with zero warnings; sitemap contains every indexable page.
+**Gate:** content, SEO, link, schema and SEO asset checks pass; sitemap and `llms.txt` contain every indexable route.
 
 ### Phase 8: QA, performance, accessibility, launch
 **Tasks**

@@ -36,7 +36,7 @@ export function createPageMeta(route: RouteManifestEntry | undefined, pathname: 
       '@id': organizationId,
       name: site.name,
       url: `${site.url}/`,
-      logo: `${site.url}/images/brand/notransp.png`,
+      logo: `${site.url}/images/brand/transp.png`,
       email: site.email,
       telephone: site.phoneInternational,
       sameAs: site.sameAs,
@@ -90,11 +90,15 @@ export function createPageMeta(route: RouteManifestEntry | undefined, pathname: 
       url: canonicalUrl(page.path),
     });
 
-    if (page.template === 'LocationPage') schemas.push({
-      '@context': 'https://schema.org', '@type': 'ProfessionalService',
-      name: site.name, url: canonicalUrl(page.path), description: page.seo.description,
-      provider: { '@id': organizationId }, areaServed: [...site.areaServed, 'Hitech City'].map((name) => ({ '@type': 'Place', name })),
-    });
+    if (page.template === 'LocationPage') {
+      const localArea = page.hero.eyebrow.split('·').at(-1)?.trim();
+      const areaServed = Array.from(new Set([...site.areaServed, ...(localArea ? [localArea] : [])]));
+      schemas.push({
+        '@context': 'https://schema.org', '@type': 'ProfessionalService',
+        name: site.name, url: canonicalUrl(page.path), description: page.seo.description,
+        provider: { '@id': organizationId }, areaServed: areaServed.map((name) => ({ '@type': 'Place', name })),
+      });
+    }
 
     if (page.template === 'HubPage') {
       const children = routeManifest.filter((candidate) => candidate.parent === page.path);
