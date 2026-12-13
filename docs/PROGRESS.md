@@ -11,7 +11,7 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 
 ## Checkpoint log
 
-Phase 8 QA implementation now has a 252.99 KB client entry chunk (81.61 KB gzip), passing responsive and visual QA, keyboard/reduced-motion checks and intercepted source-page form tests. Ten mobile Lighthouse runs meet the score, LCP and CLS targets; detailed results are in `docs/LIGHTHOUSE_RESULTS.md`. Firefox and WebKit responsive/keyboard checks also pass. All 461 rendered image tags across the 108 prerendered routes have alt attributes and dimensions. Physical-device/Safari review, live email-delivery and final launch checks remain.
+Phase 8 QA implementation now has a 252.99 KB client entry chunk (81.61 KB gzip), passing responsive and visual QA, keyboard/reduced-motion checks and intercepted source-page form tests. Ten mobile Lighthouse runs meet the score, LCP and CLS targets; detailed results are in `docs/LIGHTHOUSE_RESULTS.md`. Firefox and WebKit responsive/keyboard checks also pass. All 461 rendered image tags across the 108 prerendered routes have alt attributes and dimensions. Three QA enquiries from representative routes received `success` responses from the configured Apps Script endpoint; inbox receipt and source-page display still need owner confirmation. Physical-device/Safari review and final launch checks remain. Cloudflare preview access is still missing: the GitHub connector denied draft PR creation with 403, and GitHub CLI is unavailable in this environment.
 
 | Phase / batch | Status | Commit | Notes |
 | --- | --- | --- | --- |
