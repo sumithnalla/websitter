@@ -83,7 +83,8 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Phase 4.4 website development hub plus design, development, e-commerce, custom development and landing page services.
 - [x] Phase 4.5 video production, AI video, logo/branding, custom CRM and Digital Growth Partnership package.
 - [x] Phase 4.6 remaining P1 packages and industries.
-- [ ] Phase 5 batch: all P2 routes from `routes.manifest.json`.
+- [x] Phase 5.1 remaining digital marketing service pages (nine routes).
+- [ ] Phase 5 remaining routes: website, creative, business, packages, industries, locations and supporting pages.
 - [ ] Phase 6 batch: all P3 routes plus six starter blog posts.
 
 ## Notes
@@ -98,5 +99,6 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - Phase 2 has seven complete samples and a starter blog index/article route. `npm run check:all`, lint, build and 33 Playwright checks passed. The sample-page visual baselines live under `tests/visual/__screenshots__/`; owner approved proceeding with additional page batches on 2026-12-13.
 - Phase 3 image generation is reproducible with `npm run images`. Seven sample mockups export WebP at 640/1024/1600 widths; page-specific 1200×630 OG WebP cards are generated from source SVG. `npm run check:all`, lint, production build and 33 viewport visual checks passed. Google Ads sample Lighthouse mobile: Performance 99, LCP 1.575 s, CLS 0. Build still reports an advisory 557.75 KB JavaScript chunk.
 - Phase 4.1 added six new content pages plus service and package hubs. All 14 authored pages pass SEO, link, content and generated-image checks; lint and the 103-route production prerender pass. Legal Terms and Portfolio content remain owner review drafts where business-specific approvals are required.
-- Phases 4.1–4.5 were pushed as `b1f2d05`, `188221b`, `c3cf154`, `0695bd4` and `aa54439`. Phase 4.6 adds the remaining three P1 package pages and the IT/SAP training industry page. P1-wide SEO, link, content and image checks pass across 38 authored pages; lint passes and the production build prerenders all 103 routes. The build still reports the existing large JavaScript chunk advisory.
+- Phase 5.1 has nine digital marketing service pages and responsive images; all 47 content pages pass `check:all`, lint passes, and all 103 routes prerender. The client bundle is 733.82 KB; optimize during Phase 8.
+- Phases 4.1–4.5 were pushed as `b1f2d05`, `188221b`, `c3cf154`, `0695bd4` and `aa54439`; Phase 4.6 was pushed as `945bf8e`. Phase 5.1 is adding nine remaining digital marketing services; checks and push are pending.
 - Privacy copy is a clearly marked review draft. Hitech City context links to official Invest Telangana and Hyderabad Metro Rail sources; no Websitter street address or location-specific service claim is asserted.

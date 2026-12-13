@@ -33,6 +33,15 @@ const keysByPath: Record<string, MockupKey> = {
   '/packages/website-development-packages/': 'website-business',
   '/packages/website-and-ads-packages/': 'analytics',
   '/digital-marketing-for-it-training-institutes-in-hyderabad/': 'lead-table',
+  '/ppc-management-company-in-hyderabad/': 'google-dashboard',
+  '/performance-marketing-agency-in-hyderabad/': 'analytics',
+  '/google-business-profile-optimization-in-hyderabad/': 'local-pack',
+  '/technical-seo-services-in-hyderabad/': 'google-search',
+  '/ecommerce-seo-services-in-hyderabad/': 'website-commerce',
+  '/content-marketing-agency-in-hyderabad/': 'social-calendar',
+  '/email-marketing-services-in-hyderabad/': 'email-campaign',
+  '/whatsapp-marketing-services-in-hyderabad/': 'whatsapp-chat',
+  '/conversion-rate-optimization-services-in-hyderabad/': 'analytics',
 };
 const esc = (value: string) => value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[char]!);
 const linesFor = (value: string) => {

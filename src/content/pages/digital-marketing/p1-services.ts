@@ -1,12 +1,12 @@
 import { PageData, PageSection } from '../../../types/page';
 
-type ServiceSpec = {
+export type ServiceSpec = {
   path: string; title: string; keyword: string; seoTitle: string; description: string;
   sub: string; answer: string; intent: string; work: string; creative: string; measurement: string;
   related: string[]; cta?: string;
 };
 
-function buildService(spec: ServiceSpec): PageData {
+export function buildService(spec: ServiceSpec): PageData {
   const name = spec.title;
   const sections: PageSection[] = [
     { type: 'featureGrid', heading: `${spec.keyword}: strategy before activity`, intro: `A useful ${name.toLowerCase()} plan begins with the business offer, the audience and the action a person can take. The channel comes after those choices, because a campaign cannot make an unclear offer easier to evaluate.`, paragraphs: [

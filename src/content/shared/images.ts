@@ -303,5 +303,77 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/digital-marketing-for-it-training-institutes-in-hyderabad-og.webp"
+  },
+  "/ppc-management-company-in-hyderabad/": {
+    "src": "/images/generated/ppc-management-company-in-hyderabad-google-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/ppc-management-company-in-hyderabad-google-dashboard-mockup-640.webp 640w, /images/generated/ppc-management-company-in-hyderabad-google-dashboard-mockup-1024.webp 1024w, /images/generated/ppc-management-company-in-hyderabad-google-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative google dashboard interface for PPC Management Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/ppc-management-company-in-hyderabad-og.webp"
+  },
+  "/performance-marketing-agency-in-hyderabad/": {
+    "src": "/images/generated/performance-marketing-agency-in-hyderabad-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/performance-marketing-agency-in-hyderabad-analytics-mockup-640.webp 640w, /images/generated/performance-marketing-agency-in-hyderabad-analytics-mockup-1024.webp 1024w, /images/generated/performance-marketing-agency-in-hyderabad-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Performance Marketing Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/performance-marketing-agency-in-hyderabad-og.webp"
+  },
+  "/google-business-profile-optimization-in-hyderabad/": {
+    "src": "/images/generated/google-business-profile-optimization-in-hyderabad-local-pack-mockup-1024.webp",
+    "srcSet": "/images/generated/google-business-profile-optimization-in-hyderabad-local-pack-mockup-640.webp 640w, /images/generated/google-business-profile-optimization-in-hyderabad-local-pack-mockup-1024.webp 1024w, /images/generated/google-business-profile-optimization-in-hyderabad-local-pack-mockup-1600.webp 1600w",
+    "alt": "Illustrative local pack interface for Google Business Profile Optimization in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/google-business-profile-optimization-in-hyderabad-og.webp"
+  },
+  "/technical-seo-services-in-hyderabad/": {
+    "src": "/images/generated/technical-seo-services-in-hyderabad-google-search-mockup-1024.webp",
+    "srcSet": "/images/generated/technical-seo-services-in-hyderabad-google-search-mockup-640.webp 640w, /images/generated/technical-seo-services-in-hyderabad-google-search-mockup-1024.webp 1024w, /images/generated/technical-seo-services-in-hyderabad-google-search-mockup-1600.webp 1600w",
+    "alt": "Illustrative google search interface for Technical SEO Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/technical-seo-services-in-hyderabad-og.webp"
+  },
+  "/ecommerce-seo-services-in-hyderabad/": {
+    "src": "/images/generated/ecommerce-seo-services-in-hyderabad-website-commerce-mockup-1024.webp",
+    "srcSet": "/images/generated/ecommerce-seo-services-in-hyderabad-website-commerce-mockup-640.webp 640w, /images/generated/ecommerce-seo-services-in-hyderabad-website-commerce-mockup-1024.webp 1024w, /images/generated/ecommerce-seo-services-in-hyderabad-website-commerce-mockup-1600.webp 1600w",
+    "alt": "Illustrative website commerce interface for E-commerce SEO Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/ecommerce-seo-services-in-hyderabad-og.webp"
+  },
+  "/content-marketing-agency-in-hyderabad/": {
+    "src": "/images/generated/content-marketing-agency-in-hyderabad-social-calendar-mockup-1024.webp",
+    "srcSet": "/images/generated/content-marketing-agency-in-hyderabad-social-calendar-mockup-640.webp 640w, /images/generated/content-marketing-agency-in-hyderabad-social-calendar-mockup-1024.webp 1024w, /images/generated/content-marketing-agency-in-hyderabad-social-calendar-mockup-1600.webp 1600w",
+    "alt": "Illustrative social calendar interface for Content Marketing Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/content-marketing-agency-in-hyderabad-og.webp"
+  },
+  "/email-marketing-services-in-hyderabad/": {
+    "src": "/images/generated/email-marketing-services-in-hyderabad-email-campaign-mockup-1024.webp",
+    "srcSet": "/images/generated/email-marketing-services-in-hyderabad-email-campaign-mockup-640.webp 640w, /images/generated/email-marketing-services-in-hyderabad-email-campaign-mockup-1024.webp 1024w, /images/generated/email-marketing-services-in-hyderabad-email-campaign-mockup-1600.webp 1600w",
+    "alt": "Illustrative email campaign interface for Email Marketing Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/email-marketing-services-in-hyderabad-og.webp"
+  },
+  "/whatsapp-marketing-services-in-hyderabad/": {
+    "src": "/images/generated/whatsapp-marketing-services-in-hyderabad-whatsapp-chat-mockup-1024.webp",
+    "srcSet": "/images/generated/whatsapp-marketing-services-in-hyderabad-whatsapp-chat-mockup-640.webp 640w, /images/generated/whatsapp-marketing-services-in-hyderabad-whatsapp-chat-mockup-1024.webp 1024w, /images/generated/whatsapp-marketing-services-in-hyderabad-whatsapp-chat-mockup-1600.webp 1600w",
+    "alt": "Illustrative whatsapp chat interface for WhatsApp Marketing Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/whatsapp-marketing-services-in-hyderabad-og.webp"
+  },
+  "/conversion-rate-optimization-services-in-hyderabad/": {
+    "src": "/images/generated/conversion-rate-optimization-services-in-hyderabad-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/conversion-rate-optimization-services-in-hyderabad-analytics-mockup-640.webp 640w, /images/generated/conversion-rate-optimization-services-in-hyderabad-analytics-mockup-1024.webp 1024w, /images/generated/conversion-rate-optimization-services-in-hyderabad-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Conversion Rate Optimization Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/conversion-rate-optimization-services-in-hyderabad-og.webp"
   }
 } as const;
