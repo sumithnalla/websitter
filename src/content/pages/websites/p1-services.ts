@@ -1,12 +1,12 @@
 import { PageData, PageSection } from '../../../types/page';
 
-type WebsiteSpec = {
+export type WebsiteSpec = {
   path: string; title: string; keyword: string; seoTitle: string; description: string;
   sub: string; answer: string; need: string; experience: string; structure: string;
   build: string; ownership: string; related: string[];
 };
 
-function makeWebsitePage(spec: WebsiteSpec): PageData {
+export function makeWebsitePage(spec: WebsiteSpec): PageData {
   const sections: PageSection[] = [
     { type: 'featureGrid', heading: `${spec.keyword}: begin with the visitor and the task`, intro: spec.need, paragraphs: [
       'A website brief is more useful when it describes who will use the site, what they need to understand and which action should be easy to take. List the questions visitors bring, the information the business can provide and any constraints around content, timing or existing systems. This gives design and development a shared purpose.',

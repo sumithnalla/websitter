@@ -375,5 +375,61 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/conversion-rate-optimization-services-in-hyderabad-og.webp"
+  },
+  "/wordpress-development-company-in-hyderabad/": {
+    "src": "/images/generated/wordpress-development-company-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/wordpress-development-company-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/wordpress-development-company-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/wordpress-development-company-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for WordPress Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/wordpress-development-company-in-hyderabad-og.webp"
+  },
+  "/shopify-development-company-in-hyderabad/": {
+    "src": "/images/generated/shopify-development-company-in-hyderabad-website-commerce-mockup-1024.webp",
+    "srcSet": "/images/generated/shopify-development-company-in-hyderabad-website-commerce-mockup-640.webp 640w, /images/generated/shopify-development-company-in-hyderabad-website-commerce-mockup-1024.webp 1024w, /images/generated/shopify-development-company-in-hyderabad-website-commerce-mockup-1600.webp 1600w",
+    "alt": "Illustrative website commerce interface for Shopify Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/shopify-development-company-in-hyderabad-og.webp"
+  },
+  "/web-application-development-company-in-hyderabad/": {
+    "src": "/images/generated/web-application-development-company-in-hyderabad-crm-pipeline-mockup-1024.webp",
+    "srcSet": "/images/generated/web-application-development-company-in-hyderabad-crm-pipeline-mockup-640.webp 640w, /images/generated/web-application-development-company-in-hyderabad-crm-pipeline-mockup-1024.webp 1024w, /images/generated/web-application-development-company-in-hyderabad-crm-pipeline-mockup-1600.webp 1600w",
+    "alt": "Illustrative crm pipeline interface for Web Application Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/web-application-development-company-in-hyderabad-og.webp"
+  },
+  "/ui-ux-design-company-in-hyderabad/": {
+    "src": "/images/generated/ui-ux-design-company-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/ui-ux-design-company-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/ui-ux-design-company-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/ui-ux-design-company-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for UI/UX Design Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/ui-ux-design-company-in-hyderabad-og.webp"
+  },
+  "/website-redesign-services-in-hyderabad/": {
+    "src": "/images/generated/website-redesign-services-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/website-redesign-services-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/website-redesign-services-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/website-redesign-services-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Website Redesign Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/website-redesign-services-in-hyderabad-og.webp"
+  },
+  "/website-maintenance-services-in-hyderabad/": {
+    "src": "/images/generated/website-maintenance-services-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/website-maintenance-services-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/website-maintenance-services-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/website-maintenance-services-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Website Maintenance Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/website-maintenance-services-in-hyderabad-og.webp"
+  },
+  "/real-estate-website-development-in-hyderabad/": {
+    "src": "/images/generated/real-estate-website-development-in-hyderabad-website-real-estate-mockup-1024.webp",
+    "srcSet": "/images/generated/real-estate-website-development-in-hyderabad-website-real-estate-mockup-640.webp 640w, /images/generated/real-estate-website-development-in-hyderabad-website-real-estate-mockup-1024.webp 1024w, /images/generated/real-estate-website-development-in-hyderabad-website-real-estate-mockup-1600.webp 1600w",
+    "alt": "Illustrative website real estate interface for Real Estate Website Development in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/real-estate-website-development-in-hyderabad-og.webp"
   }
 } as const;
