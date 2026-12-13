@@ -5,6 +5,7 @@ const columns = [
     title: 'SERVICES',
     links: [
       ['All Services', '/services/'],
+      ['Packages', '/packages/'],
       ['Digital Marketing', '/digital-marketing-agency-in-hyderabad/'],
       ['Website Development', '/website-development-company-in-hyderabad/'],
       ['Video Production', '/video-production-company-in-hyderabad/'],
@@ -33,6 +34,7 @@ const columns = [
       ['Portfolio', '/portfolio/'],
       ['Contact Us', '/contact-us/'],
       ['Privacy Policy', '/privacy-policy/'],
+      ['Terms', '/terms-and-conditions/'],
     ],
   },
 ];

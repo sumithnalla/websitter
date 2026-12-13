@@ -6,9 +6,13 @@ import realEstateMarketing from './pages/industries/real-estate-marketing';
 import hitechCity from './pages/locations/hitech-city';
 import privacyPolicy from './pages/legal/privacy-policy';
 import budgetGuide from './blog/google-ads-budget-planning-guide';
+import { corePages } from './pages/core/core-pages';
+import serviceHubs from './pages/core/service-hubs';
 
 export const samplePages: PageData[] = [googleAds, digitalMarketingHub, googleAdsPackages, realEstateMarketing, hitechCity, privacyPolicy, budgetGuide];
-const pagesByPath = new Map(samplePages.map((page) => [page.path, page]));
+export const additionalPages: PageData[] = [...corePages, ...serviceHubs];
+export const allPages: PageData[] = [...samplePages, ...additionalPages];
+const pagesByPath = new Map(allPages.map((page) => [page.path, page]));
 
 export function getPageData(path: string) {
   return pagesByPath.get(path);

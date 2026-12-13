@@ -19,11 +19,13 @@ export function createPageMeta(route: RouteManifestEntry | undefined, pathname: 
   const title = page?.seo.title ?? (route
     ? isHome
       ? 'Websitter — Premium Web Design & Development Studio | India'
-      : `${route.name} | Websitter`
+      : pathname === '/blog/' ? 'Websitter Blog: Practical Digital Guides' : `${route.name} | Websitter`
     : 'Page Not Found | Websitter');
   const description = isHome
     ? site.description
-    : page?.seo.description ?? (route
+    : page?.seo.description ?? (pathname === '/blog/'
+      ? 'Read practical Websitter guides on websites, digital marketing, search, creative work and business technology. Explore useful questions before choosing your next step.'
+      : route
       ? `${route.name} by Websitter. Contact us to discuss your requirements.`
       : 'The page you are looking for does not exist or may have moved.');
   const organizationId = `${site.url}/#organization`;

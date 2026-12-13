@@ -1,14 +1,14 @@
-import { samplePages } from '../src/content/pageData';
+import { allPages, samplePages } from '../src/content/pageData';
 import { pageImages } from '../src/content/shared/images';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 
-const minimumWords: Record<string, number> = { ServicePage: 900, HubPage: 500, PackagePage: 600, IndustryPage: 800, LocationPage: 700, LegalPage: 250, BlogPostPage: 1200 };
+const minimumWords: Record<string, number> = { ServicePage: 900, HubPage: 500, PackagePage: 600, IndustryPage: 800, LocationPage: 700, LegalPage: 250, BlogPostPage: 1200, CorePage: 500, AuditLandingPage: 500, PortfolioPage: 500 };
 const errors: string[] = [];
 const countWords = (values: string[]) => values.join(' ').replace(/https?:\/\/\S+/g, '').trim().split(/\s+/).filter(Boolean).length;
 const banned = [/lorem ipsum/i, /\bTODO\b/i, /best in class/i];
 
-for (const page of samplePages) {
+for (const page of allPages) {
   const values = [page.hero.h1, page.hero.sub, page.answer, ...page.sections.flatMap((section) => [section.heading, section.intro ?? '', ...(section.paragraphs ?? []), ...(section.items ?? []).flatMap((item) => [item.title, item.body]), ...(section.steps ?? []).flatMap((step) => [step.title, step.body]), ...(section.bullets ?? []), ...(section.table ?? []).flatMap((col) => [col.heading, ...col.cells])]), ...page.faqs.flatMap((faq) => [faq.q, faq.a])];
   const total = countWords(values);
   const minimum = minimumWords[page.template] ?? 0;
@@ -21,8 +21,8 @@ for (const page of samplePages) {
   for (const text of values) for (const pattern of banned) if (pattern.test(text)) errors.push(`${page.path}: prohibited placeholder or claim: ${pattern}`);
   for (const image of page.images) if (!image.src || !image.alt || image.width <= 0 || image.height <= 0) errors.push(`${page.path}: every image needs a source, descriptive alt text, width and height`);
   const generated = pageImages[page.path];
-  if (!generated) errors.push(`${page.path}: generated mockup and OG card are missing`);
-  else {
+  if (!generated && samplePages.some((sample) => sample.path === page.path)) errors.push(`${page.path}: generated mockup and OG card are missing`);
+  else if (generated) {
     if (!generated.alt.trim() || generated.width <= 0 || generated.height <= 0) errors.push(`${page.path}: generated mockup needs alt text and dimensions`);
     const candidates = generated.srcSet.split(',').map((item) => item.trim().split(/\s+/));
     if (candidates.length !== 3 || candidates.map((item) => item[1]).join(',') !== '640w,1024w,1600w') errors.push(`${page.path}: generated mockup needs 640/1024/1600 srcset variants`);
@@ -39,4 +39,4 @@ if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`Content check passed for ${samplePages.length} sample pages.`);
+console.log(`Content check passed for ${allPages.length} content pages.`);

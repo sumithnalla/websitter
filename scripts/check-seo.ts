@@ -1,4 +1,4 @@
-import { samplePages } from '../src/content/pageData';
+import { allPages } from '../src/content/pageData';
 import { routeManifest } from '../src/content/routes';
 
 const errors: string[] = [];
@@ -6,7 +6,7 @@ const titles = new Set<string>();
 const descriptions = new Set<string>();
 const wordCount = (value: string) => value.trim().split(/\s+/).filter(Boolean).length;
 
-for (const page of samplePages) {
+for (const page of allPages) {
   const route = routeManifest.find((entry) => entry.path === page.path);
   if (!route) errors.push(`${page.path}: missing from routes.manifest.json`);
   if (page.seo.title.length >= 60) errors.push(`${page.path}: title must be under 60 characters (${page.seo.title.length})`);
@@ -28,4 +28,4 @@ if (errors.length) {
   console.error(`SEO check failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`SEO check passed for ${samplePages.length} sample pages.`);
+console.log(`SEO check passed for ${allPages.length} content pages.`);

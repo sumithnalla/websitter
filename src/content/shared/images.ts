@@ -55,5 +55,61 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/blog-google-ads-budget-planning-guide-og.webp"
+  },
+  "/about-us/": {
+    "src": "/images/generated/about-us-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/about-us-website-business-mockup-640.webp 640w, /images/generated/about-us-website-business-mockup-1024.webp 1024w, /images/generated/about-us-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for About Websitter; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/about-us-og.webp"
+  },
+  "/contact-us/": {
+    "src": "/images/generated/contact-us-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/contact-us-website-business-mockup-640.webp 640w, /images/generated/contact-us-website-business-mockup-1024.webp 1024w, /images/generated/contact-us-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Contact Websitter; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/contact-us-og.webp"
+  },
+  "/free-digital-audit/": {
+    "src": "/images/generated/free-digital-audit-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/free-digital-audit-analytics-mockup-640.webp 640w, /images/generated/free-digital-audit-analytics-mockup-1024.webp 1024w, /images/generated/free-digital-audit-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Free Digital Audit; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/free-digital-audit-og.webp"
+  },
+  "/portfolio/": {
+    "src": "/images/generated/portfolio-website-real-estate-mockup-1024.webp",
+    "srcSet": "/images/generated/portfolio-website-real-estate-mockup-640.webp 640w, /images/generated/portfolio-website-real-estate-mockup-1024.webp 1024w, /images/generated/portfolio-website-real-estate-mockup-1600.webp 1600w",
+    "alt": "Illustrative website real estate interface for Websitter Portfolio; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/portfolio-og.webp"
+  },
+  "/terms-and-conditions/": {
+    "src": "/images/generated/terms-and-conditions-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/terms-and-conditions-website-business-mockup-640.webp 640w, /images/generated/terms-and-conditions-website-business-mockup-1024.webp 1024w, /images/generated/terms-and-conditions-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Websitter Terms and Conditions; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/terms-and-conditions-og.webp"
+  },
+  "/services/": {
+    "src": "/images/generated/services-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/services-analytics-mockup-640.webp 640w, /images/generated/services-analytics-mockup-1024.webp 1024w, /images/generated/services-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Digital Services; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/services-og.webp"
+  },
+  "/packages/": {
+    "src": "/images/generated/packages-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/packages-analytics-mockup-640.webp 640w, /images/generated/packages-analytics-mockup-1024.webp 1024w, /images/generated/packages-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Website and Marketing Packages; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/packages-og.webp"
   }
 } as const;

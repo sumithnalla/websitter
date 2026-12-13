@@ -1,4 +1,4 @@
-export type TemplateName = 'ServicePage' | 'HubPage' | 'PackagePage' | 'IndustryPage' | 'LocationPage' | 'LegalPage' | 'BlogPostPage';
+export type TemplateName = 'ServicePage' | 'HubPage' | 'PackagePage' | 'IndustryPage' | 'LocationPage' | 'LegalPage' | 'BlogPostPage' | 'CorePage' | 'AuditLandingPage' | 'PortfolioPage';
 
 export type PageSection = {
   type?: 'featureGrid' | 'processSteps' | 'deliverablesList' | 'packageCards' | 'comparisonTable' | 'mockupShowcase' | 'locationFacts' | 'industryChallenges' | 'statsRow' | 'projectStrip' | 'articleBody' | 'legalBody';

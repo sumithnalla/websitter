@@ -5,6 +5,7 @@
 - Provide the approved Google Business Profile URL, if one should be linked.
 - Confirm the production Google Tag Manager container ID and analytics/consent setup.
 - Approve case studies, client names, testimonials, project images and any results before publication.
+- Approve each portfolio project name, image, description and outcome before publishing it as client work; the current portfolio copy avoids unapproved case-study claims.
 - Confirm which services are currently offered, including mobile app development and product photography.
 - Confirm the business/legal entity name and whether any tax filing work is delivered in-house or through a qualified partner.
 - Review Privacy, Terms and Refund drafts with a qualified legal professional in India and confirm the actual form processor, tracking tags, retention practice and grievance contact.
