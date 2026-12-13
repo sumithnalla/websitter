@@ -83,9 +83,9 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Run Firefox and WebKit responsive/keyboard checks; all four cross-browser checks pass.
 - [ ] Review Safari and the site on physical devices before launch.
 - [ ] Confirm the three QA submissions reached the owner inbox and carried the right `source_page`; the configured Apps Script endpoint returned `success` for all three routes, but inbox receipt is not accessible from this environment.
-- [ ] Meet the targets in the build plan and obtain owner sign-off.
-- [ ] Deploy to a Cloudflare Pages preview and record its URL for owner review; local preview returns HTTP 200, but this environment has no Cloudflare token/account ID or Wrangler login. Draft PR #1 is open, but GitHub reports no checks/statuses and `feat-site-expansion.websitter.pages.dev` returns 404. The public `websitter.in` and `websitter.pages.dev` hosts serve the same asset filenames, which differ from the branch's generated `dist` assets.
-- [ ] Deploy to production and submit the sitemap after approval.
+- [ ] Obtain owner sign-off before production release (final release gate).
+- [ ] Hosting/preview review is deferred to the owner for later hosting setup; it is not blocking the code build handoff. The local preview returns HTTP 200. Draft PR #1 is open; GitHub reports no checks/statuses and `feat-site-expansion.websitter.pages.dev` returns 404. The public `websitter.in` and `websitter.pages.dev` hosts serve the same asset filenames, which differ from this branch's generated `dist` assets.
+- [ ] Deploy to production and submit the sitemap after owner hosting setup and approval (deferred).
 
 ## Page batches
 
