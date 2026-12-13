@@ -43,7 +43,7 @@ const page: PageData = {
     { q: 'How long does digital marketing take to work?', a: 'The timing varies by channel and starting point. A paid campaign can begin serving after setup and approval, while organic visibility and audience trust usually require ongoing work. Neither timing guarantees a business result. The plan should set review dates and explain what evidence is useful at each stage.' },
     { q: 'Do you work with businesses outside Hyderabad?', a: 'Websitter is based in India and the website describes service areas including Hyderabad and India. The practical fit depends on the project, communication needs and delivery scope. Share where your customers are and what work you need so availability and the right working arrangement can be confirmed.' },
   ],
-  related: ['/google-ads-agency-in-hyderabad/', '/meta-ads-agency-in-hyderabad/', '/best-lead-generation-company-in-hyderabad/', '/packages/google-ads-packages/'],
+  related: ['/google-ads-agency-in-hyderabad/', '/meta-ads-agency-in-hyderabad/', '/best-lead-generation-company-in-hyderabad/', '/packages/google-ads-packages/', '/digital-marketing-for-it-training-institutes-in-hyderabad/'],
   images: [], updated: '2026-12-13',
 };
 

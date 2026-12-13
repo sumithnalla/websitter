@@ -29,6 +29,10 @@ const keysByPath: Record<string, MockupKey> = {
   '/logo-design-and-branding-company-in-hyderabad/': 'instagram-grid',
   '/custom-crm-development-company-in-hyderabad/': 'crm-pipeline',
   '/digital-growth-partnership/': 'analytics',
+  '/packages/meta-ads-packages/': 'lead-table',
+  '/packages/website-development-packages/': 'website-business',
+  '/packages/website-and-ads-packages/': 'analytics',
+  '/digital-marketing-for-it-training-institutes-in-hyderabad/': 'lead-table',
 };
 const esc = (value: string) => value.replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' })[char]!);
 const linesFor = (value: string) => {

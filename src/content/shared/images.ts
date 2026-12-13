@@ -271,5 +271,37 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/digital-growth-partnership-og.webp"
+  },
+  "/packages/meta-ads-packages/": {
+    "src": "/images/generated/packages-meta-ads-packages-lead-table-mockup-1024.webp",
+    "srcSet": "/images/generated/packages-meta-ads-packages-lead-table-mockup-640.webp 640w, /images/generated/packages-meta-ads-packages-lead-table-mockup-1024.webp 1024w, /images/generated/packages-meta-ads-packages-lead-table-mockup-1600.webp 1600w",
+    "alt": "Illustrative lead table interface for Meta Ads Packages; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/packages-meta-ads-packages-og.webp"
+  },
+  "/packages/website-development-packages/": {
+    "src": "/images/generated/packages-website-development-packages-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/packages-website-development-packages-website-business-mockup-640.webp 640w, /images/generated/packages-website-development-packages-website-business-mockup-1024.webp 1024w, /images/generated/packages-website-development-packages-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Website Development Packages; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/packages-website-development-packages-og.webp"
+  },
+  "/packages/website-and-ads-packages/": {
+    "src": "/images/generated/packages-website-and-ads-packages-analytics-mockup-1024.webp",
+    "srcSet": "/images/generated/packages-website-and-ads-packages-analytics-mockup-640.webp 640w, /images/generated/packages-website-and-ads-packages-analytics-mockup-1024.webp 1024w, /images/generated/packages-website-and-ads-packages-analytics-mockup-1600.webp 1600w",
+    "alt": "Illustrative analytics interface for Website and Advertising Packages; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/packages-website-and-ads-packages-og.webp"
+  },
+  "/digital-marketing-for-it-training-institutes-in-hyderabad/": {
+    "src": "/images/generated/digital-marketing-for-it-training-institutes-in-hyderabad-lead-table-mockup-1024.webp",
+    "srcSet": "/images/generated/digital-marketing-for-it-training-institutes-in-hyderabad-lead-table-mockup-640.webp 640w, /images/generated/digital-marketing-for-it-training-institutes-in-hyderabad-lead-table-mockup-1024.webp 1024w, /images/generated/digital-marketing-for-it-training-institutes-in-hyderabad-lead-table-mockup-1600.webp 1600w",
+    "alt": "Illustrative lead table interface for Digital Marketing for IT Training Institutes in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/digital-marketing-for-it-training-institutes-in-hyderabad-og.webp"
   }
 } as const;

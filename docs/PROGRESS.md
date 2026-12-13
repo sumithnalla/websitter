@@ -7,7 +7,7 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 - Phase 2 samples were approved by the owner on 2026-12-13.
 - Phase 3 complete: mockup and line-art components plus the one-command Playwright/WebP and OG card workflow are implemented; seven sample pages use responsive images with metadata.
 - Phase 3 gates passed: SEO/content/link checks, lint, production build, 33 visual checks, and mobile Lighthouse Performance 99 (LCP 1.575 s, CLS 0) for the Google Ads sample.
-- Phase 4.1–4.4 are complete and pushed. Phase 4.5 is complete locally; batch 4.6 remains. Phases 5–8 have not started. Commit each content batch after its required checks.
+- Phase 4 (all P1 routes) is complete locally; batch 4.6 is pending push. Phase 5 (P2 routes) has not started. Commit each content batch after its required checks.
 
 ## Checkpoint log
 
@@ -21,4 +21,5 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 | Phase 4.2 | Complete | `188221b` (pushed) | Four marketing service pages and responsive image sets; `check:all`, lint and 103-route build passed |
 | Phase 4.3 | Complete | `c3cf154` (pushed) | Five search pages (SEO, local SEO, AI SEO, AEO, GEO) and image sets; `check:all`, lint and 103-route build passed |
 | Phase 4.4 | Complete | `0695bd4` (pushed) | Website hub, five services and image sets; `check:all`, lint and 103-route build passed |
-| Phase 4.5 | Complete | Pending push | Five video, brand, CRM and partnership pages with images; `check:all`, lint and 103-route build passed |
+| Phase 4.5 | Complete | `aa54439` (pushed) | Five video, brand, CRM and partnership pages with images; `check:all`, lint and 103-route build passed |
+| Phase 4.6 | Complete | Pending push | Three remaining package pages and IT/SAP training page; P1-wide checks, lint and 103-route build passed |
