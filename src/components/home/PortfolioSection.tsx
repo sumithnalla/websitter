@@ -8,7 +8,7 @@ const row1Projects = [
     title: "E-COMMERCE EVOLUTION",
     category: "Demo",
     year: "2026",
-    image: "/images/gg.webp",
+    image: "/images/portfolio/gg.webp",
     href: "https://aoakh.pages.dev",
   },
   {
@@ -43,7 +43,7 @@ const row2Projects = [
     title: "LUXURY REAL ESTATE",
     category: "Web Design",
     year: "2024",
-    image: "/images/LuxuryRealEstate.webp",
+    image: "/images/portfolio/LuxuryRealEstate.webp",
   },
   {
     title: "BUSINESS WEBSITE",
@@ -151,8 +151,8 @@ const ScrollingRow = ({
   const trackRef = useRef<HTMLDivElement>(null);
 
   const getCardWidth = () => Math.min(420, Math.max(280, window.innerWidth - 40));
-  const [cardWidth, setCardWidth] = useState(getCardWidth);
-  const [isMobile, setIsMobile] = useState(() => window.innerWidth < 640);
+  const [cardWidth, setCardWidth] = useState(420);
+  const [isMobile, setIsMobile] = useState(false);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(
     () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
   );
@@ -188,6 +188,7 @@ const ScrollingRow = ({
       setCardWidth(getCardWidth());
       setIsMobile(window.innerWidth < 640);
     };
+    updateCardWidth();
     window.addEventListener('resize', updateCardWidth);
     return () => window.removeEventListener('resize', updateCardWidth);
   }, []);

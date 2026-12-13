@@ -1,5 +1,6 @@
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
-import { InquiryForm } from '@/components/InquiryForm';
+import { InquiryForm } from '@/components/forms/InquiryForm';
+import { site } from '../../content/site';
 
 const ContactSection = () => {
   const { ref, isVisible } = useScrollAnimation();
@@ -10,10 +11,10 @@ const ContactSection = () => {
         <div ref={ref} className={`space-y-8 md:space-y-12 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-20'} transition-all duration-1000`}>
           <h2 className="text-6xl md:text-9xl font-bold tracking-tighter leading-[0.8]">LET'S<br/>WORK<br/>TOGETHER</h2>
           <div className="space-y-4 font-mono text-base md:text-lg">
-            <p>websitter.in@gmail.com</p>
-            <p>+91 6301251516</p>
+            <a href={`mailto:${site.email}`} className="block">{site.email}</a>
+            <a href={`tel:${site.phoneInternational}`} className="block">{site.phoneDisplay}</a>
             <div className="flex flex-wrap gap-4 md:gap-6 pt-5 md:pt-8">
-              {[{ label: 'FACEBOOK', href: 'https://www.facebook.com/websitter.in/' }, { label: 'INSTAGRAM', href: 'https://www.instagram.com/websitter.in?igsh=dzVhYWlya2c0Y2Nu' }].map((social) => (
+              {[{ label: 'FACEBOOK', href: site.sameAs[1] }, { label: 'INSTAGRAM', href: site.sameAs[0] }].map((social) => (
                 <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" className="hover:text-[#ccff00] hover:underline decoration-[#ccff00] underline-offset-4 transition-all">{social.label}</a>
               ))}
             </div>

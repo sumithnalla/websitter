@@ -1,17 +1,34 @@
 import { useState, useEffect, useCallback } from 'react';
 import { Button } from '@/components/ui/button';
+import { useLocation, useNavigate } from 'react-router-dom';
+import { site } from '../../content/site';
 
-const navItems = ['Home', 'Work', 'About', 'Contact'];
+const navItems = ['Home', 'Work', 'About', 'Contact', 'Services'];
+const sectionIds: Record<string, string> = {
+  Home: 'home',
+  Work: 'portfolio',
+  About: 'about',
+  Contact: 'contact',
+  Services: 'services',
+};
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  useEffect(() => {
+    if (location.pathname !== '/' || !location.hash) return;
+    const sectionId = location.hash.slice(1);
+    window.setTimeout(() => document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' }), 0);
+  }, [location.pathname, location.hash]);
 
   // Close mobile menu when tapping anywhere outside
   const closeMobileMenu = useCallback(() => {
@@ -41,12 +58,22 @@ const Navigation = () => {
   }, [isMobileMenuOpen]);
 
   const scrollToSection = (item: string) => {
-    const sectionId = item.toLowerCase() === 'work' ? 'portfolio' : item.toLowerCase();
-    document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+    if (item === 'Services' && location.pathname !== '/') {
+      navigate('/services/');
+      setIsMobileMenuOpen(false);
+      return;
+    }
+
+    const sectionId = sectionIds[item];
+    if (location.pathname === '/') {
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      navigate(`/#${sectionId}`);
+    }
     setIsMobileMenuOpen(false);
   };
 
-  const logoImage = (className = '') => <img src="/images/transp.png" width={1024} height={1024} alt="Websitter Logo" className={`align-middle ${className}`} style={{ height: '1.5rem', width: 'auto', objectFit: 'contain' }} />;
+  const logoImage = (className = '') => <img src="/images/brand/transp.png" width={1024} height={1024} alt="Websitter Logo" className={`align-middle ${className}`} style={{ height: '1.5rem', width: 'auto', objectFit: 'contain' }} />;
 
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'py-4 mix-blend-difference text-white' : 'py-6 text-black'}`}>
@@ -55,7 +82,8 @@ const Navigation = () => {
         <button
           onClick={() => {
             closeMobileMenu();
-            document.getElementById('home')?.scrollIntoView({ behavior: 'smooth' });
+            if (location.pathname === '/') document.getElementById('home')?.scrollIntoView({ behavior: 'smooth' });
+            else navigate('/#home');
           }}
           className="text-2xl font-bold tracking-tighter font-sans transition-colors duration-300 cursor-pointer bg-transparent border-none outline-none"
         >
@@ -77,7 +105,7 @@ const Navigation = () => {
           </button>
           <div className="hidden md:block">{logoImage()}</div>
           <Button asChild className="hidden md:inline-flex rounded-full bg-white text-black hover:bg-[#ccff00] hover:text-black font-mono text-xs px-6 py-6">
-            <a href="https://wa.me/916301251516" target="_blank" rel="noopener noreferrer">LET'S TALK</a>
+            <a href={site.whatsappUrl} target="_blank" rel="noopener noreferrer">LET'S TALK</a>
           </Button>
         </div>
       </div>

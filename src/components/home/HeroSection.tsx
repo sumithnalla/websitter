@@ -2,7 +2,7 @@ import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 import { useState } from 'react';
 import { ArrowDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import ContactModal from '@/components/ContactModal';
+import ContactModal from '@/components/forms/ContactModal';
 
 const HeroSection = () => {
   const { ref, isVisible } = useScrollAnimation();

@@ -1,0 +1,159 @@
+import { useEffect } from 'react';
+import { RouteManifestEntry } from '../content/routes';
+import { canonicalUrl, site } from '../content/site';
+
+export type PageMeta = {
+  title: string;
+  description: string;
+  canonical: string;
+  robots: string;
+  schemas: Record<string, unknown>[];
+};
+
+export function createPageMeta(route: RouteManifestEntry | undefined, pathname: string): PageMeta {
+  const isHome = pathname === '/';
+  const title = route
+    ? isHome
+      ? 'Websitter — Premium Web Design & Development Studio | India'
+      : `${route.name} | Websitter`
+    : 'Page Not Found | Websitter';
+  const description = isHome
+    ? site.description
+    : route
+      ? `${route.name} by Websitter. Contact us to discuss your requirements.`
+      : 'The page you are looking for does not exist or may have moved.';
+  const organizationId = `${site.url}/#organization`;
+  const schemas: Record<string, unknown>[] = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      '@id': organizationId,
+      name: site.name,
+      url: `${site.url}/`,
+      logo: `${site.url}/images/brand/notransp.png`,
+      email: site.email,
+      telephone: site.phoneInternational,
+      sameAs: site.sameAs,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      '@id': `${site.url}/#website`,
+      url: `${site.url}/`,
+      name: site.name,
+      publisher: { '@id': organizationId },
+      inLanguage: 'en-IN',
+    },
+  ];
+
+  if (isHome) {
+    schemas.push({
+      '@context': 'https://schema.org',
+      '@type': 'ProfessionalService',
+      '@id': `${site.url}/#professional-service`,
+      name: site.name,
+      url: `${site.url}/`,
+      description: site.description,
+      email: site.email,
+      telephone: site.phoneInternational,
+      areaServed: site.areaServed.map((name) => ({ '@type': 'Place', name })),
+      provider: { '@id': organizationId },
+    });
+  }
+
+  return {
+    title,
+    description,
+    canonical: canonicalUrl(pathname),
+    robots: route ? 'index, follow' : 'noindex, follow',
+    schemas,
+  };
+}
+
+const escapeHtml = (value: string) => value
+  .replace(/&/g, '&amp;')
+  .replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;');
+
+export function renderHeadMarkup(meta: PageMeta) {
+  const title = escapeHtml(meta.title);
+  const description = escapeHtml(meta.description);
+  const canonical = escapeHtml(meta.canonical);
+  const image = escapeHtml(site.defaultOgImage);
+  const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': meta.schemas })
+    .replace(/</g, '\\u003c');
+
+  return [
+    `<title>${title}</title>`,
+    `<meta name="title" content="${title}" />`,
+    `<meta name="description" content="${description}" />`,
+    `<meta name="robots" content="${meta.robots}" />`,
+    `<meta name="theme-color" content="#000000" />`,
+    `<link rel="canonical" href="${canonical}" />`,
+    `<meta property="og:type" content="website" />`,
+    `<meta property="og:url" content="${canonical}" />`,
+    `<meta property="og:title" content="${title}" />`,
+    `<meta property="og:description" content="${description}" />`,
+    `<meta property="og:image" content="${image}" />`,
+    `<meta property="og:image:type" content="image/webp" />`,
+    `<meta property="og:image:width" content="1521" />`,
+    `<meta property="og:image:height" content="832" />`,
+    `<meta property="og:site_name" content="${site.name}" />`,
+    `<meta property="og:locale" content="en_IN" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:url" content="${canonical}" />`,
+    `<meta name="twitter:title" content="${title}" />`,
+    `<meta name="twitter:description" content="${description}" />`,
+    `<meta name="twitter:image" content="${image}" />`,
+    `<script id="websitter-jsonld" type="application/ld+json">${jsonLd}</script>`,
+  ].join('\n  ');
+}
+
+export default function Head({ meta }: { meta: PageMeta }) {
+  useEffect(() => {
+    document.title = meta.title;
+
+    const setMeta = (selector: string, attribute: string, value: string) => {
+      let element = document.head.querySelector<HTMLMetaElement>(selector);
+      if (!element) {
+        element = document.createElement('meta');
+        const [key, name] = selector.match(/\[(name|property)="([^"]+)"\]/)!.slice(1);
+        element.setAttribute(key, name);
+        document.head.appendChild(element);
+      }
+      element.setAttribute(attribute, value);
+    };
+
+    setMeta('meta[name="title"]', 'content', meta.title);
+    setMeta('meta[name="description"]', 'content', meta.description);
+    setMeta('meta[name="robots"]', 'content', meta.robots);
+    setMeta('meta[property="og:url"]', 'content', meta.canonical);
+    setMeta('meta[property="og:title"]', 'content', meta.title);
+    setMeta('meta[property="og:description"]', 'content', meta.description);
+    setMeta('meta[property="og:image"]', 'content', site.defaultOgImage);
+    setMeta('meta[name="twitter:url"]', 'content', meta.canonical);
+    setMeta('meta[name="twitter:title"]', 'content', meta.title);
+    setMeta('meta[name="twitter:description"]', 'content', meta.description);
+    setMeta('meta[name="twitter:image"]', 'content', site.defaultOgImage);
+
+    let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = meta.canonical;
+
+    let jsonLd = document.getElementById('websitter-jsonld') as HTMLScriptElement | null;
+    if (!jsonLd) {
+      jsonLd = document.createElement('script');
+      jsonLd.id = 'websitter-jsonld';
+      jsonLd.type = 'application/ld+json';
+      document.head.appendChild(jsonLd);
+    }
+    jsonLd.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': meta.schemas });
+  }, [meta]);
+
+  return null;
+}

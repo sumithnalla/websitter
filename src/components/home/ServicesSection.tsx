@@ -5,7 +5,7 @@ const services = [
 
 const ServicesSection = () => {
   return (
-    <section className="py-32 bg-black text-[#F3F3F3] overflow-hidden">
+    <section id="services" className="py-32 bg-black text-[#F3F3F3] overflow-hidden">
       <div className="mb-16 px-[2.5%]">
         <p className="font-mono text-[#ccff00] mb-4">// CAPABILITIES</p>
         <h2 className="text-4xl md:text-6xl font-bold max-w-3xl leading-tight">

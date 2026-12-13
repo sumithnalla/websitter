@@ -1,5 +1,5 @@
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
-import { InquiryForm } from '@/components/InquiryForm';
+import { InquiryForm } from './InquiryForm';
 
 type ContactModalProps = { open: boolean; onOpenChange: (open: boolean) => void; service?: string };
 

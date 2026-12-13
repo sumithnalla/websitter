@@ -17,11 +17,14 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Phase 1: Foundation (routing, prerender, shell)
 
-- [ ] Add route manifest-driven routing and static prerendering.
-- [ ] Add page head metadata and verify prerendered title, canonical and JSON-LD.
-- [ ] Add the shared page shell, navigation entry and footer link columns.
-- [ ] Generate a real 404 page and confirm hosting behavior.
-- [ ] Pass prerender, hydration and homepage visual gates.
+- [x] Add manifest-driven routing and static prerendering for all 102 routes.
+- [x] Add page head metadata, Organization/WebSite JSON-LD and home ProfessionalService schema.
+- [x] Add the shared page shell, Services navigation entry and footer link columns.
+- [x] Generate `dist/404.html` and `dist/sitemap.xml`.
+- [x] Add centralized brand facts, environment driven GTM and all four conversion events.
+- [x] Pass root content, temporary route metadata, hydration, and homepage visual gates.
+- [x] Pass the Phase 1 gate: prerendered homepage text, temporary `/test/` title/canonical, no hydration mismatch warnings, and visual screenshots at all three widths.
+- [ ] Confirm host-specific 404/rewrite behavior after the owner identifies the production host.
 
 ## Phase 2: Templates and section library
 
@@ -81,3 +84,5 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - `.env` is local-only and must never be committed; `.env.example` is safe to track.
 - Do not invent business facts, testimonials, results, prices, addresses or statistics.
 - The plan's image audit mentions 16 unused assets; 22 files in this workspace had no code references and were removed, including the three source PNGs replaced by WebP.
+- The current route manifest remains the single routing source at `md files/routes.manifest.json`; `src/content/routes.ts` loads and types it.
+- Host-specific `_redirects` and `_headers` are pending confirmation of the production host.

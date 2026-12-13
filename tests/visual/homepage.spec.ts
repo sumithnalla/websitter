@@ -20,3 +20,26 @@ test('homepage keeps its approved appearance', async ({ page }) => {
     maxDiffPixelRatio: 0,
   });
 });
+
+test('static homepage hydrates without mismatch warnings', async ({ page }) => {
+  const hydrationWarnings: string[] = [];
+  page.on('console', (message) => {
+    if (message.type() === 'warning' && /hydration|did not match|server html/i.test(message.text())) {
+      hydrationWarnings.push(message.text());
+    }
+  });
+  page.on('pageerror', (error) => {
+    if (/hydration|did not match|server html/i.test(error.message)) hydrationWarnings.push(error.message);
+  });
+
+  await page.goto('/');
+  await page.waitForTimeout(1000);
+  expect(hydrationWarnings).toEqual([]);
+});
+
+test('manifest route includes its own prerendered metadata', async ({ page }) => {
+  await page.goto('/services/');
+  await expect(page).toHaveTitle('All Services | Websitter');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://websitter.in/services/');
+  await expect(page.locator('h1')).toContainText('All Services');
+});

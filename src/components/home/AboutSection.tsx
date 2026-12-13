@@ -14,7 +14,7 @@ const AboutSection = () => {
             </h2>
             <div className={`aspect-[3/4] rounded-2xl overflow-hidden bg-gray-100 ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'} transition-all duration-1000`}>
               <img
-                src="/images/profileimage.jpg"
+                src="/images/portfolio/profileimage.jpg"
                 alt="Websitter team discussing a project"
                 width={1200}
                 height={1200}

@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
+import { trackConversion } from '../../lib/analytics';
+import { site } from '../../content/site';
 
 const APPS_SCRIPT_URL = import.meta.env.VITE_APPS_SCRIPT_URL ?? '';
 
@@ -16,9 +18,10 @@ export const InquiryForm = ({ service = 'General enquiry', onSuccess, compact = 
 
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
-    if (!APPS_SCRIPT_URL) { toast.error('Email delivery is not configured yet. Please contact us at websitter.in@gmail.com.'); return; }
+    if (!APPS_SCRIPT_URL) { toast.error(`Email delivery is not configured yet. Please contact us at ${site.email}.`); return; }
     setIsSubmitting(true);
     try {
+      trackConversion('form_submit');
       await fetch(APPS_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...formData, service, source_page: sourcePage }) });
       // no-cors responses are opaque; source_page still records the originating page.
       toast.success('Enquiry sent successfully!'); setFormData({ name: '', email: '', phone: '', message: '' }); onSuccess?.();

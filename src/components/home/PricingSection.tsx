@@ -1,5 +1,6 @@
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 import { Check } from 'lucide-react';
+import { site } from '../../content/site';
 
 const pricingPlans = [
   {
@@ -179,7 +180,7 @@ const PricingSection = () => {
 
                 {/* CTA Button */}
                 <a
-                  href={`https://wa.me/916301251516?text=${encodeURIComponent(`Hi, I'm interested in your ${plan.title} service. Can we discuss?`)}`}
+                  href={`${site.whatsappUrl}?text=${encodeURIComponent(`Hi, I'm interested in your ${plan.title} service. Can we discuss?`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`w-full rounded-full py-4 text-sm font-mono uppercase tracking-widest transition-all duration-300 text-center block ${
