@@ -28,9 +28,9 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Phase 2: Templates and section library
 
-- [ ] Build reusable page templates and the section library using the locked design system.
-- [ ] Create the seven sample pages specified in the plan.
-- [ ] Pass `check:all` and review samples at 375, 768 and 1440 px.
+- [x] Build typed page data, the seven sample templates, BlogIndexPage and the reusable section library using the locked design system.
+- [x] Create the seven sample pages specified in the plan, including a manifest route for the starter article.
+- [x] Pass `check:all` and review sample screenshots at 375, 768 and 1440 px.
 - [ ] Obtain owner approval before mass-producing pages.
 
 ## Phase 3: Image and mockup system
@@ -73,7 +73,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Page batches
 
-- [ ] Phase 2 sample batch: seven representative pages.
+- [x] Phase 2 sample batch: seven representative pages.
 - [ ] Phase 4 batch: all P1 routes from `routes.manifest.json`.
 - [ ] Phase 5 batch: all P2 routes from `routes.manifest.json`.
 - [ ] Phase 6 batch: all P3 routes plus six starter blog posts.
@@ -87,3 +87,5 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - The current route manifest remains the single routing source at `md files/routes.manifest.json`; `src/content/routes.ts` loads and types it.
 - Cloudflare Pages is the confirmed production host. `scripts/generate-cloudflare-redirects.ts` keeps the explicit trailing-slash redirects in sync with the route manifest; `public/_headers` gives prerendered HTML revalidation and Vite fingerprinted assets a one-year immutable cache.
 - Cloudflare Pages `_redirects` does not support domain-level redirects; apex/no-www enforcement must be configured in the Cloudflare dashboard if it is not already active.
+- Phase 2 has seven complete samples and a starter blog index/article route. `npm run check:all`, lint, build and 33 Playwright checks passed. The sample-page visual baselines live under `tests/visual/__screenshots__/`; owner approval is still required before any additional page batches.
+- Privacy copy is a clearly marked review draft. Hitech City context links to official Invest Telangana and Hyderabad Metro Rail sources; no Websitter street address or location-specific service claim is asserted.

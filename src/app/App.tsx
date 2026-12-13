@@ -9,13 +9,17 @@ import Analytics from './Analytics';
 import HomePage from '../pages/home/HomePage';
 import ManifestPage from '../pages/ManifestPage';
 import NotFoundPage from '../pages/NotFound';
+import ContentPage from '../templates/ContentPage';
+import { getPageData } from '../content/pageData';
+import BlogIndexPage from '../templates/BlogIndexPage';
 
 const queryClient = new QueryClient();
 
 function RouteContent() {
   const location = useLocation();
   const route = getRouteByPath(location.pathname);
-  const meta = createPageMeta(route, location.pathname);
+  const page = route ? getPageData(route.path) : undefined;
+  const meta = createPageMeta(route, location.pathname, page);
 
   return (
     <>
@@ -24,7 +28,7 @@ function RouteContent() {
         <Route path="/" element={<HomePage />} />
         <Route
           path="*"
-          element={route ? <PageShell><ManifestPage route={route} /></PageShell> : <NotFoundPage />}
+          element={page ? <ContentPage page={page} /> : route?.template === 'BlogIndexPage' ? <BlogIndexPage /> : route ? <PageShell><ManifestPage route={route} /></PageShell> : <NotFoundPage />}
         />
       </Routes>
     </>

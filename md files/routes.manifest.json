@@ -88,6 +88,14 @@
     "parent": "/"
   },
   {
+    "path": "/blog/google-ads-budget-planning-guide/",
+    "name": "How to Plan a Google Ads Budget",
+    "priority": "P2",
+    "group": "blog",
+    "template": "BlogPostPage",
+    "parent": "/blog/"
+  },
+  {
     "path": "/careers/",
     "name": "Careers",
     "priority": "P3",

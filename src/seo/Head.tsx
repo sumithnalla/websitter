@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { RouteManifestEntry } from '../content/routes';
 import { canonicalUrl, site } from '../content/site';
+import { PageData } from '../types/page';
+import { routeManifest } from '../content/routes';
 
 export type PageMeta = {
   title: string;
@@ -8,20 +10,21 @@ export type PageMeta = {
   canonical: string;
   robots: string;
   schemas: Record<string, unknown>[];
+  ogImage: string;
 };
 
-export function createPageMeta(route: RouteManifestEntry | undefined, pathname: string): PageMeta {
+export function createPageMeta(route: RouteManifestEntry | undefined, pathname: string, page?: PageData): PageMeta {
   const isHome = pathname === '/';
-  const title = route
+  const title = page?.seo.title ?? (route
     ? isHome
       ? 'Websitter — Premium Web Design & Development Studio | India'
       : `${route.name} | Websitter`
-    : 'Page Not Found | Websitter';
+    : 'Page Not Found | Websitter');
   const description = isHome
     ? site.description
-    : route
+    : page?.seo.description ?? (route
       ? `${route.name} by Websitter. Contact us to discuss your requirements.`
-      : 'The page you are looking for does not exist or may have moved.';
+      : 'The page you are looking for does not exist or may have moved.');
   const organizationId = `${site.url}/#organization`;
   const schemas: Record<string, unknown>[] = [
     {
@@ -61,12 +64,58 @@ export function createPageMeta(route: RouteManifestEntry | undefined, pathname: 
     });
   }
 
+  if (page && route) {
+    const breadcrumbItems = page.path.split('/').filter(Boolean).map((segment, index, segments) => {
+      const crumbPath = `/${segments.slice(0, index + 1).join('/')}/`;
+      const crumbRoute = routeManifest.find((candidate) => candidate.path === crumbPath);
+      return { '@type': 'ListItem', position: index + 2, name: crumbRoute?.name ?? segment.replaceAll('-', ' '), item: canonicalUrl(crumbPath) };
+    });
+    schemas.push({
+      '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+      itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: canonicalUrl('/') }, ...breadcrumbItems],
+    });
+
+    if (page.faqs.length) schemas.push({
+      '@context': 'https://schema.org', '@type': 'FAQPage',
+      mainEntity: page.faqs.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    });
+
+    if (['ServicePage', 'IndustryPage', 'PackagePage'].includes(page.template)) schemas.push({
+      '@context': 'https://schema.org', '@type': 'Service', name: page.hero.h1,
+      description: page.seo.description, provider: { '@id': organizationId },
+      areaServed: site.areaServed.map((name) => ({ '@type': 'Place', name })),
+      url: canonicalUrl(page.path),
+    });
+
+    if (page.template === 'LocationPage') schemas.push({
+      '@context': 'https://schema.org', '@type': 'ProfessionalService',
+      name: site.name, url: canonicalUrl(page.path), description: page.seo.description,
+      provider: { '@id': organizationId }, areaServed: [...site.areaServed, 'Hitech City'].map((name) => ({ '@type': 'Place', name })),
+    });
+
+    if (page.template === 'HubPage') {
+      const children = routeManifest.filter((candidate) => candidate.parent === page.path);
+      schemas.push({
+        '@context': 'https://schema.org', '@type': 'CollectionPage', name: page.hero.h1,
+        url: canonicalUrl(page.path), mainEntity: { '@type': 'ItemList', itemListElement: children.map((child, index) => ({ '@type': 'ListItem', position: index + 1, name: child.name, url: canonicalUrl(child.path) })) },
+      });
+    }
+
+    if (page.template === 'BlogPostPage') schemas.push({
+      '@context': 'https://schema.org', '@type': 'Article', headline: page.hero.h1,
+      description: page.seo.description, author: { '@type': 'Organization', name: site.name, '@id': organizationId },
+      publisher: { '@id': organizationId }, datePublished: page.updated, dateModified: page.updated,
+      mainEntityOfPage: canonicalUrl(page.path),
+    });
+  }
+
   return {
     title,
     description,
     canonical: canonicalUrl(pathname),
-    robots: route ? 'index, follow' : 'noindex, follow',
+    robots: route && !page?.seo.noindex ? 'index, follow' : 'noindex, follow',
     schemas,
+    ogImage: page?.seo.ogImage ?? site.defaultOgImage,
   };
 }
 
@@ -80,7 +129,7 @@ export function renderHeadMarkup(meta: PageMeta) {
   const title = escapeHtml(meta.title);
   const description = escapeHtml(meta.description);
   const canonical = escapeHtml(meta.canonical);
-  const image = escapeHtml(site.defaultOgImage);
+  const image = escapeHtml(meta.ogImage.startsWith('http') ? meta.ogImage : `${site.url}${meta.ogImage}`);
   const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': meta.schemas })
     .replace(/</g, '\\u003c');
 
@@ -131,11 +180,11 @@ export default function Head({ meta }: { meta: PageMeta }) {
     setMeta('meta[property="og:url"]', 'content', meta.canonical);
     setMeta('meta[property="og:title"]', 'content', meta.title);
     setMeta('meta[property="og:description"]', 'content', meta.description);
-    setMeta('meta[property="og:image"]', 'content', site.defaultOgImage);
+    setMeta('meta[property="og:image"]', 'content', meta.ogImage.startsWith('http') ? meta.ogImage : `${site.url}${meta.ogImage}`);
     setMeta('meta[name="twitter:url"]', 'content', meta.canonical);
     setMeta('meta[name="twitter:title"]', 'content', meta.title);
     setMeta('meta[name="twitter:description"]', 'content', meta.description);
-    setMeta('meta[name="twitter:image"]', 'content', site.defaultOgImage);
+    setMeta('meta[name="twitter:image"]', 'content', meta.ogImage.startsWith('http') ? meta.ogImage : `${site.url}${meta.ogImage}`);
 
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) {

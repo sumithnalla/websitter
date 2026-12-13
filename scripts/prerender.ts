@@ -3,6 +3,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { RouteManifestEntry, routeManifest } from '../src/content/routes';
 import { createPageMeta, renderHeadMarkup } from '../src/seo/Head';
+import { getPageData } from '../src/content/pageData';
 
 const rootDir = process.cwd();
 const distDir = path.join(rootDir, 'dist');
@@ -47,7 +48,7 @@ for (const route of routes) {
   }
 
   const markup = render(route.path);
-  const meta = createPageMeta(route, route.path);
+  const meta = createPageMeta(route, route.path, getPageData(route.path));
   const html = injectPage(template, markup, meta);
   const outputDir = route.path === '/'
     ? distDir
