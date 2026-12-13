@@ -76,6 +76,7 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Split homepage, content template and page-content modules; largest client entry is 252.99 KB (81.61 KB gzip), with no Vite large-chunk warning.
 - [x] Refresh and pass all 33 homepage/sample visual regression checks at 375, 768 and 1440 px; hydration checks pass.
 - [x] Pass representative-route horizontal overflow checks at 360, 375, 768, 1024 and 1440 px; keyboard navigation reaches a visible control.
+- [x] Audit all 461 rendered image tags across 108 prerendered routes; none are missing alt attributes, width or height.
 - [x] Improve contrast of small grey mono labels on light backgrounds.
 - [x] Intercept and validate enquiry submissions from three routes; all carry the correct `source_page` and no real email is sent by automated checks.
 - [x] Run mobile Lighthouse on ten representative pages; all meet Performance 90+, Accessibility 95+, SEO 100 and Best Practices 95+. The lowest scores are 95/98/100/100; maximum audited LCP is 1.807 s and CLS is 0.044.
