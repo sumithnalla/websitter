@@ -4,6 +4,11 @@ import { routeManifest } from '../src/content/routes';
 const errors: string[] = [];
 const routes = new Set(routeManifest.map(({ path }) => path));
 const inbound = new Set<string>();
+const authoredPaths = new Set(allPages.map(({ path }) => path));
+const staticRoutes = new Set(['/', '/blog/']);
+for (const route of routeManifest) {
+  if (!authoredPaths.has(route.path) && !staticRoutes.has(route.path)) errors.push(`${route.path}: manifest route has no registered page data`);
+}
 // Keep this list aligned with the persistent links in Navigation and Footer.
 const sitewideLinks = ['/services/', '/packages/', '/about-us/', '/portfolio/', '/contact-us/', '/privacy-policy/', '/terms-and-conditions/', '/blog/', '/digital-marketing-agency-in-hyderabad/', '/website-development-company-in-hyderabad/', '/digital-marketing-for-real-estate-in-hyderabad/', '/digital-marketing-agency-in-hitech-city/'];
 sitewideLinks.forEach((path) => inbound.add(path));
@@ -38,4 +43,4 @@ if (errors.length) {
   console.error(`Link check failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`Link check passed for ${allPages.length} content pages and their related routes.`);
+console.log(`Link check passed for ${allPages.length} content pages; all ${routeManifest.length} manifest routes are covered and internal links are valid.`);

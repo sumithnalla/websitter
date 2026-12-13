@@ -24,9 +24,10 @@ import { informationP2 } from './pages/core/p2-information';
 import { careersPage, industriesP3 } from './pages/industries/p3-industries';
 import { creativeP3, digitalP3, websiteBusinessP3 } from './pages/services/p3-services';
 import { locationsP3 } from './pages/locations/p3-locations';
+import { starterPosts } from './blog/starter-posts';
 
 export const samplePages: PageData[] = [googleAds, digitalMarketingHub, googleAdsPackages, realEstateMarketing, hitechCity, privacyPolicy, budgetGuide];
-export const additionalPages: PageData[] = [...corePages, ...serviceHubs, ...digitalMarketingP1, ...seoP1, ...websiteP1, ...creativeBusinessP1, ...packageP1, itSapTraining, ...digitalMarketingP2, ...websiteP2, ...creativeP2, ...businessP2, ...packageP2, ...industryP2, industriesHub, ...locationsP2, areasHub, ...informationP2, ...digitalP3, ...websiteBusinessP3, ...creativeP3, ...industriesP3, careersPage, ...locationsP3];
+export const additionalPages: PageData[] = [...corePages, ...serviceHubs, ...digitalMarketingP1, ...seoP1, ...websiteP1, ...creativeBusinessP1, ...packageP1, itSapTraining, ...digitalMarketingP2, ...websiteP2, ...creativeP2, ...businessP2, ...packageP2, ...industryP2, industriesHub, ...locationsP2, areasHub, ...informationP2, ...digitalP3, ...websiteBusinessP3, ...creativeP3, ...industriesP3, careersPage, ...locationsP3, ...starterPosts];
 export const allPages: PageData[] = [...samplePages, ...additionalPages];
 const pagesByPath = new Map(allPages.map((page) => [page.path, page]));
 

@@ -59,8 +59,8 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 ## Phase 6: P3 pages (18 pages) and blog starter
 
 - [x] Create all 18 P3 page routes from approved source material.
-- [ ] Create the six starter blog posts specified by the plan.
-- [ ] Verify all manifest routes exist and there are no orphan pages.
+- [x] Create the six starter blog posts specified by the plan.
+- [x] Verify all 108 manifest routes exist and there are no orphan pages.
 
 ## Phase 7: SEO / AEO / GEO layer
 
@@ -91,9 +91,10 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Phase 5.6 remaining P2 location pages and areas index (five routes).
 - [x] Phase 5.7 remaining P2 information pages (case studies, testimonials, FAQs, refund policy and HTML sitemap; five routes).
 - [x] Phase 5 remaining P2 routes across website, creative, business, packages, industries, locations and supporting pages.
-- [ ] Phase 6 batch: all P3 routes plus six starter blog posts.
+- [x] Phase 6 batch: all P3 routes plus six starter blog posts.
 - [x] Phase 6.1: four digital marketing, mobile app, hosting, company registration and automation P3 pages (eight routes).
 - [x] Phase 6.2: five area pages, three industry pages, product photography and careers (ten routes; all 18 P3 pages complete).
+- [x] Phase 6.3: five additional starter blog posts; the six-article starter set is complete.
 
 ## Notes
 
@@ -116,5 +117,6 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - Phase 5.7 adds case-study and testimonial evidence standards, project FAQs, a refund-policy legal draft and a manifest-driven HTML sitemap. All 83 authored pages pass `check:all`, lint and the 103-route production build. All 46 P2 manifest routes now have authored content; 18 P3 content routes remain for Phase 6. The client bundle is 913.93 KB; reduce it during Phase 8.
 - Phase 6.1 adds eight P3 marketing, web and business service pages with generated visuals. All 91 authored pages pass `check:all`, lint and the production build. The current manifest prerenders 103 routes; five additional blog routes will be added with the remaining starter posts. The client bundle is 939.58 KB; optimize during Phase 8.
 - Phase 6.2 completes the remaining ten P3 routes: five area pages, three industry pages, product photography and careers. All 101 authored pages pass `check:all`, lint and the 103-route build. Location-page shingle Jaccard similarity peaks at 27.1%. The client bundle is 1,005.00 KB; code-splitting remains a Phase 8 requirement. Six starter blog articles and five new blog routes remain.
+- Phase 6.3 adds the five missing starter articles (SEO vs Ads, AEO/GEO, Meta lead tracking, website cost planning and GST registration preparation). Together with the existing Google Ads budget guide, all six are complete. All 106 content pages pass `check:all`; all 108 manifest routes have page data or are the two static routes (`/` and `/blog/`); there are no orphan routes. Lint and the 108-route production build pass. The main client bundle is 1,052.53 KB and needs code-splitting in Phase 8.
 - Phases 4.1–4.5 were pushed as `b1f2d05`, `188221b`, `c3cf154`, `0695bd4` and `aa54439`; Phase 4.6 was pushed as `945bf8e`. Phase 5.1 is adding nine remaining digital marketing services; checks and push are pending.
 - Privacy copy is a clearly marked review draft. Hitech City context links to official Invest Telangana and Hyderabad Metro Rail sources; no Websitter street address or location-specific service claim is asserted.

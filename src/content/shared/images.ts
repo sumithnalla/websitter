@@ -807,5 +807,45 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/digital-marketing-agency-in-telangana-og.webp"
+  },
+  "/blog/seo-vs-google-ads-for-local-businesses/": {
+    "src": "/images/generated/blog-seo-vs-google-ads-for-local-businesses-google-search-mockup-1024.webp",
+    "srcSet": "/images/generated/blog-seo-vs-google-ads-for-local-businesses-google-search-mockup-640.webp 640w, /images/generated/blog-seo-vs-google-ads-for-local-businesses-google-search-mockup-1024.webp 1024w, /images/generated/blog-seo-vs-google-ads-for-local-businesses-google-search-mockup-1600.webp 1600w",
+    "alt": "Illustrative google search interface for SEO vs Google Ads for Local Businesses; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/blog-seo-vs-google-ads-for-local-businesses-og.webp"
+  },
+  "/blog/aeo-geo-for-small-businesses/": {
+    "src": "/images/generated/blog-aeo-geo-for-small-businesses-google-search-mockup-1024.webp",
+    "srcSet": "/images/generated/blog-aeo-geo-for-small-businesses-google-search-mockup-640.webp 640w, /images/generated/blog-aeo-geo-for-small-businesses-google-search-mockup-1024.webp 1024w, /images/generated/blog-aeo-geo-for-small-businesses-google-search-mockup-1600.webp 1600w",
+    "alt": "Illustrative google search interface for AEO and GEO for Small Businesses; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/blog-aeo-geo-for-small-businesses-og.webp"
+  },
+  "/blog/track-leads-from-meta-ads/": {
+    "src": "/images/generated/blog-track-leads-from-meta-ads-google-search-mockup-1024.webp",
+    "srcSet": "/images/generated/blog-track-leads-from-meta-ads-google-search-mockup-640.webp 640w, /images/generated/blog-track-leads-from-meta-ads-google-search-mockup-1024.webp 1024w, /images/generated/blog-track-leads-from-meta-ads-google-search-mockup-1600.webp 1600w",
+    "alt": "Illustrative google search interface for How to Track Leads from Meta Ads; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/blog-track-leads-from-meta-ads-og.webp"
+  },
+  "/blog/how-much-does-a-business-website-cost-in-india/": {
+    "src": "/images/generated/blog-how-much-does-a-business-website-cost-in-india-google-search-mockup-1024.webp",
+    "srcSet": "/images/generated/blog-how-much-does-a-business-website-cost-in-india-google-search-mockup-640.webp 640w, /images/generated/blog-how-much-does-a-business-website-cost-in-india-google-search-mockup-1024.webp 1024w, /images/generated/blog-how-much-does-a-business-website-cost-in-india-google-search-mockup-1600.webp 1600w",
+    "alt": "Illustrative google search interface for How Much Does a Business Website Cost in India?; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/blog-how-much-does-a-business-website-cost-in-india-og.webp"
+  },
+  "/blog/gst-registration-basics-for-new-businesses/": {
+    "src": "/images/generated/blog-gst-registration-basics-for-new-businesses-google-search-mockup-1024.webp",
+    "srcSet": "/images/generated/blog-gst-registration-basics-for-new-businesses-google-search-mockup-640.webp 640w, /images/generated/blog-gst-registration-basics-for-new-businesses-google-search-mockup-1024.webp 1024w, /images/generated/blog-gst-registration-basics-for-new-businesses-google-search-mockup-1600.webp 1600w",
+    "alt": "Illustrative google search interface for GST Registration Basics for New Businesses; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/blog-gst-registration-basics-for-new-businesses-og.webp"
   }
 } as const;

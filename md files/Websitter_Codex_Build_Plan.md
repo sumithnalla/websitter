@@ -36,7 +36,7 @@ Companion file: `routes.manifest.json` has the same route list as section 11, in
 
 | Item | Count |
 |------|-------|
-| Total routes (incl. home, 2 added index hubs) | 102 |
+| Total routes (incl. home, 2 added index hubs and six starter blog posts) | 108 |
 | P1: build before launch | 38 |
 | P2: first 30-60 days | 46 |
 | P3: fill in as site grows | 18 |
@@ -390,7 +390,7 @@ Remaining P3 pages. Then 6 starter blog posts (1,200+ words each), each linking 
 
 ---
 
-## 11. Route manifest (102 routes)
+## 11. Route manifest (108 routes after adding the starter articles and index hubs)
 
 Priority: P1 build before launch, P2 first 30-60 days, P3 later. The `/` route already exists and is only wired into the new system, not rebuilt.
 
