@@ -663,5 +663,69 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/sitemap-og.webp"
+  },
+  "/influencer-marketing-agency-in-hyderabad/": {
+    "src": "/images/generated/influencer-marketing-agency-in-hyderabad-instagram-grid-mockup-1024.webp",
+    "srcSet": "/images/generated/influencer-marketing-agency-in-hyderabad-instagram-grid-mockup-640.webp 640w, /images/generated/influencer-marketing-agency-in-hyderabad-instagram-grid-mockup-1024.webp 1024w, /images/generated/influencer-marketing-agency-in-hyderabad-instagram-grid-mockup-1600.webp 1600w",
+    "alt": "Illustrative instagram grid interface for Influencer Marketing Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/influencer-marketing-agency-in-hyderabad-og.webp"
+  },
+  "/youtube-ads-agency-in-hyderabad/": {
+    "src": "/images/generated/youtube-ads-agency-in-hyderabad-video-storyboard-mockup-1024.webp",
+    "srcSet": "/images/generated/youtube-ads-agency-in-hyderabad-video-storyboard-mockup-640.webp 640w, /images/generated/youtube-ads-agency-in-hyderabad-video-storyboard-mockup-1024.webp 1024w, /images/generated/youtube-ads-agency-in-hyderabad-video-storyboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative video storyboard interface for YouTube Ads Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/youtube-ads-agency-in-hyderabad-og.webp"
+  },
+  "/linkedin-ads-agency-in-hyderabad/": {
+    "src": "/images/generated/linkedin-ads-agency-in-hyderabad-lead-table-mockup-1024.webp",
+    "srcSet": "/images/generated/linkedin-ads-agency-in-hyderabad-lead-table-mockup-640.webp 640w, /images/generated/linkedin-ads-agency-in-hyderabad-lead-table-mockup-1024.webp 1024w, /images/generated/linkedin-ads-agency-in-hyderabad-lead-table-mockup-1600.webp 1600w",
+    "alt": "Illustrative lead table interface for LinkedIn Ads Agency in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/linkedin-ads-agency-in-hyderabad-og.webp"
+  },
+  "/online-reputation-management-in-hyderabad/": {
+    "src": "/images/generated/online-reputation-management-in-hyderabad-lead-table-mockup-1024.webp",
+    "srcSet": "/images/generated/online-reputation-management-in-hyderabad-lead-table-mockup-640.webp 640w, /images/generated/online-reputation-management-in-hyderabad-lead-table-mockup-1024.webp 1024w, /images/generated/online-reputation-management-in-hyderabad-lead-table-mockup-1600.webp 1600w",
+    "alt": "Illustrative lead table interface for Online Reputation Management in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/online-reputation-management-in-hyderabad-og.webp"
+  },
+  "/mobile-app-development-company-in-hyderabad/": {
+    "src": "/images/generated/mobile-app-development-company-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/mobile-app-development-company-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/mobile-app-development-company-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/mobile-app-development-company-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Mobile App Development Company in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/mobile-app-development-company-in-hyderabad-og.webp"
+  },
+  "/web-hosting-services-in-hyderabad/": {
+    "src": "/images/generated/web-hosting-services-in-hyderabad-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/web-hosting-services-in-hyderabad-website-business-mockup-640.webp 640w, /images/generated/web-hosting-services-in-hyderabad-website-business-mockup-1024.webp 1024w, /images/generated/web-hosting-services-in-hyderabad-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Web Hosting Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/web-hosting-services-in-hyderabad-og.webp"
+  },
+  "/company-registration-services-in-hyderabad/": {
+    "src": "/images/generated/company-registration-services-in-hyderabad-gst-dashboard-mockup-1024.webp",
+    "srcSet": "/images/generated/company-registration-services-in-hyderabad-gst-dashboard-mockup-640.webp 640w, /images/generated/company-registration-services-in-hyderabad-gst-dashboard-mockup-1024.webp 1024w, /images/generated/company-registration-services-in-hyderabad-gst-dashboard-mockup-1600.webp 1600w",
+    "alt": "Illustrative gst dashboard interface for Company Registration Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/company-registration-services-in-hyderabad-og.webp"
+  },
+  "/business-automation-services-in-hyderabad/": {
+    "src": "/images/generated/business-automation-services-in-hyderabad-crm-pipeline-mockup-1024.webp",
+    "srcSet": "/images/generated/business-automation-services-in-hyderabad-crm-pipeline-mockup-640.webp 640w, /images/generated/business-automation-services-in-hyderabad-crm-pipeline-mockup-1024.webp 1024w, /images/generated/business-automation-services-in-hyderabad-crm-pipeline-mockup-1600.webp 1600w",
+    "alt": "Illustrative crm pipeline interface for Business Automation Services in Hyderabad; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/business-automation-services-in-hyderabad-og.webp"
   }
 } as const;

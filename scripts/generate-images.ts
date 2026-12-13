@@ -18,6 +18,14 @@ const keysByTemplate: Record<string, MockupKey> = {
   CorePage: 'website-business', AuditLandingPage: 'analytics', PortfolioPage: 'website-real-estate',
 };
 const keysByPath: Record<string, MockupKey> = {
+  '/influencer-marketing-agency-in-hyderabad/': 'instagram-grid',
+  '/youtube-ads-agency-in-hyderabad/': 'video-storyboard',
+  '/linkedin-ads-agency-in-hyderabad/': 'lead-table',
+  '/online-reputation-management-in-hyderabad/': 'lead-table',
+  '/mobile-app-development-company-in-hyderabad/': 'website-business',
+  '/web-hosting-services-in-hyderabad/': 'website-business',
+  '/company-registration-services-in-hyderabad/': 'gst-dashboard',
+  '/business-automation-services-in-hyderabad/': 'crm-pipeline',
   '/industries/': 'analytics',
   '/digital-marketing-for-exim-businesses-in-india/': 'website-business',
   '/digital-marketing-for-event-and-av-rental-companies-in-hyderabad/': 'video-storyboard',

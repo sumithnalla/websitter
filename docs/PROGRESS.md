@@ -7,7 +7,7 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 - Phase 2 samples were approved by the owner on 2026-12-13.
 - Phase 3 complete: mockup and line-art components plus the one-command Playwright/WebP and OG card workflow are implemented; seven sample pages use responsive images with metadata.
 - Phase 3 gates passed: SEO/content/link checks, lint, production build, 33 visual checks, and mobile Lighthouse Performance 99 (LCP 1.575 s, CLS 0) for the Google Ads sample.
-- Phase 4 (all P1 routes) and Phase 5 (all 46 P2 routes) are complete and pushed. The 18 P3 routes and six starter blog posts remain for Phase 6. Commit each batch after its required checks.
+- Phase 4 (all P1 routes) and Phase 5 (all 46 P2 routes) are complete and pushed. Phase 6.1 adds eight of the 18 P3 pages. Ten P3 routes and the additional blog starter routes remain. Commit each batch after its required checks.
 
 ## Checkpoint log
 
@@ -30,3 +30,4 @@ Track completed work and batch checkpoints here. The detailed checklist lives in
 | Phase 5.5 | Complete | `c8318d6` (pushed) | Five remaining industry pages plus `/industries/`; image sets, `check:all`, lint and 103-route build passed |
 | Phase 5.6 | Complete | `0b3e1ca` (pushed) | Four location pages plus `/areas-we-serve/`; max five-word shingle Jaccard 20.8%; image sets, checks, lint and build passed |
 | Phase 5.7 | Complete | `bc2cc42` (pushed) | Case studies, testimonials, FAQs, refund policy draft and HTML sitemap; all 46 P2 routes covered, checks/lint/build passed |
+| Phase 6.1 | Complete | `23101d2` (pushed) | Eight P3 marketing, website and business pages with visuals; `check:all`, lint and 103-route build passed |
