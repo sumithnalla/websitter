@@ -623,5 +623,45 @@ export const pageImages = {
     "width": 1024,
     "height": 640,
     "og": "/images/generated/areas-we-serve-og.webp"
+  },
+  "/case-studies/": {
+    "src": "/images/generated/case-studies-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/case-studies-website-business-mockup-640.webp 640w, /images/generated/case-studies-website-business-mockup-1024.webp 1024w, /images/generated/case-studies-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Websitter Case Studies; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/case-studies-og.webp"
+  },
+  "/testimonials/": {
+    "src": "/images/generated/testimonials-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/testimonials-website-business-mockup-640.webp 640w, /images/generated/testimonials-website-business-mockup-1024.webp 1024w, /images/generated/testimonials-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Websitter Client Testimonials; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/testimonials-og.webp"
+  },
+  "/faqs/": {
+    "src": "/images/generated/faqs-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/faqs-website-business-mockup-640.webp 640w, /images/generated/faqs-website-business-mockup-1024.webp 1024w, /images/generated/faqs-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Websitter FAQs; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/faqs-og.webp"
+  },
+  "/refund-policy/": {
+    "src": "/images/generated/refund-policy-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/refund-policy-website-business-mockup-640.webp 640w, /images/generated/refund-policy-website-business-mockup-1024.webp 1024w, /images/generated/refund-policy-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Websitter Refund Policy; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/refund-policy-og.webp"
+  },
+  "/sitemap/": {
+    "src": "/images/generated/sitemap-website-business-mockup-1024.webp",
+    "srcSet": "/images/generated/sitemap-website-business-mockup-640.webp 640w, /images/generated/sitemap-website-business-mockup-1024.webp 1024w, /images/generated/sitemap-website-business-mockup-1600.webp 1600w",
+    "alt": "Illustrative website business interface for Websitter HTML Sitemap; all names and values are fictional.",
+    "width": 1024,
+    "height": 640,
+    "og": "/images/generated/sitemap-og.webp"
   }
 } as const;

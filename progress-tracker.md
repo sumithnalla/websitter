@@ -51,10 +51,10 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 
 ## Phase 5: P2 pages (46 pages)
 
-- [ ] Create P2 page content from approved source material; record missing facts for the owner.
-- [ ] Prerender every P2 route and verify internal links and metadata.
-- [ ] Check unique location content and similarity below 40%.
-- [ ] Pass the P2 `check:all` gate.
+- [x] Create all P2 page content and record missing facts for the owner.
+- [x] Prerender every P2 route and verify internal links and metadata.
+- [x] Check unique location content; highest five-word shingle Jaccard similarity is 20.8% (under 40%).
+- [x] Pass the P2 `check:all` gate.
 
 ## Phase 6: P3 pages (18 pages) and blog starter
 
@@ -89,7 +89,8 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - [x] Phase 5.4 business solutions and P2 packages (seven routes).
 - [x] Phase 5.5 remaining P2 industry pages and industry index (six routes).
 - [x] Phase 5.6 remaining P2 location pages and areas index (five routes).
-- [ ] Phase 5 remaining routes: website, creative, business, packages, industries, locations and supporting pages.
+- [x] Phase 5.7 remaining P2 information pages (case studies, testimonials, FAQs, refund policy and HTML sitemap; five routes).
+- [x] Phase 5 remaining P2 routes across website, creative, business, packages, industries, locations and supporting pages.
 - [ ] Phase 6 batch: all P3 routes plus six starter blog posts.
 
 ## Notes
@@ -110,5 +111,6 @@ Phase 8 requires owner sign-off before production deployment and sitemap submiss
 - Phase 5.4 adds five business solution pages and two package pages with generated responsive visuals. All 67 authored pages pass `check:all`, lint passes and the production build prerenders 103 routes. The main JavaScript bundle is 806.37 KB; optimize during Phase 8. Tax content is general draft copy and still needs qualified provider/owner review.
 - Phase 5.5 adds five industry pages and the industry index with generated responsive visuals. All 73 authored pages pass `check:all`, lint passes and the production build prerenders 103 routes. The main JavaScript bundle is 849.29 KB; code-splitting remains a Phase 8 requirement. Regulated, technical and sector-specific claims require owner or qualified subject-matter review.
 - Phase 5.6 adds four distinct area pages and the `/areas-we-serve/` index with responsive visuals. All 78 authored pages pass `check:all`, lint and the 103-route production build. The location-page five-word shingle Jaccard maximum is 20.8% (below 40%). The main JavaScript bundle is 885.00 KB; optimize during Phase 8. The pages explicitly avoid claiming Websitter offices in these areas.
+- Phase 5.7 adds case-study and testimonial evidence standards, project FAQs, a refund-policy legal draft and a manifest-driven HTML sitemap. All 83 authored pages pass `check:all`, lint and the 103-route production build. All 46 P2 manifest routes now have authored content; 18 P3 content routes remain for Phase 6. The client bundle is 913.93 KB; reduce it during Phase 8.
 - Phases 4.1–4.5 were pushed as `b1f2d05`, `188221b`, `c3cf154`, `0695bd4` and `aa54439`; Phase 4.6 was pushed as `945bf8e`. Phase 5.1 is adding nine remaining digital marketing services; checks and push are pending.
 - Privacy copy is a clearly marked review draft. Hitech City context links to official Invest Telangana and Hyderabad Metro Rail sources; no Websitter street address or location-specific service claim is asserted.
